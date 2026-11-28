@@ -1,8 +1,23 @@
 [
  {
+  "id": 873,
+  "cat": "精密医療・エンドタイプ",
+  "isNew": true,
+  "titleJa": "アレルギー性気管支肺アスペルギルス症（ABPA）の臨床バイオマーカー：診断的有用性、疾患モニタリング、バイオマーカーに基づく治療",
+  "titleEn": "Clinical Biomarkers in Allergic Bronchopulmonary Aspergillosis: Diagnostic Utility, Disease Monitoring and Biomarker-Informed Therapy",
+  "journal": "Journal of Asthma and Allergy",
+  "sjr": "Q1",
+  "date": "2026-11-01",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Yun Pan, Xu Li, Jintao zhang ほか（Qian Qi）",
+  "summary": "ABPAの総IgE・A. fumigatus特異的IgE/IgG・血中好酸球数といった従来マーカーの特異度・標準化・ステロイド感受性上の限界と、HRCTでの中枢性気管支拡張・粘液栓・高吸収粘液（HAM）など画像マーカーの位置づけを、スクリーニング・診断・モニタリング・予後・治療選択の用途別に評価した総説。2型サイトカイン経路・ペリオスチン・FeNO・CEAなどの新規マーカーは生物学的製剤選択に用いるには検証不十分とし、血清・好酸球性炎症・画像表現型・治療反応を統合する実用的枠組みを提案している。",
+  "url": "https://doi.org/10.2147/jaa.s641921"
+ },
+ {
   "id": 865,
   "cat": "学会動向",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症と慢性呼吸器疾患 up to date（共同企画1 司会の言葉）",
   "journal": "日本呼吸ケア・リハビリテーション学会誌（学会抄録）",
   "date": "2026-10-22",
@@ -16,7 +31,7 @@
  {
   "id": 866,
   "cat": "治療・薬剤",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "粘液線毛クリアランスから再考する気管支拡張症",
   "journal": "日本呼吸ケア・リハビリテーション学会誌（学会抄録）",
   "date": "2026-10-22",
@@ -29,7 +44,7 @@
  {
   "id": 867,
   "cat": "精密医療・エンドタイプ",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "喘息と気管支拡張症",
   "journal": "日本呼吸ケア・リハビリテーション学会誌（学会抄録）",
   "date": "2026-10-22",
@@ -42,7 +57,7 @@
  {
   "id": 868,
   "cat": "COPD合併",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "COPDと気管支拡張症",
   "journal": "日本呼吸ケア・リハビリテーション学会誌（学会抄録）",
   "date": "2026-10-22",
@@ -55,7 +70,7 @@
  {
   "id": 869,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "NTM慢性感染における気管支拡張症の発症・進展メカニズム",
   "journal": "日本呼吸ケア・リハビリテーション学会誌（学会抄録）",
   "date": "2026-10-22",
@@ -68,7 +83,7 @@
  {
   "id": 870,
   "cat": "治療・薬剤",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症の気道クリアランス―ガイドラインから臨床実践へ―（ランチョンセミナー1）",
   "journal": "日本呼吸ケア・リハビリテーション学会誌（学会抄録）",
   "date": "2026-10-22",
@@ -81,7 +96,7 @@
  {
   "id": 871,
   "cat": "治療・薬剤",
-  "isNew": true,
+  "isNew": false,
   "dpp1": true,
   "titleJa": "好中球性炎症抑制による気管支拡張症の新時代（ランチョンセミナー1）",
   "journal": "日本呼吸ケア・リハビリテーション学会誌（学会抄録）",
@@ -96,7 +111,7 @@
  {
   "id": 872,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "慢性炎症性気道疾患（喘息・COPD・気管支拡張症）の病態を再考する（ランチョンセミナー2）",
   "journal": "日本呼吸ケア・リハビリテーション学会誌（学会抄録）",
   "date": "2026-10-22",
@@ -118,9 +133,12 @@
   "date": "2026-11-13",
   "year": 2026,
   "ev": "観察研究",
-  "authors": "Meyad Alkarni, Timothy D. McHugh, Colette Smith ほか（David M. Lowe）",
+  "authors": "Alkarni M, McHugh TD, Smith C ほか（Lowe DM）",
   "summary": "NTM肺症15例・CVID/XLA 18例・健常者16例の全血で好中球活性化とM. abscessus／M. aviumの貪食を比較し、両患者群で好中球のプライミングを認めた一方、NTM肺症では血清好中球エラスターゼ・MMP-8・S100A8/A9・抗GPL IgAが高く、CVID/XLA血清はM. aviumのオプソニン貪食能が高かった。気管支拡張症は両群に存在したがNTM肺症でより多く、著者らはこの炎症プロファイルとの関連を示唆し宿主標的治療の手掛かりになるとしている。",
-  "url": "https://doi.org/10.3389/fimmu.2026.1996064"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43104850/",
+  "pmid": "43104850",
+  "aui": "Alkarni McHugh Smith Pfeffer Breen Lipman Lowe",
+  "cit": 0
  },
  {
   "id": 863,
@@ -1252,7 +1270,7 @@
   "jpView": "生物学的製剤で管理中のABPAで気管支拡張病変に新規陰影が出た際、再燃と二次感染を気管支鏡で鑑別する重要性を示す国内症例。ペット曝露歴の聴取が起炎菌推定の手がかりとなる。",
   "pmid": "42992349",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42992349/",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 797,
