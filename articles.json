@@ -1,8 +1,42 @@
 [
  {
-  "id": 873,
+  "id": 874,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "原発性線毛機能不全症：複合的診断アプローチによる臨床像とCT所見の特徴",
+  "titleEn": "Primary ciliary dyskinesia: Clinical and tomographic characterization using a combined diagnostic approach.",
+  "journal": "Archivos argentinos de pediatria",
+  "sjr": "Q3",
+  "date": "2026-06-23",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Balinotti JE, Medin M, Lacera Rincón Á ほか（Teper A）",
+  "aui": "Balinotti Medin Lacera Rincón Frías Esnaola Azcoiti Ropelato Khoury Teper",
+  "summary": "PCD疑いで紹介された小児110例に、スクリーニング質問票・鼻腔NO・高速ビデオ顕微鏡・遺伝子検査を組み合わせた診断戦略を適用した横断研究で、52例がPCD高度疑い、54例（49%）が高度否定と分類された。PCD高度疑い例の診断時年齢中央値は8.8歳と他国より遅く、診断時点で大半にCT上の肺病変を認めた。",
+  "pmid": "42334458",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42334458/",
+  "cit": 0
+ },
+ {
+  "id": 875,
   "cat": "精密医療・エンドタイプ",
   "isNew": true,
+  "titleJa": "気管支拡張症の急性増悪と重症度に関連する極低好酸球数の探索的解析",
+  "titleEn": "Exploratory analysis of associated factors of very low eosinophil counts for acute exacerbation and disease severity of bronchiectasis",
+  "journal": "Frontiers in Medicine",
+  "sjr": "Q1",
+  "if": "3.0",
+  "date": "2026-11-16",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Yunqi Wei, Minqi Wu, Jianping Jiang ほか（汪海芹）",
+  "summary": "入院した気管支拡張症438例を入院時好酸球数で3群（<10、10〜100、≥100×10⁶/L）に分けた後ろ向き研究で、極低好酸球群は好中球数・CRP・SII・NLRが有意に高く、退院後1年以内の増悪頻度も高かった。単変量Cox解析では好酸球・好中球・血小板の独立した予測能は示せず、低好酸球群での好酸球＋好中球の組合せはAUC 0.781と探索的な関連にとどまった。",
+  "url": "https://doi.org/10.3389/fmed.2026.1916927"
+ },
+ {
+  "id": 873,
+  "cat": "精密医療・エンドタイプ",
+  "isNew": false,
   "titleJa": "アレルギー性気管支肺アスペルギルス症（ABPA）の臨床バイオマーカー：診断的有用性、疾患モニタリング、バイオマーカーに基づく治療",
   "titleEn": "Clinical Biomarkers in Allergic Bronchopulmonary Aspergillosis: Diagnostic Utility, Disease Monitoring and Biomarker-Informed Therapy",
   "journal": "Journal of Asthma and Allergy",
@@ -5740,7 +5774,7 @@
   "jpView": "ベンラリズマブ(ファセンラ)は喘息・EGPAで本邦既承認の抗IL-5Rα抗体。気管支拡張症への適応拡大の可能性を示す最初の第3相データだが、好酸球高値例が少数にとどまり結論は限定的――今後の大規模試験でのエンドタイプ選択基準の精緻化が焦点となる。",
   "pmid": "42639375",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42639375/",
-  "cit": 1
+  "cit": 4
  },
  {
   "id": 559,
@@ -7402,7 +7436,7 @@
   "jpView": "間欠的予防的抗菌薬の益と耐性リスクの比較は、JRS 2025がマクロライド少量長期療法を強く推奨しつつ、増悪歴のないBEへは耐性菌出現の懸念から慎重投与を求めている国内の立場と重なる。NTMのキードラッグであるCAM・AZMの単独使用を避けEMを第一選択とする国内運用も、耐性への配慮という同じ文脈にある。",
   "pmid": "34985761",
   "url": "https://pubmed.ncbi.nlm.nih.gov/34985761/",
-  "cit": 5
+  "cit": 6
  },
  {
   "id": 472,
@@ -13509,7 +13543,7 @@
   "jpView": "NTM気管支拡張症の病態機序(下気道dysbiosis→NETosis)。NTM-BEオーバーラップが多い日本にとり、好中球性炎症を介した病態理解はDPP-1阻害薬等の新規治療の適用議論にもつながる。",
   "pmid": "42085254",
   "url": "https://doi.org/10.1093/ajrccm/aamag117",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 159,
