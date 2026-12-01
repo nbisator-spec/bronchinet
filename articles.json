@@ -1,8 +1,44 @@
 [
  {
+  "id": 883,
+  "cat": "治療・薬剤",
+  "isNew": true,
+  "titleJa": "気管支拡張症における喀痰レオロジーに合わせた気道クリアランス手技の選択",
+  "titleEn": "Matching airway clearance technique to sputum rheology in bronchiectasis.",
+  "journal": "ERJ Open Research",
+  "sjr": "Q1",
+  "if": "4.0",
+  "date": "2026-11-30",
+  "year": 2026,
+  "ev": "レター",
+  "authors": "Sawant A",
+  "aui": "Sawant",
+  "summary": "粘液のレオロジー（粘弾性）を薬物で変えられない場合、気道クリアランス手技を互いに置き換え可能なものとして扱うのではなく、患者のレオロジー表現型に合わせて手技を選ぶ方が有効な可能性があると論じるレター（ERJ Open Research）。抄録はPubMed上で要旨1文のみのため、詳細は原著で確認が必要。",
+  "pmid": "43116047",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43116047/"
+ },
+ {
+  "id": 884,
+  "cat": "治療・薬剤",
+  "isNew": true,
+  "titleJa": "ネットワーク薬理学と実験的検証による緑膿菌関連気管支拡張症に対するベルベリンの作用機序の探索",
+  "titleEn": "Integrated network pharmacology and experimental validation reveal the potential mechanisms of berberine in Pseudomonas aeruginosa-associated bronchiectasis.",
+  "journal": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+  "sjr": "Q2",
+  "date": "2026-12-01",
+  "year": 2026,
+  "ev": "原著",
+  "authors": "Liu Y, Zheng S, Huang H ほか（Kong J）",
+  "aui": "Liu Zheng Huang Han Lin Kong",
+  "summary": "ネットワーク薬理学・分子ドッキング・分子動力学で198の重複標的と7つのハブ候補を同定し、PI3K/AKT・MAPK経路の関与とMAPK14との結合（ドッキングスコア −8.4 kcal/mol）を予測した前臨床研究。緑膿菌PAO1による亜急性気道傷害ラットで、ベルベリンは炎症細胞浸潤・肺傷害とBALF中IL-1β・IL-6・TNF-αの低下、p38・PI3K・AKTリン酸化比の低下（中・高用量で有意）と関連した。",
+  "pmid": "43113796",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43113796/",
+  "cit": 0
+ },
+ {
   "id": 876,
   "cat": "COPD合併",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症の「悪循環の渦（vicious vortex）」を用いたCOPD病態の概念化",
   "titleEn": "Conceptualizing COPD pathogenesis using the bronchiectasis vicious vortex.",
   "journal": "Respiratory Medicine",
@@ -15,12 +51,13 @@
   "aui": "Cazzola Hanania Martinez Rogliani",
   "summary": "COPDの病態を直線的カスケードではなく、気管支拡張症の「vicious vortex」に倣って、気道平滑筋機能不全・小気道病変・炎症・粘液機能不全・感染・増悪・気腫・肺血管機能不全が相互に強め合う動的ネットワークとして再構成した仮説生成的な枠組みを提案した総説。単一経路の抑制では系が崩れない可能性を示し、複数のtreatable traitsの同時・継時的評価やエンドタイプ間相互作用の前向き検証を支持するとしている。",
   "pmid": "43110409",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43110409/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43110409/",
+  "cit": 0
  },
  {
   "id": 877,
   "cat": "精密医療・エンドタイプ",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "喘息成人におけるアレルギー性気管支肺アスペルギルス症（ABPA）の簡易診断スコアの開発と検証",
   "titleEn": "Development and Validation of a Simplified Diagnostic Score for Allergic Bronchopulmonary Aspergillosis in Adults with Asthma.",
   "journal": "Mycopathologia",
@@ -38,7 +75,7 @@
  {
   "id": 878,
   "cat": "日本発",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "Exophiala dermatitidisによる肺感染症の臨床的意義と診断上の課題",
   "titleEn": "Clinical Significance and Diagnostic Challenges of Pulmonary Infection due to Exophiala dermatitidis.",
   "journal": "Medical Mycology Journal",
@@ -56,7 +93,7 @@
  {
   "id": 879,
   "cat": "学会動向",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "書簡：「気管支拡張症におけるCFTR変異」",
   "titleEn": "Correspondence: 'CFTR variants in bronchiectasis'.",
   "journal": "Pulmonology",
@@ -75,7 +112,7 @@
  {
   "id": 880,
   "cat": "学会動向",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "「気管支拡張症におけるCFTR変異の有病率・種類・臨床的意義」へのコメント",
   "titleEn": "Comment on \"Prevalence, type, and clinical implications of CFTR variants in bronchiectasis\".",
   "journal": "Pulmonology",
@@ -94,7 +131,7 @@
  {
   "id": 881,
   "cat": "精密医療・エンドタイプ",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "非CF気管支拡張症成人における吸入ステロイドの治療効果修飾因子としての血中好酸球：システマティックレビュー",
   "titleEn": "Blood Eosinophils as a Modifier of Inhaled Corticosteroid Treatment Effects in Adults With Non-Cystic Fibrosis Bronchiectasis: A Systematic Review",
   "journal": "Cureus",
@@ -108,7 +145,7 @@
  {
   "id": 882,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "中国南西部の原発性線毛運動不全症（PCD）疑い小児の臨床像と遺伝子スペクトラム：単施設後ろ向き解析",
   "titleEn": "Clinical features and genetic spectrum of primary ciliary dyskinesia suspected children in southwestern China: a single-center retrospective analysis",
   "journal": "Frontiers in Medicine",
@@ -13396,7 +13433,7 @@
   "jpView": "粘液を治療可能形質と捉える視点。去痰薬中心の日本の診療と整合し、粘液調整の位置づけ理解に有用。",
   "pmid": "41712061",
   "url": "https://doi.org/10.1007/s40265-026-02294-1",
-  "cit": 7
+  "cit": 13
  },
  {
   "id": 144,
@@ -15817,7 +15854,7 @@
   "jpView": "ERS2025診療ガイドライン本体。国内未整備のBEガイドラインを補完する国際標準として参照価値が高い一方、NTM多発の日本では検査・治療の重み付けに調整が要る。",
   "pmid": "41016738",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41016738/",
-  "cit": 55
+  "cit": 137
  },
  {
   "id": 39,
