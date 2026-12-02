@@ -1,8 +1,26 @@
 [
  {
+  "id": 885,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "多層流体力学モデルによる気道表面液の解析：HYDIN関連原発性線毛運動不全症（PCD）で粘液輸送が障害される機序",
+  "titleEn": "Multilayer hydrodynamic modeling of the airway surface liquid reveals impaired transport in HYDIN-related primary ciliary dyskinesia.",
+  "journal": "Biophysical Journal",
+  "sjr": "Q1",
+  "date": "2026-11-11",
+  "year": 2026,
+  "ev": "原著",
+  "authors": "Sedaghat M, Anagnostopoulou P, Nawroth JC ほか（Kassinos S）",
+  "aui": "Sedaghat Anagnostopoulou Nawroth Müller Ling Pukaluk Schneiter Sears Kassinos",
+  "summary": "培養鼻上皮細胞の高速ビデオ顕微鏡で得た線毛運動パターンと、同じ検体で測定した粘液レオロジーを組み込んだ3次元計算モデルで、健常とHYDIN関連PCDの粘液線毛クリアランスを比較した。HYDIN線毛では振幅と回復打の屈曲が低下し、気道表面液の平均輸送速度は約13分の1に低下しており、低下の主因は粘液性状よりも線毛運動の変化であった。",
+  "pmid": "43014306",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43014306/",
+  "cit": 0
+ },
+ {
   "id": 883,
   "cat": "治療・薬剤",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症における喀痰レオロジーに合わせた気道クリアランス手技の選択",
   "titleEn": "Matching airway clearance technique to sputum rheology in bronchiectasis.",
   "journal": "ERJ Open Research",
@@ -15,12 +33,13 @@
   "aui": "Sawant",
   "summary": "粘液のレオロジー（粘弾性）を薬物で変えられない場合、気道クリアランス手技を互いに置き換え可能なものとして扱うのではなく、患者のレオロジー表現型に合わせて手技を選ぶ方が有効な可能性があると論じるレター（ERJ Open Research）。抄録はPubMed上で要旨1文のみのため、詳細は原著で確認が必要。",
   "pmid": "43116047",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43116047/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43116047/",
+  "cit": 0
  },
  {
   "id": 884,
   "cat": "治療・薬剤",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "ネットワーク薬理学と実験的検証による緑膿菌関連気管支拡張症に対するベルベリンの作用機序の探索",
   "titleEn": "Integrated network pharmacology and experimental validation reveal the potential mechanisms of berberine in Pseudomonas aeruginosa-associated bronchiectasis.",
   "journal": "Naunyn-Schmiedeberg's Archives of Pharmacology",
@@ -154,9 +173,11 @@
   "date": "2026-11-17",
   "year": 2026,
   "ev": "観察研究",
-  "authors": "Jiaxun Li, Qing Wei, Fuce Lu ほか（Yan Li）",
+  "authors": "Li J, Wei Q, Lu F ほか（Li Y）",
   "summary": "PCD疑い78例のうち確定・高度疑い25例（診断時年齢中央値5歳）を解析し、96%に湿性咳嗽、68%に副鼻腔炎を認め、胸部CTで29%に気管支拡張がみられた。変異はHYDINが最多でDNAH11・DNAH5・CCNO・DNAH7が続き、DNAH7・DNAH11・HYDIN変異例で閉塞性細気管支炎様変化を初めて報告している。",
-  "url": "https://doi.org/10.3389/fmed.2026.1961853"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121687/",
+  "pmid": "43121687",
+  "aui": "Li Wei Lu Lv Chen Liu Li Zhang Su Guo Li"
  },
  {
   "id": 874,
@@ -203,9 +224,11 @@
   "date": "2026-11-01",
   "year": 2026,
   "ev": "総説",
-  "authors": "Yun Pan, Xu Li, Jintao zhang ほか（Qian Qi）",
+  "authors": "Pan Y, Li X, Zhang J ほか（Qi Q）",
   "summary": "ABPAの総IgE・A. fumigatus特異的IgE/IgG・血中好酸球数といった従来マーカーの特異度・標準化・ステロイド感受性上の限界と、HRCTでの中枢性気管支拡張・粘液栓・高吸収粘液（HAM）など画像マーカーの位置づけを、スクリーニング・診断・モニタリング・予後・治療選択の用途別に評価した総説。2型サイトカイン経路・ペリオスチン・FeNO・CEAなどの新規マーカーは生物学的製剤選択に用いるには検証不十分とし、血清・好酸球性炎症・画像表現型・治療反応を統合する実用的枠組みを提案している。",
-  "url": "https://doi.org/10.2147/jaa.s641921"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122026/",
+  "pmid": "43122026",
+  "aui": "Pan Li Zhang Qu Liu Du Qiao Zhi Gao Qi"
  },
  {
   "id": 865,
@@ -7614,7 +7637,7 @@
   "summary": "気管支拡張症に対する運動療法の効果を評価したCochrane系統的レビュー。運動耐容能・QOL・呼吸困難・増悪への影響を検討し、呼吸リハビリテーションの位置づけを整理した。",
   "pmid": "33822364",
   "url": "https://pubmed.ncbi.nlm.nih.gov/33822364/",
-  "cit": 41
+  "cit": 43
  },
  {
   "id": 469,
@@ -7725,7 +7748,7 @@
   "jpView": "好中球性炎症を共通標的とする視点は、DPP-1阻害薬（国内治験中のverducatib＝AIRTIVITY・jRCT2071250036、2026年時点未承認）のバイオマーカー戦略と直結する。国内KOLとのエンドタイプ議論の土台になる。",
   "pmid": "40639876",
   "url": "https://pubmed.ncbi.nlm.nih.gov/40639876/",
-  "cit": 17
+  "cit": 19
  },
  {
   "id": 458,
@@ -11653,7 +11676,7 @@
   "jpView": "真菌感作とBE重症度。日本ではABPMでAspergillus以外の真菌(Schizophyllum等)の関与も比較的多く、感作評価は国内の真菌関連気道疾患診療に資する。",
   "pmid": "41386457",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41386457/",
-  "cit": 3
+  "cit": 4
  },
  {
   "id": 248,
@@ -14278,7 +14301,7 @@
   "jpView": "日本発。MAC肺疾患での多細菌培養陽性が重症度・予後を反映。NTM-BE管理が課題の国内に直結する。",
   "pmid": "37775085",
   "url": "https://doi.org/10.1016/j.rmed.2023.107417",
-  "cit": 5
+  "cit": 7
  },
  {
   "id": 112,
