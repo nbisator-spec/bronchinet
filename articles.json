@@ -1,8 +1,71 @@
 [
  {
-  "id": 885,
+  "id": 886,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "titleJa": "肺結核後のCOPD様表現型：結核後肺疾患における構造的・機能的・生物学的経路",
+  "titleEn": "COPD-like phenotypes after pulmonary tuberculosis: Structural, functional and biological pathways within post-tuberculosis lung disease.",
+  "journal": "Journal of Clinical Tuberculosis and Other Mycobacterial Diseases",
+  "sjr": "Q2",
+  "date": "2026-11-20",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Zhang M, Ma F, Shang H ほか（Meng A）",
+  "aui": "Zhang Ma Shang Wu Meng",
+  "summary": "結核治癒後の持続的気流制限を「結核関連COPD」とだけ呼ぶと、併存する気管支拡張症・線維性変形・実質破壊・拡散障害などが見えにくくなるとして、結核後肺疾患（PTLD）の枠組みで疫学・生理・画像・機序のエビデンスを整理した総説。表現型の定義・原因帰属・治療後評価をつなぐ臨床推論アプローチを提示しているが、新たな検証済み分類や診断アルゴリズムではないと明記している。",
+  "pmid": "43129603",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43129603/"
+ },
+ {
+  "id": 887,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "ジエチルカルバマジン反応性の熱帯性肺好酸球増多症疑い例で順次認識されたアレルギー性気管支肺アスペルギルス症：10例のケースシリーズ",
+  "titleEn": "Sequential Recognition of Allergic Bronchopulmonary Aspergillosis after Diethylcarbamazine-Responsive Probable Tropical Pulmonary Eosinophilia: A Ten-Patient Case Series.",
+  "journal": "Nigerian Medical Journal",
+  "date": "2026-11-19",
+  "year": 2026,
+  "ev": "症例報告",
+  "authors": "Choubey S, Shankar M, Ejazi A ほか（Kumari N）",
+  "aui": "Choubey Shankar Ejazi Kumari",
+  "summary": "フィラリア流行地（インド）で熱帯性肺好酸球増多症疑いとしてジエチルカルバマジンを投与した喘息患者10例で、好酸球は中央値81%低下したが呼吸器症状と高IgEが残存し、全例が改訂ISHAM基準でABPAと診断され、7例に気管支拡張症を認めた。好酸球の大幅低下で診断を打ち切らず、症状・高IgEが残る例ではABPA併存を評価すべきと提言している（有病率や診断アルゴリズムを示すものではない）。",
+  "pmid": "43129544",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43129544/"
+ },
+ {
+  "id": 888,
   "cat": "増悪・病態",
   "isNew": true,
+  "titleJa": "緑膿菌定着気管支拡張症におけるQOLと肺機能低下の決定因子：縦断研究",
+  "titleEn": "Determinants of quality of life and pulmonary function decline in Pseudomonas aeruginosa-colonised bronchiectasis: a longitudinal study",
+  "journal": "Scientific Reports",
+  "sjr": "Q1",
+  "if": "3.9",
+  "date": "2026-11-20",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Leticia Bueno, Victoria Alcaraz-Serrano, Patricia Oscanoa-Huamán ほか（Antoni Torres）",
+  "summary": "緑膿菌（PA）定着の非CF気管支拡張症成人68例でQoL-B v3.1と肺機能を1年間3か月ごとに評価し、低BMI・慢性定着・ムコイド型PA・非閉塞型表現型がそれぞれ特定のQOL領域の早期悪化と関連した。ムコイド型PAと前年1回以上の増悪が多領域のQOL悪化の最も一貫した予測因子で、FEV1/FVC低下とも関連した。",
+  "url": "https://doi.org/10.1038/s41598-026-79910-3"
+ },
+ {
+  "id": 889,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "肺MAC症（MACLD）患者における治療開始の要因と転帰のリアルワールドエビデンス",
+  "titleEn": "Real-World Evidence of Treatment Drivers and Outcomes in Patients Diagnosed with Mycobacterium avium Complex Lung Disease (MACLD)",
+  "journal": "Open Forum Infectious Diseases（学会抄録）",
+  "date": "2026-12-01",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Kevin L. Winthrop, Catherine Waweru, Trevor Ward ほか（Diego Silva）",
+  "summary": "米国の保険請求データ（2020年1月〜2024年6月）でMACLD 5,370例を解析し、マクロライド系多剤併用療法（MDT）を開始したのは29.7%で、気管支拡張症・間質性肺疾患の併存と免疫抑制療法がMDT開始と最も強く関連した。傾向スコアマッチング後、治療群では入院・救急受診・気管支拡張症増悪がベースラインから有意に減少し、未治療群はほぼ横ばいだった（Insmed社員が共著）。",
+  "url": "https://doi.org/10.1093/ofid/ofag633.1984"
+ },
+ {
+  "id": 885,
+  "cat": "増悪・病態",
+  "isNew": false,
   "titleJa": "多層流体力学モデルによる気道表面液の解析：HYDIN関連原発性線毛運動不全症（PCD）で粘液輸送が障害される機序",
   "titleEn": "Multilayer hydrodynamic modeling of the airway surface liquid reveals impaired transport in HYDIN-related primary ciliary dyskinesia.",
   "journal": "Biophysical Journal",
@@ -177,7 +240,8 @@
   "summary": "PCD疑い78例のうち確定・高度疑い25例（診断時年齢中央値5歳）を解析し、96%に湿性咳嗽、68%に副鼻腔炎を認め、胸部CTで29%に気管支拡張がみられた。変異はHYDINが最多でDNAH11・DNAH5・CCNO・DNAH7が続き、DNAH7・DNAH11・HYDIN変異例で閉塞性細気管支炎様変化を初めて報告している。",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43121687/",
   "pmid": "43121687",
-  "aui": "Li Wei Lu Lv Chen Liu Li Zhang Su Guo Li"
+  "aui": "Li Wei Lu Lv Chen Liu Li Zhang Su Guo Li",
+  "cit": 0
  },
  {
   "id": 874,
@@ -228,7 +292,8 @@
   "summary": "ABPAの総IgE・A. fumigatus特異的IgE/IgG・血中好酸球数といった従来マーカーの特異度・標準化・ステロイド感受性上の限界と、HRCTでの中枢性気管支拡張・粘液栓・高吸収粘液（HAM）など画像マーカーの位置づけを、スクリーニング・診断・モニタリング・予後・治療選択の用途別に評価した総説。2型サイトカイン経路・ペリオスチン・FeNO・CEAなどの新規マーカーは生物学的製剤選択に用いるには検証不十分とし、血清・好酸球性炎症・画像表現型・治療反応を統合する実用的枠組みを提案している。",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43122026/",
   "pmid": "43122026",
-  "aui": "Pan Li Zhang Qu Liu Du Qiao Zhi Gao Qi"
+  "aui": "Pan Li Zhang Qu Liu Du Qiao Zhi Gao Qi",
+  "cit": 0
  },
  {
   "id": 865,
