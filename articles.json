@@ -1,8 +1,45 @@
 [
  {
+  "id": 890,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "原発性線毛運動不全症における緑膿菌除菌療法の実臨床成績：微生物学的転帰と肺機能",
+  "titleEn": "Real-world Pseudomonas aeruginosa eradication therapy in primary ciliary dyskinesia: microbiological and lung function outcomes.",
+  "journal": "European Journal of Pediatrics",
+  "sjr": "Q1",
+  "if": "2.6",
+  "date": "2026-12-03",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Bar-On O, Elazari SL, Dotan M ほか（Levine H）",
+  "aui": "Bar-On Elazari Dotan Hillel Mussaffi Mei-Zahav Stafler Jacobi Shmueli Heching Prais Levine",
+  "summary": "イスラエル単施設のPCD患者83例（うち緑膿菌陽性40例）・除菌療法91コースの後ろ向きコホート研究で、除菌成功は40.7%、小児コースで成人より高率だった（51.1% vs 30.4%、p=0.045）。除菌成功は短期のFEV1改善とは関連せず（中央値変化はいずれも0.5%）、長期的な臨床的利益の検証が必要とされた。",
+  "jpView": "本邦では吸入抗菌薬のエビデンス・適応が限られており、緑膿菌の早期除菌の進め方は国際標準と差がある領域である。PCDの小児で除菌成功率が高かった本データは、国内での緑膿菌初回検出時の対応を考える際の参考になる。",
+  "pmid": "43132946",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132946/"
+ },
+ {
+  "id": 891,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "気管支拡張症の急性増悪時における気管支肺胞洗浄液中のミトコンドリアDNA損傷と炎症マーカー",
+  "titleEn": "Mitochondrial DNA Damage and Inflammatory Markers in Bronchoalveolar Lavage Fluid during Acute Exacerbations of Bronchiectasis.",
+  "journal": "International Archives of Allergy and Immunology",
+  "sjr": "Q2",
+  "date": "2026-11-05",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Rao S, Liang W, Li H ほか（Xie C）",
+  "aui": "Rao Liang Li Xie Yuan Chen Xie",
+  "summary": "中国単施設の後ろ向き症例対照研究（急性増悪45例・安定期84例）で、増悪群のBALFではmtDNAコピー数が低く欠失率が高く、IL-6・TNF-α・CRP・IL-8が上昇していた。多変量解析でmtDNAコピー数（OR 0.289）とIL-6（OR 2.182）が増悪の独立した関連因子とされた。",
+  "pmid": "43131034",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131034/",
+  "cit": 0
+ },
+ {
   "id": 886,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "肺結核後のCOPD様表現型：結核後肺疾患における構造的・機能的・生物学的経路",
   "titleEn": "COPD-like phenotypes after pulmonary tuberculosis: Structural, functional and biological pathways within post-tuberculosis lung disease.",
   "journal": "Journal of Clinical Tuberculosis and Other Mycobacterial Diseases",
@@ -14,12 +51,13 @@
   "aui": "Zhang Ma Shang Wu Meng",
   "summary": "結核治癒後の持続的気流制限を「結核関連COPD」とだけ呼ぶと、併存する気管支拡張症・線維性変形・実質破壊・拡散障害などが見えにくくなるとして、結核後肺疾患（PTLD）の枠組みで疫学・生理・画像・機序のエビデンスを整理した総説。表現型の定義・原因帰属・治療後評価をつなぐ臨床推論アプローチを提示しているが、新たな検証済み分類や診断アルゴリズムではないと明記している。",
   "pmid": "43129603",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43129603/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43129603/",
+  "cit": 0
  },
  {
   "id": 887,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "ジエチルカルバマジン反応性の熱帯性肺好酸球増多症疑い例で順次認識されたアレルギー性気管支肺アスペルギルス症：10例のケースシリーズ",
   "titleEn": "Sequential Recognition of Allergic Bronchopulmonary Aspergillosis after Diethylcarbamazine-Responsive Probable Tropical Pulmonary Eosinophilia: A Ten-Patient Case Series.",
   "journal": "Nigerian Medical Journal",
@@ -30,12 +68,13 @@
   "aui": "Choubey Shankar Ejazi Kumari",
   "summary": "フィラリア流行地（インド）で熱帯性肺好酸球増多症疑いとしてジエチルカルバマジンを投与した喘息患者10例で、好酸球は中央値81%低下したが呼吸器症状と高IgEが残存し、全例が改訂ISHAM基準でABPAと診断され、7例に気管支拡張症を認めた。好酸球の大幅低下で診断を打ち切らず、症状・高IgEが残る例ではABPA併存を評価すべきと提言している（有病率や診断アルゴリズムを示すものではない）。",
   "pmid": "43129544",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43129544/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43129544/",
+  "cit": 0
  },
  {
   "id": 888,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "緑膿菌定着気管支拡張症におけるQOLと肺機能低下の決定因子：縦断研究",
   "titleEn": "Determinants of quality of life and pulmonary function decline in Pseudomonas aeruginosa-colonised bronchiectasis: a longitudinal study",
   "journal": "Scientific Reports",
@@ -51,7 +90,7 @@
  {
   "id": 889,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "肺MAC症（MACLD）患者における治療開始の要因と転帰のリアルワールドエビデンス",
   "titleEn": "Real-World Evidence of Treatment Drivers and Outcomes in Patients Diagnosed with Mycobacterium avium Complex Lung Disease (MACLD)",
   "journal": "Open Forum Infectious Diseases（学会抄録）",
@@ -60,7 +99,8 @@
   "ev": "観察研究",
   "authors": "Kevin L. Winthrop, Catherine Waweru, Trevor Ward ほか（Diego Silva）",
   "summary": "米国の保険請求データ（2020年1月〜2024年6月）でMACLD 5,370例を解析し、マクロライド系多剤併用療法（MDT）を開始したのは29.7%で、気管支拡張症・間質性肺疾患の併存と免疫抑制療法がMDT開始と最も強く関連した。傾向スコアマッチング後、治療群では入院・救急受診・気管支拡張症増悪がベースラインから有意に減少し、未治療群はほぼ横ばいだった（Insmed社員が共著）。",
-  "url": "https://doi.org/10.1093/ofid/ofag633.1984"
+  "url": "https://doi.org/10.1093/ofid/ofag633.1984",
+  "jpView": "肺MAC症の有病率が世界的に高い日本では、気管支拡張症を伴うMAC症の治療開始の判断は日常的な論点であり、米国の請求データで多剤併用療法の開始が29.7%にとどまった点は国内の状況と比べて読む参考になる。"
  },
  {
   "id": 885,
@@ -170,7 +210,8 @@
   "summary": "長崎大学呼吸器内科による総説で、黒色酵母E. dermatitidisがCF・気管支拡張症・NTM肺症・慢性肺アスペルギルス症などの気道検体から増えて分離されており、定着・慢性気道感染・侵襲性感染の区別が難しいことを整理した。市販酵母同定キットでの誤同定やMALDI-TOF MSの性能差などの診断障壁を挙げ、臨床・画像との対比、長期真菌培養、分子同定、感受性試験を軸とする実践的な診断の枠組みを提案している。",
   "pmid": "43107703",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43107703/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "長崎大学からの総説で、気管支拡張症やNTM肺症の気道検体から分離される黒色酵母を、定着と感染に分けて考える枠組みを国内から示した。日本ではアスペルギルス以外の真菌（Schizophyllum等）が関わるABPMも比較的多いとされ、真菌の正確な同定は国内の診療でも課題となる。"
  },
  {
   "id": 879,
@@ -320,7 +361,8 @@
   "ev": "総説",
   "authors": "朝倉 崇徳",
   "summary": "2025年ERSガイドラインを概説し、粘液の過濃縮と粘液線毛クリアランス障害を軸に、気道クリアランス手技・運動療法・喀痰調整薬・感染炎症制御の組み合わせ方と、BSI・FACEDでは捉えにくい疾患活動性の経時評価の重要性を論じる講演抄録。成人に潜むPCDの診断戦略（鼻腔NO・遺伝学的検査・線毛運動解析・電顕）と、国内承認DPP1阻害薬を既存治療にどう組み込むかも検討する。",
-  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_135s_1/_article/-char/ja/"
+  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_135s_1/_article/-char/ja/",
+  "jpView": "国内学会での講演で、ERS 2025ガイドラインを国内の診療にどう当てはめるかを、成人のPCDの診断や、国内で2026年に承認されたDPP-1阻害薬（ブレンソカチブ）の既存治療との組み合わせ方まで含めて論じている。"
  },
  {
   "id": 867,
@@ -346,7 +388,8 @@
   "ev": "総説",
   "authors": "田辺 直也",
   "summary": "COPDと気管支拡張症の併存はROSE基準で診断され、併存例は好中球性炎症やProteobacteria優位の細菌叢を示し、増悪頻度や生命予後の悪化と関連することを概説する講演抄録。粘液栓スコア、気道径対肺動脈径比、気管支先細り欠如、健常者データに基づく気道径正常上限値を用いた新規定量法など、CTによる定量評価の臨床的意義を紹介する。",
-  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_136s_1/_article/-char/ja/"
+  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_136s_1/_article/-char/ja/",
+  "jpView": "国内学会での講演で、COPDと気管支拡張症の併存とCTによる定量評価を扱う。JRS COPDガイドライン第7版2026はCT上のmucus pluggingを独立した予後因子として認めており、粘液栓のCT評価は国内の指針とも合致する。"
  },
  {
   "id": 869,
@@ -359,7 +402,8 @@
   "ev": "総説",
   "authors": "南宮 湖",
   "summary": "NTMの定着・持続感染がマクロファージ・好中球集積や炎症性サイトカイン・MMPの過剰産生を介して気管支壁を分解し、肉芽腫形成や分泌物うっ滞、線毛運動不全と相まって不可逆的な拡張と「慢性感染－組織破壊－気管支拡張－宿主防御能低下」の悪循環を形成する機序を概観する講演抄録。抗酸菌治療に加え、気道炎症やリモデリングを標的とする病態制御戦略の可能性を論じる。",
-  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_136s_2/_article/-char/ja/"
+  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_136s_2/_article/-char/ja/",
+  "jpView": "国内学会での講演で、NTMの多い日本で重要なNTM感染と気管支拡張症の悪循環の機序を整理した。JRS 2025がマクロライド開始前のNTM除外を求める背景（CAM・AZMはNTM症のキードラッグ）を理解するうえでも基礎になる。"
  },
  {
   "id": 870,
@@ -372,7 +416,8 @@
   "ev": "総説",
   "authors": "髻谷 満",
   "summary": "気道クリアランスはガイドラインでも推奨される呼吸リハの重要な要素だが、実臨床では指導が十分でないとし、喀痰・画像所見・生活背景を評価して個別に手技を選択・指導する重要性を述べる講演抄録。呼吸リハの位置づけとエビデンス、臨床上の課題を症例を交えて整理する。",
-  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_183s_1/_article/-char/ja/"
+  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_183s_1/_article/-char/ja/",
+  "jpView": "国内学会（日本呼吸ケア・リハビリテーション学会）での講演で、気道クリアランスの個別指導が国内の実臨床では十分に行われていないという、国内の診療の課題を扱っている。"
  },
  {
   "id": 871,
@@ -419,7 +464,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43104850/",
   "pmid": "43104850",
   "aui": "Alkarni McHugh Smith Pfeffer Breen Lipman Lowe",
-  "cit": 0
+  "cit": 0,
+  "jpView": "日本は肺NTM症（特にMAC）の有病率が世界的に高く、NTM症と気管支拡張症の重なりは本邦の主要な課題である。NTM肺症で好中球関連の炎症マーカーが高いという知見は、国内に多いNTM合併気管支拡張症の病態を理解する手掛かりになる。"
  },
  {
   "id": 863,
@@ -471,7 +517,7 @@
   "ev": "RCT",
   "authors": "PA Flume, JJ Tolle, GM Solomon ほか（J. D. Chalmers）",
   "summary": "ASPEN試験（年2回以上増悪の成人、ブレンソカチブ10mg・25mg・プラセボを52週）のQOL-B呼吸器症状スコア9項目を事後解析し、特に25mgで全項目の改善がみられ、52週時のプラセボとの差は咳嗽・鼻閉感（congestion）・呼吸困難・喀痰の色で大きかった。試験中の増悪の有無・回数・重症度にかかわらずプラセボより症状改善がみられたと報告している（Insmed関連研究者による学会抄録）。",
-  "jpView": "国内でも2026年8月に承認・10月に薬価収載されたブレンソカチブについて、増悪抑制に加え症状（咳嗽・喀痰の色）改善のデータが学会で積み上げられており、国内の医師説明でも症状面の訴求が予想される。",
+  "jpView": "国内でも2026年8月に承認・10月に薬価収載されたブレンソカチブについて、増悪抑制に加え症状（咳嗽・喀痰の色）改善のデータが学会で報告されており、症状面の効果に関するエビデンスが蓄積しつつあり、国内の診療で症状の改善をどう評価するかを考えるうえでも参考になる。",
   "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.66"
  },
  {
@@ -487,7 +533,8 @@
   "ev": "RCT",
   "authors": "PA Flume, Stefano Aliberti, Pieter Goeminne ほか（JD Chalmers）",
   "summary": "ASPEN試験で喀痰NSPデータのある326例を解析し、BEST日誌の喀痰膿性度が高いほど喀痰中の好中球エラスターゼ・カテプシンG・PR3活性が高く、疾患活動性も高かった。ブレンソカチブは全ての膿性度カテゴリーでプラセボよりNE活性を大きく低下させ、重症増悪時の喀痰膿性度スコアも低下させたと報告している。",
-  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.64"
+  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.64",
+  "jpView": "ブレンソカチブは国内で2026年8月に承認、10月に薬価収載された（ブリヌスプリ錠25mg）。ASPENには日本人サブグループ（jRCT2031210048）も参加しており、喀痰の色という日常診療で把握しやすい指標と炎症の関係は、国内で症状を評価するうえでも参考になる。"
  },
  {
   "id": 843,
@@ -529,7 +576,8 @@
   "ev": "観察研究",
   "authors": "RC Hull, H Richardson, H Lind ほか（J. D. Chalmers）",
   "summary": "EMBARC-BRIDGEの安定期気管支拡張症489例の喀痰をBioFire肺炎パネルで解析し、72%に細菌感染を認め（インフルエンザ菌32%・緑膿菌24%・黄色ブドウ球菌13%）、緑膿菌の21%・インフルエンザ菌の49%は培養で見逃されていた。緑膿菌はCXCL10・CXCL9等のケモカイン低下とIL-1β・MMP1等の上昇、インフルエンザ菌はIL-1β・TNF主体の炎症と関連するなど、病原体ごとに異なる炎症プロファイルが示された。",
-  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.61"
+  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.61",
+  "jpView": "本邦BE 147例の報告でも検出菌は緑膿菌が最多だった（JRS 2025ガイドライン所収）。培養で見逃される緑膿菌・インフルエンザ菌が少なくないという分子検出のデータは、国内での喀痰検査の解釈を考える際の参考になる。"
  },
  {
   "id": 846,
@@ -599,7 +647,8 @@
   "ev": "観察研究",
   "authors": "N Sulaiman, Anushka Jaffer, N Alotaibi ほか（ML Lipman）",
   "summary": "英国単施設で未治療のNTM-PD 21例（MAC 71%）とNTM非感染の気管支拡張症22例を比較し、NTM-PDでは寝汗・食欲不振が多く、QOL-Bの身体機能・役割機能が低く、除脂肪量指数と6分間歩行距離（365.5対427m）も低かった。一方で慢性咳嗽や呼吸筋力・抑うつは同程度で、気管支拡張症の非薬物療法をNTM-PDにも応用しうることが示唆された。",
-  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.219"
+  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.219",
+  "jpView": "日本は肺NTM症の有病率が世界的に高く、本邦BE 147例の報告でも基礎疾患の18%がNTM症だった（JRS 2025ガイドライン所収）。NTM-PDで栄養状態や運動耐容能の低下が目立つという比較データは、国内のNTM合併例で気道クリアランスやリハビリなどの非薬物療法を考える際の参考になる。"
  },
  {
   "id": 851,
@@ -703,7 +752,8 @@
   "ev": "メタ解析・SR",
   "authors": "David S. Y. Ong, Johannes C.C.M. in ’t Veen, Sigrid E. van Brummelen ほか（Johanna P. M. van der Valk）",
   "summary": "緑膿菌定着の非CF気管支拡張症に対する除菌・抑制治療（いずれも吸入抗菌薬）を検討した7研究のシステマティックレビューで、喀痰中の菌量・肺機能に効果を示した研究はなく、増悪減少はゲンタマイシン吸入と吸入用二重放出シプロフロキサシンの2研究、入院減少はトブラマイシン吸入の1研究のみだった。増悪・入院・QOLへの効果は最小限にとどまると結論している（オランダ）。",
-  "url": "https://doi.org/10.1186/s12890-026-04723-z"
+  "url": "https://doi.org/10.1186/s12890-026-04723-z",
+  "jpView": "本邦では吸入抗菌薬（トブラマイシン等）の気管支拡張症でのエビデンス・適応が限られ、国際標準との差がある。除菌・抑制治療の効果が増悪・入院・QOLで限定的だったという本SRは、国内で緑膿菌定着例の治療方針を検討する際の参照になる。"
  },
  {
   "id": 858,
@@ -718,7 +768,8 @@
   "ev": "観察研究",
   "authors": "Shital Vishnu Patil, Gajanan Gondhali, Rajesh Patil",
   "summary": "インドの2施設で、前年3回以上増悪し耐性菌（主に多剤耐性グラム陰性菌）を有する非CF気管支拡張症の入院例144例を、主治医判断で標準治療＋培養ガイド下アミカシン吸入（72例）と標準治療のみ（72例）に分けて52週追跡した観察研究で、アミカシン群は入院期間が短く（7.48対12.50日）、重症増悪も少なかった（8対26件）。腎毒性などの重大な全身性有害事象はみられなかったが、非ランダム化の比較である。",
-  "url": "https://doi.org/10.29333/ejgm/19896"
+  "url": "https://doi.org/10.29333/ejgm/19896",
+  "jpView": "気管支拡張症に対する吸入抗菌薬は、国内ではエビデンス・適応が限られる（2026年時点）。多剤耐性菌を有する頻回増悪例での吸入アミカシンの観察データとして、非ランダム化という限界も含めて読む必要がある。"
  },
  {
   "id": 859,
@@ -874,7 +925,8 @@
   "summary": "MAC-PDの病態・危険因子・臨床像・診断基準・鑑別・薬物療法・支持療法を一般臨床医向けに概説した総説で、高齢男性の構造的肺疾患に多い線維空洞型と高齢女性に多い結節・気管支拡張型の2病型を整理している。診断は2020年ATS/ERS/ESCMID/IDSAガイドラインの臨床・画像・微生物学的基準に基づき、治療はマクロライドを軸とする3剤併用を培養陰性化後12か月以上継続し、気道クリアランス・栄養支援・環境因子の是正も管理の柱とする。",
   "pmid": "43070658",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43070658/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "日本は肺MAC症の有病率が世界的に高い。本総説の治療の軸であるCAM・AZMはNTM症のキードラッグであるため、JRS『咳嗽・喀痰の診療ガイドライン2025』は気管支拡張症へのマクロライド少量長期療法でEMを第一選択とし、開始前に喀痰抗酸菌培養でNTM感染を除外するよう求めている。"
  },
  {
   "id": 835,
@@ -928,7 +980,8 @@
   "summary": "前年2回以上の増悪と連日の喀痰がある気管支拡張症患者29例を、3週間の在宅指導後に振動性PEPと自律性排痰法を12か月間自己実施する群（月1回の理学療法士訪問）と教育のみの群に割り付けた単盲検RCTで、12か月時のLCQ改善（群間差5.4、95%CI 2.8〜8.0）とQOL-B呼吸器症状の改善（群間差16.9）を認めた。重症度調整後の初回増悪までの期間も延長した（中央値123日 vs 71日、HR 0.89）が、運動耐容能・増悪回数・入院などその他の項目に差はなかった。",
   "pmid": "43063544",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43063544/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "国内学会でも気道クリアランスの個別指導が実臨床で不足していると指摘されており（本ポータル収録の2026年日本呼吸ケア・リハビリテーション学会の講演）、在宅での継続指導の効果を示したRCTとして参考になる。"
  },
  {
   "id": 831,
@@ -1021,7 +1074,8 @@
   "summary": "千葉大学大学院医学研究院アレルギー・臨床免疫学からの症例報告で、小児期から反復気道感染があった27歳男性に新規のBTKヘミ接合フレームシフト変異（c.90del）を同定し、X連鎖無ガンマグロブリン血症と確定診断した。免疫グロブリン補充後に肺炎は消退したが気管支拡張は残存し、成人の気管支拡張症でも原因検索として本症を考慮する必要性を示した。",
   "pmid": "43051895",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43051895/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "千葉大学からの国内症例。JRS『咳嗽・喀痰の診療ガイドライン第2版2025』が示す本邦BE 147例の基礎疾患では特発性が34%と最多であり、原因不明とされた成人例でも免疫不全の検索を考える意義を示す。"
  },
  {
   "id": 821,
@@ -1191,7 +1245,8 @@
   "summary": "滋賀医科大学呼吸器内科による総説で、EGPAの胸部CT所見を実質病変（一過性すりガラス影・末梢浸潤影・結節）、中枢気道病変（気管支壁肥厚・気管支拡張・粘液栓）、末梢気道病変（モザイク・エアトラッピング）に整理し、ANCA陽性/陰性での表現型の違いを解説する。慢性好酸球性肺炎やABPAなど他の好酸球性肺疾患との鑑別も論じ、CT所見は臨床像・検査値・ANCA状態と併せて解釈すべきとしている。",
   "pmid": "43044323",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43044323/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "滋賀医科大学からの総説で、気管支拡張・粘液栓を示す好酸球性疾患のCT所見を国内から整理した。日本ではアスペルギルス以外の真菌によるABPMも比較的多いとされ、好酸球性の気道病変を鑑別する際の参考になる。"
  },
  {
   "id": 816,
@@ -1362,7 +1417,8 @@
   "summary": "粘液栓・好酸球性炎症・気管支拡張症を来すABPAについて、2024年ISHAM基準（A. fumigatus感作と総IgE≥500 IU/mL）を含む疫学・病態・診断・画像・治療を概説した総説。急性期はプレドニゾロンまたはイトラコナゾール単剤が基本で併用は反復増悪例に限り、抗IgE・抗IL-5/IL-5Rα・抗IL-4Rα製剤は治療依存例で使用が増えているが根拠は主に観察研究にとどまるとしている。",
   "pmid": "43022731",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43022731/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "日本ではアスペルギルス以外の真菌（Schizophyllum等）が関わるABPMが比較的多いとされ、A. fumigatusへの感作を軸とするISHAM 2024基準を国内の患者に当てはめる際は、原因真菌の違いに留意が必要になる。"
  },
  {
   "id": 806,
@@ -2641,7 +2697,7 @@
   "authors": "L E, Riff C, DiGiandomenico A ほか",
   "aui": "L Riff DiGiandomenico Reid Dsilva Kehl Kim Patnaik Keller Pehrson Rosengren Zhou Stamou Zhang Ryan Baldry Abreu Husain Cartwright de Mendez Goldwater Brailsford Hughes",
   "summary": "gremubamabにFc N3Y置換を加えて半減期を延長したAZD0292は、前臨床でgremubamab同等の機能活性とFcRnトランスジェニックマウスで約55%低いクリアランスを示した（AstraZeneca）。健康成人32例（実薬24例・プラセボ8例、100〜2,000mg単回静注）の第I相では概ね忍容性良好で、輸注関連反応は高用量の軽度〜中等度のみ、幾何平均半減期24〜47日（暫定値）、治療下発現の抗薬物抗体は検出されなかった。",
-  "jpView": "AZD0292は慢性緑膿菌保菌の気管支拡張症を対象とした試験が国内でも募集中で（jRCT2071260021、日本人健康被験者試験jRCT2071250102は募集終了、2026年時点）、DPP-1阻害薬とは異なる非抗菌薬の抗緑膿菌アプローチとして競合ランドスケープを押さえる基礎資料となる。半減期24〜47日は長い投与間隔を示唆するが、患者集団での薬物動態確認が前提と著者自身が述べている。",
+  "jpView": "AZD0292は慢性緑膿菌保菌の気管支拡張症を対象とした試験が国内でも募集中で（jRCT2071260021、日本人健康被験者試験jRCT2071250102は募集終了、2026年時点）、DPP-1阻害薬とは異なる非抗菌薬の抗緑膿菌アプローチとして、開発品目を整理するうえでの基礎資料となる。半減期24〜47日は長い投与間隔を示唆するが、患者集団での薬物動態確認が前提と著者自身が述べている。",
   "pmid": "42853976",
   "url": "https://doi.org/10.1093/infdis/jiag500",
   "cit": 0
@@ -3080,7 +3136,8 @@
   "summary": "イタリアのグループによるナラティブレビューで、COPD・CF・気管支拡張症などの粘液閉塞性肺疾患に用いるN-acetylcysteine・erdosteine・carbocisteine・bromhexine・ambroxol・dornase alfaについて、ジスルフィド結合切断、ムチン糖鎖修飾の調節、サーファクタント分泌促進、細胞外DNA分解といった作用と抗酸化・抗炎症作用を整理した。NAC・erdosteineのCOPD増悪減少などの臨床エビデンスを踏まえつつ、粘液病態の主要因を標的とした機序・表現型に基づく処方への移行を提唱している。",
   "pmid": "42198355",
   "url": "https://doi.org/10.3390/ph19050681",
-  "cit": 2
+  "cit": 2,
+  "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は、L-カルボシステイン等の喀痰調整薬について、BEでのルーチン使用は「エビデンスが不十分」としている（RCT 4本528例のSR）。薬理作用と臨床転帰を分けて評価する本総説は、国内GLの判断と照らして読める。"
  },
  {
   "id": 708,
@@ -3246,7 +3303,8 @@
   "summary": "福島県立医科大学会津医療センターからの報告で、40歳で非アトピー型喘息と診断され吸入ステロイド/LABAで長期安定していた女性に、73歳時の胸部CTで左下葉気管支（B8・B9）の中枢性気管支拡張を伴う高吸収粘液栓を認め、総IgE・アスペルギルス特異的IgEの上昇とIgG抗体陽性からABPAと診断した。経口ステロイドで粘液栓は消失したが16か月後に同一気管支で再発しており、長期安定期の非アトピー患者でも新規感作でABPAが生じうること、胸部X線で見えない高吸収粘液栓の発見にCTが有用であることを示した。",
   "pmid": "41967937",
   "url": "https://doi.org/10.15036/arerugi.75.153",
-  "cit": 0
+  "cit": 0,
+  "jpView": "福島県立医科大学会津医療センターからの国内症例で、長期安定した喘息でも新たな感作でABPAが生じうることを示した。日本ではアスペルギルス以外の真菌（Schizophyllum等）によるABPMも比較的多いとされ、高吸収粘液栓をみたときの鑑別の幅を考える参考になる。"
  },
  {
   "id": 717,
@@ -3415,7 +3473,7 @@
   "authors": "Flume PA, Maselli DJ",
   "aui": "Flume Maselli",
   "summary": "MUSCとUT Health San Antonioの専門家によるポッドキャスト形式の論説で、気管支拡張症の多様な原因と悪循環（vicious vortex）の病態、原因検索・喀痰培養・肺機能検査による評価、症状緩和・増悪減少・QOL向上・進行抑制を目標とした共同意思決定と多面的治療を論じた。好中球性炎症が残るアンメットニーズに対し、FDAで12歳以上に承認されたDPP1阻害薬brensocatib（ASPENで増悪を減らし25 mgで肺機能低下を抑制）に加え、verducatib・HSK31858、ensifentrine、itepekimabが開発中であると紹介した。",
-  "jpView": "米国の主要KOLによるパイプライン俯瞰で、verducatib（Boehringer）を含む後続薬の位置づけを把握できる。国内ではbrensocatib（Insmed、ブリヌスプリ錠25mg）が2026年8月24日に承認、10月14日に薬価収載され、verducatibはAIRTIVITY（jRCT2071250036）で実施中（2026年10月時点）。",
+  "jpView": "米国の専門家による開発パイプラインの概観で、verducatib（Boehringer）を含む開発中の薬剤の状況を把握できる。国内ではbrensocatib（Insmed、ブリヌスプリ錠25mg）が2026年8月24日に承認、10月14日に薬価収載され、verducatibはAIRTIVITY（jRCT2071250036）で実施中（2026年10月時点）。",
   "pmid": "41269659",
   "url": "https://doi.org/10.1007/s41030-025-00330-1",
   "cit": 0
@@ -3918,7 +3976,8 @@
   "summary": "東北大学病院臓器移植医療部による総説で、肺移植の周術期を通じた呼吸器培養・気道マイクロバイオームの変化を整理し、ドナー由来・レシピエント保菌の再定着・院内獲得などを区別する臨床解釈の枠組みを提案した。移植前のレシピエント保菌（特に多剤耐性グラム陰性菌）はドナー培養陽性単独より早期肺炎・短期予後と一貫して関連し、CFや気管支拡張症では残存リザーバーからの再定着が起こりやすく、緑膿菌・NTM等の持続検出は症状・画像・肺機能と合わせて解釈すべきとしている。",
   "pmid": "42804531",
   "url": "https://doi.org/10.1111/ctr.70702",
-  "cit": 0
+  "cit": 0,
+  "jpView": "東北大学病院からの総説。NTMの有病率が世界的に高い日本では、肺移植の前後に気道からNTMや緑膿菌が検出され続けたときの解釈は国内の移植医療でも実際的な論点であり、その整理の枠組みとして参考になる。"
  },
  {
   "id": 670,
@@ -4247,7 +4306,8 @@
   "summary": "世界の主要な気管支拡張症レジストリで原因としてのCOPD・喘息の割合を比較したレター（Valencia La Fe病院）で、COPDは中国1.5%〜米国29%、喘息は豪州3.4%〜米国20%と大きな差があり、診断定義やNTM紹介例の多い米国レジストリの特性などが背景と考察した。スペインの歴代レジストリでは2011年以降に両疾患の割合が増加し現在は喘息7.8%・COPD10.9%（傾向p<0.001）、COPDではFEV1重症度が高いほど割合が上昇（最重症28%）した。",
   "pmid": "42781407",
   "url": "https://doi.org/10.36416/1806-3756/e20250316",
-  "cit": 0
+  "cit": 0,
+  "jpView": "原因として喘息が占める割合はレジストリによって大きく異なり、JRS 2025も喘息合併がEMBARC 31%に対し本邦の報告では7%と低いことを挙げている。欧米のデータを国内の患者に当てはめる際は、症例構成の違いに注意が要る。"
  },
  {
   "id": 656,
@@ -4455,7 +4515,8 @@
   "summary": "既存の気管支拡張症・NTM肺疾患のガイドラインは専門医評価・高度診断・高額治療へのアクセスを前提としており、資源の限られた医療システムでは実装が困難である。Bronchiectasis and NTM Care Center Networkの経験に基づき、早期認識を支える診断経路、高リスク患者を優先する共同管理モデル、エビデンスに基づく治療への現実的アプローチなど4領域からなる適応の枠組みを提案する総説。",
   "pmid": "42762987",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42762987/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "NTM有病率が世界的に高い日本では、気管支拡張症とNTM症の重なりが診療上の大きな課題であり、専門施設以外も含めて両者を一体で診る体制を考えるうえで参考になる枠組みである。"
  },
  {
   "id": 643,
@@ -4588,7 +4649,8 @@
   "summary": "気管支拡張症診療の進歩に伴い、未診断の原発性免疫不全がその背景因子として認識されつつあることを整理した総説。ガイドラインは気管支拡張症患者における免疫不全評価の必要性を強調するが実臨床での評価は依然ばらつきがあり、免疫グロブリン補充療法などの治療機会を逃している可能性があると指摘する。",
   "pmid": "42755263",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42755263/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』が示す本邦BE 147例では特発性が34%と最多で、免疫不全など治療につながる原因の検索が国内でも十分かを見直すきっかけになる総説である。"
  },
  {
   "id": 636,
@@ -4955,7 +5017,7 @@
   "ev": "総説",
   "authors": "上田 航大・松山 政史",
   "summary": "気管支拡張症における好中球性炎症を標的とした新規治療薬の動向を、DPP-1（カテプシンC）阻害薬を中心に概説する特集総説。ブレンソカチブ・ベルジュカチブ等の開発状況を踏まえ、好中球セリンプロテアーゼ抑制による抗炎症アプローチの位置づけを整理している。",
-  "jpView": "DPP-1阻害薬の国内学術的位置づけを整理した専門家による総説であり、好中球性炎症標的治療の国内MSL活動における文脈整理に有用。",
+  "jpView": "DPP-1阻害薬の国内での学術的な位置づけを整理した専門家による総説であり、好中球性炎症を標的とする治療の国内の文脈を理解するのに有用。",
   "pmid": "",
   "url": "https://cir.nii.ac.jp/crid/1390309437446903168"
  },
@@ -5271,7 +5333,7 @@
   "authors": "Kim DH, Purighalla S, Jarand J, Smith M, Cooper R, Walker BL, Thornton CS",
   "aui": "Kim Purighalla Jarand Smith Cooper Walker Thornton",
   "summary": "カナダの気管支拡張症・NTM感染レジストリのデータを用いた解析で、気管支拡張症患者は心血管リスク負荷が大きく、スクリーニング実施率は高いものの3人に1人が10年心血管リスクの中等度〜高度に該当した。心血管リスク評価を気管支拡張症の診療パスに組み込む必要性を指摘している。",
-  "jpView": "気管支拡張症の全身性炎症と心血管リスクの関連は日本の実臨床でも見落とされやすく、慢性気道疾患の併存症管理としてMSLが循環器リスク評価の意義を提示する余地がある。",
+  "jpView": "気管支拡張症の全身性炎症と心血管リスクの関連は日本の実臨床でも見落とされやすく、慢性気道疾患の併存症管理における循環器リスク評価の意義を示す知見である。",
   "pmid": "42707553",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42707553/",
   "cit": 0
@@ -6039,7 +6101,7 @@
   "authors": "Zhong NS, Cao J, Feng Y ほか",
   "aui": "Zhong Cao Feng Liu Zhang Ye Liang Shen Bao Yang Min Jiang Qiu Liang Liu Dong Song Wang Huang Li Sun Liu Guan",
   "summary": "DPP-1(カテプシンC)阻害薬フロレンソカチブ(旧称HSK31858)について、中国人気管支拡張症成人を対象とした第3相HOPE-BE試験のプロトコルとベースライン特性を報告。中国67施設から700例(女性60.4%)が登録され、79.9%が年2回・20.1%が3回以上の増悪歴を有し、27.4%が培養陽性であった。",
-  "jpView": "HSK31858(中国Haisco社)が「フロレンソカチブ」と命名されたことが判明。本邦展開情報はないが、Brensocatib(Insmed)・Verducatib(BI)に続くDPP-1阻害薬クラス3剤目の大規模第3相であり、同クラス全体のエビデンス蓄積・競合状況として注視すべき。",
+  "jpView": "HSK31858(中国Haisco社)が「フロレンソカチブ」と命名されたことが判明。本邦展開情報はないが、Brensocatib(Insmed)・Verducatib(BI)に続くDPP-1阻害薬クラス3剤目の大規模第3相であり、同クラス全体のエビデンス蓄積の観点から注目される。",
   "pmid": "42639008",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42639008/",
   "cit": 3
@@ -6427,7 +6489,8 @@
   "summary": "βENaCトランスジェニックマウス(COPD・CF・気管支拡張症に共通するムコ閉塞性肺疾患モデル)を用い、去痰薬カルボシステインの短期投与効果を検討した。粘液産生促進因子(IL-13/IL-17)やMuc5ac/Muc5bの低下、単球・マクロファージ亜集団の変化を認めたが、確立した肺傷害・炎症そのものの改善には至らなかった。",
   "pmid": "42596503",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42596503/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は、カルボシステイン等の喀痰調整薬のBEでのルーチン使用を「エビデンスが不十分」としており、本研究はマウスモデルでの機序の知見にとどまる点に留意が必要。"
  },
  {
   "id": 538,
@@ -6934,7 +6997,7 @@
   "authors": "Kawasaki H, Tobino K",
   "aui": "Kawasaki Tobino",
   "summary": "福岡県飯塚病院からの単施設症例集積研究。構造的気道疾患（気管支拡張症2例、中葉症候群、びまん性汎細気管支炎など）を有する成人7例の喀痰からPasteurella multocida（多くはネコ・イヌ接触歴あり）が検出され、症状増悪時の検出例は狭域ペニシリン系抗菌薬に良好に反応した一方、無症状例は保菌と判断された。感染と保菌を鑑別する実践的な枠組みを示し、動物接触歴のある構造的肺疾患患者における抗菌薬適正使用の参考になりうる。",
-  "jpView": "動物接触歴のある気管支拡張症患者で喀痰にP. multocidaが検出された際、症状の有無で真の感染と保菌を鑑別する視点はMSL活動でも有用な切り口となりうる。国内単施設・症例数7例（うち気管支拡張症2例）の小規模研究であり、エビデンスレベルは限定的な点に留意。",
+  "jpView": "動物接触歴のある気管支拡張症患者で喀痰にP. multocidaが検出された際、症状の有無で真の感染と保菌を鑑別する視点は臨床上有用な切り口となりうる。国内単施設・症例数7例（うち気管支拡張症2例）の小規模研究であり、エビデンスレベルは限定的な点に留意。",
   "scope": "他疾患",
   "pmid": "41485919",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41485919/",
@@ -7011,7 +7074,7 @@
   "authors": "Treadway MT, Marino AB, Theroux JD ほか",
   "aui": "Treadway Marino Theroux Drake",
   "summary": "2025年後半に米FDAが承認したプライマリケア関連の新薬をまとめたアップデート記事で、気管支拡張症治療薬ブレンソカチブ(Brinsupri)、エリンザネタント(Lynkuet)、ゾリフロダシン(Nuzolvence)などが取り上げられている。ブレンソカチブは経口DPP-1(カテプシンC)阻害薬として、非嚢胞性線維症気管支拡張症における初のクラス承認薬として紹介されている。",
-  "jpView": "国内ではbrensocatib（Insmed、ブリヌスプリ錠25mg）が2026年8月24日に承認、10月14日に薬価収載され、同じDPP-1阻害薬クラスで治験中のベルジュカチブ（ベーリンガーインゲルハイム、AIRTIVITY試験）とのクラス内競合ポジショニングが注目点となる（2026年10月時点）。",
+  "jpView": "国内ではbrensocatib（Insmed、ブリヌスプリ錠25mg）が2026年8月24日に承認、10月14日に薬価収載された。同じDPP-1阻害薬クラスではベルジュカチブ（ベーリンガーインゲルハイム、AIRTIVITY試験）が治験中であり、クラス全体のエビデンスの蓄積が注目点となる（2026年10月時点）。",
   "pmid": "42535700",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42535700/",
   "cit": 0
@@ -7467,7 +7530,7 @@
   "authors": "Thomson R, Thornton C, Aksamit T ほか",
   "aui": "Thomson Thornton Aksamit Barker Basavaraj Burr Hill Jarand Lee Metersky Moores Morimoto O'Donnell Smith Somayaji Tino Frazer-Green",
   "summary": "成人非CF気管支拡張症の治療について、8つのPICO設問への系統的レビュー（47研究）とGRADE手法・修正Delphi法によりACCPが策定した臨床診療ガイドライン。13推奨はすべて条件付きで、エビデンスの確実性が中等度なのは長期マクロライドと長期ブレンソカチブ（いずれも頻回増悪例に提案）の2つのみ、長期アトルバスタチンとrhDNaseは非推奨、頻回増悪例（年2回以上）への3ヶ月以上の吸入抗菌薬・喀血へのトラネキサム酸・気道クリアランス（ELTGOL/ACB、動的PEP、高張食塩水吸入、HFCWO）・局所病変で難治例への外科的切除を条件付きで提案し、緑膿菌初回分離時の除菌療法は「エビデンス不十分」として賛否いずれの推奨も行わなかった。",
-  "jpView": "日本人専門医（森本耕三氏・複十字病院／結核予防会）がパネル参加しており、国内に独立した非CF気管支拡張症ガイドラインが無い中（2026年時点）でERS 2025・BTSと並ぶ参照基準となりうるが、長期マクロライドは喀痰NTM陽性例では禁忌で開始前スクリーニングが求められる点はNTM有病率の高い日本でとくに実装上の要点となる。MSL上の最重要点は、ブレンソカチブの推奨が「DPP-1阻害薬クラス」ではなく同薬に限定され、単剤データからクラス効果は仮定できず他のDPP-1阻害薬の開発完了に伴い推奨は見直され得ると明記されたことである。",
+  "jpView": "日本人専門医（森本耕三氏・複十字病院／結核予防会）がパネル参加しており、国内に独立した非CF気管支拡張症ガイドラインが無い中（2026年時点）でERS 2025・BTSと並ぶ参照基準となりうるが、長期マクロライドは喀痰NTM陽性例では禁忌で開始前スクリーニングが求められる点はNTM有病率の高い日本でとくに実装上の要点となる。とくに重要な点は、ブレンソカチブの推奨が「DPP-1阻害薬クラス」ではなく同薬に限定され、単剤データからクラス効果は仮定できず他のDPP-1阻害薬の開発完了に伴い推奨は見直され得ると明記されたことである。",
   "pmid": "42480819",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42480819/",
   "cit": 4
@@ -7810,7 +7873,7 @@
   "authors": "Chalmers JD, Mall MA, Nielsen KG ほか",
   "aui": "Chalmers Mall Nielsen Chang Aliberti Blasi Korkmaz Lorent Taggart Loebinger",
   "summary": "気管支拡張症の好中球由来バイオマーカー（好中球エラスターゼ活性等）を、疾患活動性の評価と共通の治療標的の同定に活かす視点を整理した総説。好中球性炎症とCatC（DPP-1）阻害の位置づけを論じた。",
-  "jpView": "好中球性炎症を共通標的とする視点は、DPP-1阻害薬（国内治験中のverducatib＝AIRTIVITY・jRCT2071250036、2026年時点未承認）のバイオマーカー戦略と直結する。国内KOLとのエンドタイプ議論の土台になる。",
+  "jpView": "好中球性炎症を共通標的とする視点は、DPP-1阻害薬（国内治験中のverducatib＝AIRTIVITY・jRCT2071250036、2026年時点未承認）のバイオマーカー研究と関係が深い。国内の専門家とのエンドタイプに関する学術的な議論の土台になる。",
   "pmid": "40639876",
   "url": "https://pubmed.ncbi.nlm.nih.gov/40639876/",
   "cit": 19
@@ -7831,7 +7894,7 @@
   "authors": "Chalmers JD, Mall MA, Chotirmall SH ほか",
   "aui": "Chalmers Mall Chotirmall O'Donnell Flume Hasegawa Ringshausen Watz Xu Shteinberg McShane",
   "summary": "気管支拡張症における好中球セリンプロテアーゼ（NE・カテプシンG・PR3）を標的とする治療戦略の総説。慢性的なNSP活性過剰が構造的肺破壊を招く機序と、CatC（DPP-1）阻害を含む介入の意義を論じた。",
-  "jpView": "NSP（NE・カテプシンG・PR3）標的化を体系化した総説。DPP-1阻害というクラスの科学的根拠を把握でき、国内未承認段階でのverducatib（Boehringer）の医学的支持の強さを語る材料になる。",
+  "jpView": "NSP（NE・カテプシンG・PR3）標的化を体系化した総説。DPP-1阻害というクラスの科学的根拠を把握できる（verducatib〔Boehringer〕は2026年時点で国内未承認）。",
   "pmid": "39467608",
   "url": "https://pubmed.ncbi.nlm.nih.gov/39467608/",
   "cit": 45
@@ -7934,7 +7997,7 @@
   "authors": "Chalmers JD, Badorrek P, Diefenbach C ほか",
   "aui": "Chalmers Badorrek Diefenbach Kögler Sauter Kreideweiss Hohlfeld",
   "summary": "BI 1291583（verducatib）の前臨床から第I相までの開発を統合したレビュー。可逆的・高選択的なCatC阻害薬で活性型NSP産生を用量依存的に強く抑制し、気管支拡張症の第2相試験を支持する根拠をまとめた。",
-  "jpView": "verducatib（Boehringer）の前臨床〜第I相開発の統合レビュー。国内でAIRTIVITY治験が進む本剤の機序・開発根拠を一望でき、KOL・治験施設との対話に使える。",
+  "jpView": "verducatib（Boehringer）の前臨床〜第I相開発の統合レビュー。国内でAIRTIVITY治験が進む本剤の作用機序と開発の経緯を一望できる。",
   "pmid": "38529344",
   "url": "https://pubmed.ncbi.nlm.nih.gov/38529344/",
   "cit": 10
@@ -7955,7 +8018,7 @@
   "authors": "Kreideweiss S, Schänzle G, Schnapp G ほか",
   "aui": "Kreideweiss Schänzle Schnapp Vintonyak Grundl",
   "summary": "verducatib（BI 1291583）の前臨床薬理。カテプシンC（CatC/DPP-1）を選択的かつ可逆的に阻害し、好中球セリンプロテアーゼ（NSP）の活性化を抑制する。気管支拡張症におけるプロテアーゼ／抗プロテアーゼ不均衡の是正という創薬根拠を提示した。",
-  "jpView": "verducatib（BI 1291583）の非臨床薬理。DPP-1阻害の選択性・可逆性という分子特性は、同クラス内での差別化（対brensocatib）を語る際の基礎資料になる。",
+  "jpView": "verducatib（BI 1291583）の非臨床薬理。DPP-1阻害の選択性・可逆性という分子特性を理解するための基礎資料になる。",
   "pmid": "37542002",
   "url": "https://pubmed.ncbi.nlm.nih.gov/37542002/",
   "cit": 23
@@ -10272,7 +10335,7 @@
   "year": 2026,
   "authors": "中村 誠・神尾 裕",
   "summary": "インスメッド日本法人社長へのインタビュー業界紙記事。気管支拡張症治療薬ブレンソカチブの日本上市に向けたMR体制（50人採用）など事業展開を報じる（CiNii Research経由）。",
-  "jpView": "Insmed日本法人によるブレンソカチブ国内上市に向けた体制構築(MR採用等)を伝える業界報道。日本での承認・発売が現実的段階にあることを示す、MSL活動上きわめて重要な国内動向。",
+  "jpView": "Insmed日本法人によるブレンソカチブの国内発売に向けた体制整備を伝える業界報道。日本での承認・発売が現実的な段階にあることを示す国内動向。",
   "url": "https://cir.nii.ac.jp/crid/1520025562484878208"
  },
  {
@@ -11620,7 +11683,7 @@
   "authors": "Gramegna Andrea et al.",
   "aui": "Gramegna Premuda Putti Piedepalumbo Misuraca Ori Nigro Simonetta Aliberti Blasi",
   "summary": "気管支拡張症の病態中心である好中球性気道炎症に対する治療戦略の進化を解説したレビュー。長期マクロライド療法から、好中球セリンプロテアーゼ活性化経路を標的とするDPP-1（カテプシンC）阻害薬（brensocatib）まで宿主指向性療法の最新知見を整理した。（PubMed PMID: 41993889）",
-  "jpView": "マクロライド伝統を持つ日本にとり、好中球性炎症を標的とするカテプシンC(DPP-1)阻害薬は次世代の選択肢。brensocatib/verducatib等の競合パイプライン理解に資する総説でMSL観点の価値が高い。",
+  "jpView": "マクロライド少量長期療法の実績がある日本において、好中球性炎症を標的とするカテプシンC(DPP-1)阻害薬は新しい治療の選択肢として研究が進んでいる。brensocatib/verducatib等の開発状況を理解するのに役立つ総説。",
   "pmid": "41993889",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41993889/",
   "cit": 0
@@ -12036,7 +12099,7 @@
   "authors": "Premuda Chiara et al.",
   "aui": "Premuda Gramegna Misuraca Piedepalumbo Terranova Santambrogio Contarini Ori Blasi",
   "summary": "気管支拡張症の炎症管理における薬物療法の現状とパイプラインを網羅的にレビューし、DPP-1阻害薬（brensocatib）による好中球セリンプロテアーゼ活性化経路の標的化を中心に解説。ASPEN試験後の実臨床実装課題と今後の開発方向性を論じた。（PubMed PMID: 42048140）",
-  "jpView": "DPP-1阻害薬を軸とした薬物療法・開発の総説。brensocatib/verducatib/HSK31858の開発状況を俯瞰でき、国内パイプライン(AIRTIVITY等)の文脈づけに直接役立つMSL必読の整理。",
+  "jpView": "DPP-1阻害薬を軸とした薬物療法・開発の総説。brensocatib/verducatib/HSK31858の開発状況を俯瞰でき、国内で進行中の試験（AIRTIVITY等）の背景を理解するのに役立つ。",
   "pmid": "42048140",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42048140/",
   "cit": 0
@@ -15422,7 +15485,7 @@
   "authors": "Emara A; Awashra A; Ellebedy M; Abbas OF; Diaa A; Elgendy MS; Emara M; Shubietah A; Abdeen AMZ; Safi F",
   "aui": "Emara Awashra Ellebedy Abbas Diaa Elgendy Emara Shubietah Abdeen Safi",
   "summary": "エジプト・アル＝アズハル大学のグループが2025年7月までのRCT 4本（2,523例）を統合し、DPP-1阻害薬は増悪を1回以上起こすリスク（RR 0.64）と重症増悪（RR 0.44）を減らし、増悪なしで経過する患者の割合を増やし（RR 1.33）、初回増悪までの期間を延長した（HR 0.66）。呼吸器症状スコアは改善した（MD 2.80）が気管支拡張薬投与後FEV1に差はなく、全有害事象・中止・死亡を増やさず重症・重篤な有害事象はむしろ少なかった。",
-  "jpView": "DPP-1阻害薬クラスのエビデンスをGRADEで統合。国内でbrensocatibが2026年8月に承認された段階での科学的支持の強さを把握でき、国内KOLとのディスカッションの土台になる。",
+  "jpView": "DPP-1阻害薬クラスのエビデンスをGRADEで統合。国内でbrensocatibが2026年8月に承認された段階での科学的根拠の強さを把握でき、国内の専門家との学術的な議論の土台になる。",
   "pmid": "41299471",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41299471/",
   "cit": 1
@@ -15443,7 +15506,7 @@
   "authors": "Zhong NS; Qiu R; Cao J; Huang YM; Zhou H; Xu XX; Xu JF; Ye H; Yang ZR; Gao LY; Shen Y; Xiao ZK; Xie SG; Lin DJ; Zhao L; Xiong H; Zhang XM; Li FQ; Guan WJ; Chalmers JD",
   "aui": "Zhong Qiu Cao Huang Zhou Xu Xu Ye Yang Gao Shen Xiao Xie Lin Zhao Xiong Zhang Li Guan Chalmers",
   "summary": "中国25施設の第II相SAVE-BE試験で、過去12か月に2回以上増悪した成人226例を HSK31858 20 mg・40 mg・プラセボに1:1:1で割り付け24週投与し、年間増悪頻度（最小二乗平均）は1.05・0.83 vs 2.01回/人年、プラセボとの発生率比は0.52・0.41と有意に低下した。有害事象の発現は3群で同程度で、角化亢進・歯肉炎・生命を脅かす感染など特に注目すべき有害事象の増加もなかった。",
-  "jpView": "HSK31858(Haisco)は中国主導の第3のDPP-1阻害薬で、日本への展開情報は確認されていない(2026年時点)。brensocatib(Insmed)・verducatib(Boehringer)との3すくみの競合構図を把握する上で重要。",
+  "jpView": "HSK31858(Haisco)は中国主導の第3のDPP-1阻害薬で、日本への展開情報は確認されていない(2026年時点)。brensocatib(Insmed)・verducatib(Boehringer)に続くDPP-1阻害薬の開発状況を把握するうえで参考になる。",
   "pmid": "40154523",
   "url": "https://pubmed.ncbi.nlm.nih.gov/40154523/",
   "cit": 29
@@ -16101,7 +16164,7 @@
   "jpView": "BE合併症の系統的スクリーニング。多併存の高齢BEが多い日本で、包括評価の枠組みとして有用。",
   "pmid": "41170702",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41170702/",
-  "cit": 5
+  "cit": 7
  },
  {
   "id": 49,
@@ -16218,7 +16281,7 @@
   "authors": "Thomson RM, Morgan LC",
   "aui": "Thomson Morgan",
   "summary": "World Bronchiectasis Conference 2025（テーマ「Inclusive Lungs, Diverse Solutions」）に関するRespirology誌の記事。PubMedに抄録はなく、会議の具体的内容は原著で確認が必要。",
-  "jpView": "World Bronchiectasis Conference 2025に関する記事。NTM多発国である日本のKOLにとって、国際学会の動向を把握する入口となる。",
+  "jpView": "World Bronchiectasis Conference 2025に関する記事。NTMの多い日本の研究者・臨床医にとって、国際学会の動向を把握する入口となる。",
   "pmid": "40396480",
   "url": "https://doi.org/10.1111/resp.70063",
   "cit": 1

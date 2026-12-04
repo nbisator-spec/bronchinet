@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="気管支拡張症の最新文献・臨床試験・研究者情報ポータル BronchiNet">
+<meta name="description" content="気管支拡張症の最新文献・臨床試験・開発品目ポータル BronchiNet">
 <title>BronchiNet｜気管支拡張症　文献ポータル</title>
 <!-- PWA: ホーム画面追加でアプリとして動作 -->
 <link rel="manifest" href="manifest.json">
@@ -19,7 +19,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BronchiNet">
 <meta property="og:title" content="BronchiNet｜気管支拡張症 文献ポータル">
-<meta property="og:description" content="気管支拡張症の最新文献・臨床試験・研究者情報を横断できる専門ポータル。">
+<meta property="og:description" content="気管支拡張症の最新文献・臨床試験・開発品目を横断できる専門ポータル。">
 <meta property="og:url" content="https://bronchinet.pages.dev/">
 <meta property="og:image" content="https://bronchinet.pages.dev/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="BronchiNet｜気管支拡張症 文献ポータル">
-<meta name="twitter:description" content="気管支拡張症の最新文献・臨床試験・研究者情報を横断できる専門ポータル。">
+<meta name="twitter:description" content="気管支拡張症の最新文献・臨床試験・開発品目を横断できる専門ポータル。">
 <meta name="twitter:image" content="https://bronchinet.pages.dev/og-image.png">
 <style>
   :root {
@@ -262,7 +262,7 @@
   .sjr-Q3 { background:#fef3c7; color:#b45309; }
   .sjr-Q4 { background:#f1f5f9; color:#64748b; }
   .if-badge { display:inline-block; font-size:9px; font-weight:800; padding:1px 5px; border-radius:4px; margin-left:4px; vertical-align:middle; letter-spacing:0.2px; background:#fae8ff; color:#a21caf; }
-  /* ── 競合ランドスケープ ── */
+  /* ── 開発品目 ── */
   .ls-class { margin-bottom:26px; }
   .ls-class-title { font-size:13px; font-weight:800; color:#fff; padding:8px 14px; border-radius:9px; margin-bottom:12px; display:flex; align-items:center; gap:8px; }
   .ls-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:14px; }
@@ -557,8 +557,8 @@
   <nav>
     <a class="active" onclick="showSection('articles',this)">📚 文献一覧</a>
     <a onclick="showSection('trials',this)">🧪 臨床試験</a>
-    <a onclick="showSection('landscape',this)">🏁 競合ランドスケープ</a>
-    <a onclick="showSection('researchers',this)">👥 研究者</a>
+    <a onclick="showSection('landscape',this)">💊 開発品目</a>
+    <a onclick="showSection('researchers',this)">👤 研究者（論文数）</a>
     <a onclick="showSection('guidelines',this)">📋 ガイドライン</a>
     <a onclick="showSection('resources',this)">🔗 リソース</a>
     <a onclick="showSection('reports',this)">📝 デイリーレポート</a>
@@ -579,9 +579,9 @@
     <div class="dashboard-header">
       <div class="dashboard-title">
         🔥 本日のハイライト
-        <span class="dashboard-badge">NEW 4件</span>
+        <span class="dashboard-badge">NEW 2件</span>
       </div>
-      <div class="dashboard-date">最終更新：2026-12-04 05:04 自動生成</div>
+      <div class="dashboard-date">最終更新：2026-12-05 05:04 自動生成</div>
     </div>
     <div class="dashboard-grid" id="dashboardGrid"></div>
   </div>
@@ -749,6 +749,13 @@
       <div class="sidebar-card">
         <div class="sidebar-header orange">📅 デイリーレポート履歴</div>
         <div class="sidebar-body">
+          <div class="report-item">
+            <div>
+              <div class="report-date">2026年12月05日（05:04）</div>
+              <div class="report-count">新規論文2件・臨床試験1件。daily_scan.py（PubMed E-utilities・curl --retry 3）で11クエリを実行（Q1〜10は掲載日基準・Q11は登録日基準、2026/11/05〜2026/12/05、全クエリで総数と取得件数が一致）。ユニークPMID 116件中、既読除外後の新規候補3件を審査し2件採用（非採用2件・保留1件）。補完ソース（Europe PMC 80件・OpenAlex 109件）からPubMed側の候補に0件を合流、PubMed未収載の新規2件を審査（雑誌論文で掲載14日未満の待機25件）。取得失敗：JRCT: 検索結果が0行（ページ構造の変更か取得失敗）。 非採用2件（補完ソースの非英語誌：ロシア誌の総説・症例報告）。保留1件（PMID 43119354 HOME-BRACプロトコル、抄録未掲載・保留2日目）。JRCT検索は0行で取得失敗（ページ構造変更の可能性）。臨床試験ウォッチ・承認ウォッチは変化なし。</div>
+            </div>
+            <span class="report-link" onclick="showSection('reports',document.querySelectorAll('nav a')[6])">▶ 開く</span>
+          </div>
           <div class="report-item">
             <div>
               <div class="report-date">2026年12月04日（05:04）</div>
@@ -1130,7 +1137,7 @@
           <div class="report-item">
             <div>
               <div class="report-date">2026年10月10日（05:04）</div>
-              <div class="report-count">新規1件（PubMed論文1件）＋臨床試験1件（日本登録）。PubMed MCP接続を確認（Query 8の件数108件がMCPとE-utilitiesで一致）のうえ、E-utilities（curl・--retry 3）で11クエリを実行（Q1〜10は掲載日基準・Q11は登録日基準、2026/09/10〜2026/10/10、全クエリでcount=returned一致）。ユニークPMID 154件中、既読除外後の新規候補3件を審査し1件を採用（AZD0292学会抄録の訂正告知と、がんサバイバーのフレイル研究〈気管支拡張症は39アウトカムの1つ〉は非採用）。JRCTでUCBのgalvokimig（UCB9741）第II相ATMOSの日本登録（jRCT2031260579、募集前）を新たに検出し、ポータルに追加。ClinicalTrials.gov（募集中・募集前117試験）・J-STAGE 13件・CTIS 23試験は新規なし（CiNii未登録2件は商業誌〈医学のあゆみ〉の総説断片のため方針により不採用）。Cochrane（Query 10）は該当0件。臨床試験ウォッチ（116試験）は変化なし。 採用論文：①CCDC151新規フレームシフト変異による無精子症を伴うPCD〈Front Med・中南大学湘雅二医院・症例報告〉。 【追補（同日・訂正）】brensocatib（ブリヌスプリ錠25mg）は2026年8月24日に国内承認（PMDA承認品目一覧）、10月14日に薬価収載（1錠24,695.70円、中医協第659回）されていた。「2026年時点で国内未承認」としていたjpView 20件と競合ランドスケープ表の日本欄・EU欄を訂正。国内の承認・薬価収載を毎朝監視する「国内承認・薬価ウォッチ」（薬事審議会部会・PMDA・中医協）を導入。</div>
+              <div class="report-count">新規1件（PubMed論文1件）＋臨床試験1件（日本登録）。PubMed MCP接続を確認（Query 8の件数108件がMCPとE-utilitiesで一致）のうえ、E-utilities（curl・--retry 3）で11クエリを実行（Q1〜10は掲載日基準・Q11は登録日基準、2026/09/10〜2026/10/10、全クエリでcount=returned一致）。ユニークPMID 154件中、既読除外後の新規候補3件を審査し1件を採用（AZD0292学会抄録の訂正告知と、がんサバイバーのフレイル研究〈気管支拡張症は39アウトカムの1つ〉は非採用）。JRCTでUCBのgalvokimig（UCB9741）第II相ATMOSの日本登録（jRCT2031260579、募集前）を新たに検出し、ポータルに追加。ClinicalTrials.gov（募集中・募集前117試験）・J-STAGE 13件・CTIS 23試験は新規なし（CiNii未登録2件は商業誌〈医学のあゆみ〉の総説断片のため方針により不採用）。Cochrane（Query 10）は該当0件。臨床試験ウォッチ（116試験）は変化なし。 採用論文：①CCDC151新規フレームシフト変異による無精子症を伴うPCD〈Front Med・中南大学湘雅二医院・症例報告〉。 【追補（同日・訂正）】brensocatib（ブリヌスプリ錠25mg）は2026年8月24日に国内承認（PMDA承認品目一覧）、10月14日に薬価収載（1錠24,695.70円、中医協第659回）されていた。「2026年時点で国内未承認」としていたjpView 20件と開発品目の表の日本欄・EU欄を訂正。国内の承認・薬価収載を毎朝監視する「国内承認・薬価ウォッチ」（薬事審議会部会・PMDA・中医協）を導入。</div>
             </div>
             <span class="report-link" onclick="showSection('reports',document.querySelectorAll('nav a')[6])">▶ 開く</span>
           </div>
@@ -2119,35 +2126,35 @@
 </div>
 </div>
 
-<!-- ==================== SECTION: 競合ランドスケープ ==================== -->
+<!-- ==================== SECTION: 開発品目 ==================== -->
 <div class="section" id="section-landscape">
 <div class="trials-page">
   <div class="trials-page-header" style="background:linear-gradient(135deg,#0f3872,#1a56a8)">
-    <h2>🏁 競合ランドスケープ</h2>
+    <h2>💊 開発品目</h2>
     <p>気管支拡張症の開発品を薬剤別に集約。クラス・企業・各地域（🇺🇸/🇪🇺/🇯🇵）の開発状況、進行中試験（CT.gov/JRCT/CTIS）、関連文献数を横断的に把握できます。承認状況は2026年時点・要再確認。</p>
   </div>
   <div id="landscapeGrid"></div>
 </div>
 </div>
 
-<!-- ==================== SECTION: 研究者（KOL） ==================== -->
+<!-- ==================== SECTION: 論文数の多い研究者（2026-12-05〜。名前・所属・論文数だけを載せる） ==================== -->
 <div class="section" id="section-researchers">
 <div class="guide-page">
   <div class="guide-page-header">
-    <h2>👥 研究者ダッシュボード（KOLマッピング）</h2>
-    <p>気管支拡張症領域の主要研究者を、面会準備・KOLエンゲージメントの起点として整理。日本人研究者はPubMed書誌解析（<code>bronchiectasis[tiab] AND Japan[Affiliation]</code>, 2021–2026、252論文）に基づく論文数・役割（筆頭/責任）・専門テーマです。各カードから本ポータル内の論文絞り込み・PubMed著者検索ができます。</p>
+    <h2>👤 論文数の多い研究者</h2>
+    <p>気管支拡張症の領域で論文数の多い研究者の一覧です。日本の研究者は PubMed の書誌情報（<code>bronchiectasis[tiab] AND Japan[Affiliation]</code>, 2021–2026、252論文）から、海外の研究者は本ポータルの収録論文から数えています。各カードから、本ポータル内の論文や PubMed の著者検索に移れます。</p>
   </div>
   <div class="kol-controls">
     <span class="kol-ctl-label">並び替え:</span>
     <button class="kol-sort active" data-sort="n" onclick="sortKol('n',this)">論文数</button>
-    <button class="kol-sort" data-sort="last" onclick="sortKol('last',this)">責任著者（PI指標）</button>
-    <button class="kol-sort" data-sort="first" onclick="sortKol('first',this)">筆頭著者（実働指標）</button>
+    <button class="kol-sort" data-sort="last" onclick="sortKol('last',this)">責任著者としての数</button>
+    <button class="kol-sort" data-sort="first" onclick="sortKol('first',this)">筆頭著者としての数</button>
   </div>
-  <div class="guide-section-title">🗾 日本の主要研究者（過去5年・Japan所属）</div>
-  <div id="kolJpGrid" class="kol-grid"></div>
-  <p class="kol-note">※ 同姓イニシャル（例: Ito M / Ito Y）は機械集計上の名寄せ限界があり、論文数は参考値。役割: <b>PI型</b>=責任著者が多く研究室を主宰／<b>実働型</b>=筆頭著者として手を動かす中核／<b>新世代</b>=今後を牽引する若手・中堅。</p>
-  <div class="guide-section-title">🌐 国際的キーオピニオンリーダー（本ポータル収録論文での頻度）</div>
-  <div id="kolGlobalGrid" class="kol-grid kol-grid-compact"></div>
+  <div class="guide-section-title">🗾 日本の研究者（過去5年・日本の所属）</div>
+  <div id="researcherJpGrid" class="kol-grid"></div>
+  <p class="kol-note">※ 論文数は機械的に数えた参考値です。同じ姓とイニシャルの別の人（例: Ito M / Ito Y）が混ざることがあります。</p>
+  <div class="guide-section-title">🌐 海外の研究者（本ポータル収録論文での論文数）</div>
+  <div id="researcherGlobalGrid" class="kol-grid kol-grid-compact"></div>
 </div>
 </div>
 
@@ -2369,6 +2376,31 @@
   <div class="reports-page-header">
     <h2>📝 デイリーレポート アーカイブ</h2>
     <p>毎朝5時に自動生成される文献サマリーの履歴。既読除外機能により、常に新規情報のみを収録しています。</p>
+  </div>
+
+  <!-- Report 2026-12-05 05:04 -->
+  <div class="report-card">
+    <div class="report-card-header">
+      <div>
+        <div class="report-card-date">📅 2026年12月05日（05:04 自動生成）</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:3px;">daily_scan.py（PubMed E-utilities・curl --retry 3）で11クエリを実行（Q1〜10は掲載日基準・Q11は登録日基準、2026/11/05〜2026/12/05、全クエリで総数と取得件数が一致）。ユニークPMID 116件中、既読除外後の新規候補3件を審査し2件採用（非採用2件・保留1件）。補完ソース（Europe PMC 80件・OpenAlex 109件）からPubMed側の候補に0件を合流、PubMed未収載の新規2件を審査（雑誌論文で掲載14日未満の待機25件）。取得失敗：JRCT: 検索結果が0行（ページ構造の変更か取得失敗）。 非採用2件（補完ソースの非英語誌：ロシア誌の総説・症例報告）。保留1件（PMID 43119354 HOME-BRACプロトコル、抄録未掲載・保留2日目）。JRCT検索は0行で取得失敗（ページ構造変更の可能性）。臨床試験ウォッチ・承認ウォッチは変化なし。</div>
+      </div>
+      <span class="report-card-count">新規 2件・臨床試験 1件</span>
+    </div>
+    <ul class="report-highlight-list">
+      <li>
+        <span class="report-num">1</span>
+        <span>PCDの緑膿菌除菌療法は約4割で成功、小児で成人より高率だが短期のFEV1改善とは関連せず（Eur J Pediatr）</span>
+      </li>
+      <li>
+        <span class="report-num">2</span>
+        <span>増悪時のBALFでmtDNAコピー数低下・IL-6上昇が増悪と独立に関連（中国単施設）</span>
+      </li>
+      <li>
+        <span class="report-num">3</span>
+        <span>新規試験：仏アミアン大学病院の構造化呼吸理学療法フォローアップ試験（NCT07975916）</span>
+      </li>
+    </ul>
   </div>
 
   <!-- Report 2026-12-04 05:04 -->
@@ -3703,7 +3735,7 @@
       <li>
         <span class="report-num">1</span>
         <span class="report-cat-inline" style="background:#dbeafe;color:#1d4ed8">治療・薬剤</span>
-        <span>競合動向：AZD0292（AstraZeneca、抗緑膿菌Psl・PcrV二重特異性抗体、gremubamabの半減期延長型）の前臨床・第I相結果（J Infect Dis）。健康成人32例の単回静注（100〜2,000mg）で概ね忍容性良好、輸注関連反応は高用量の軽度〜中等度のみ、半減期24〜47日（暫定）、抗薬物抗体なし。</span>
+        <span>開発品目の動向：AZD0292（AstraZeneca、抗緑膿菌Psl・PcrV二重特異性抗体、gremubamabの半減期延長型）の前臨床・第I相結果（J Infect Dis）。健康成人32例の単回静注（100〜2,000mg）で概ね忍容性良好、輸注関連反応は高用量の軽度〜中等度のみ、半減期24〜47日（暫定）、抗薬物抗体なし。</span>
       </li>
       <li>
         <span class="report-num">2</span>
@@ -3751,7 +3783,7 @@
       <li>
         <span class="report-num">3</span>
         <span class="report-cat-inline" style="background:#dbeafe;color:#1d4ed8">治療・薬剤</span>
-        <span>【訂正】brensocatib（ブリヌスプリ錠25mg・Insmed）は2026年8月24日に国内承認、10月14日に薬価収載（1錠24,695.70円、原価計算方式・有用性加算45%、ピーク時予測9.5千人・490億円、費用対効果評価H1）。「国内未承認」としていた日本の視点20件と競合ランドスケープを訂正し、国内承認・薬価ウォッチを導入。米欧の承認も一次資料で確認し、EU欄を「申請/審査」から「承認（2025/11/18）」に訂正（米国は2025/8/12承認・10mg/25mg、EUは25mgのみで過去12か月に増悪2回以上に限定）。</span>
+        <span>【訂正】brensocatib（ブリヌスプリ錠25mg・Insmed）は2026年8月24日に国内承認、10月14日に薬価収載（1錠24,695.70円、原価計算方式・有用性加算45%、ピーク時予測9.5千人・490億円、費用対効果評価H1）。「国内未承認」としていた日本の視点20件と開発品目を訂正し、国内承認・薬価ウォッチを導入。米欧の承認も一次資料で確認し、EU欄を「申請/審査」から「承認（2025/11/18）」に訂正（米国は2025/8/12承認・10mg/25mg、EUは25mgのみで過去12か月に増悪2回以上に限定）。</span>
       </li>
     </ul>
   </div>
@@ -7944,7 +7976,7 @@
   <div class="trends-page">
     <div class="trends-page-header">
       <h2>📊 トレンド可視化ダッシュボード</h2>
-      <p>収録文献のメタデータから、研究動向・エビデンス構成・薬剤パイプライン・主要研究者を可視化します。</p>
+      <p>収録文献のメタデータから、研究動向・エビデンス構成・薬剤パイプラインを可視化します。</p>
     </div>
     <div class="trends-grid" id="trendsGrid"></div>
     <div class="trends-note">※ 本ダッシュボードは収録済み文献の集計であり、領域全体の網羅的統計ではありません。月別件数は各文献の発表年月に基づきます。</div>
@@ -8943,7 +8975,7 @@ const TRIAL_GROUPS = [
 const TRIALS_DATA = TRIAL_GROUPS.flatMap(g => g.trials);
 
 // ============================================================
-// 競合ランドスケープ（薬剤別）
+// 開発品目（薬剤別）
 // ============================================================
 // 開発状況は japan_context.md の検証済み事実（承認状況はFDA・EMA・PMDA・MHRA・NMPAの一次資料で2026-10-10確認。毎朝 approval_watch.py が差分検知）
 // uk: MHRA製品DB（SPC）／cn: NMPA「創新薬の承認」一覧（効能追加・申請状況は取得不可のため、確認できた事実のみ記載。不明は欄ごと省略）
@@ -9065,40 +9097,40 @@ function tSort(obj, desc = true, limit) {
   return limit ? e.slice(0, limit) : e;
 }
 // ============================================================
-// 研究者（KOL）ダッシュボード
-// 日本人: PubMed "bronchiectasis[tiab] AND Japan[Affiliation]" 2021-2026 / 252論文の書誌解析
+// 論文数の多い研究者（2026-12-05〜）：名前・所属・論文数だけを載せる。役割の分類や専門のメモは載せない。
+// 日本: PubMed "bronchiectasis[tiab] AND Japan[Affiliation]" 2021-2026 / 252論文の書誌情報（n=論文数, first=筆頭, last=責任著者）
+// 海外: 本ポータルの収録論文から（表示する数は、その場で収録論文を数え直した値）
 // ============================================================
-const KOL_JP = [
-  { nameJa:'森本 耕三', en:'Morimoto K', inst:'複十字病院（結核予防会）', n:25, first:3, last:6, role:'pi', focus:'NTM・気管支拡張症の疫学（国内第一人者）', tags:['NTM','疫学'] },
-  { nameJa:'長谷川 直樹', en:'Hasegawa N', inst:'慶應義塾大学 感染症学', n:17, first:0, last:4, role:'pi', focus:'呼吸器感染症・NTM・パイプライン研究', tags:['NTM','感染症'], trial:'NTM症/BE遺伝因子解析（jRCT1030200233）' },
-  { nameJa:'田辺 直也', en:'Tanabe N', inst:'京都大学 呼吸器内科', n:15, first:7, last:1, role:'work', focus:'定量CT・AI気道セグメンテーション・粘液栓', tags:['画像AI','粘液栓','DPP-1'] },
-  { nameJa:'朝倉 崇徳', en:'Asakura T', inst:'慶應義塾大学 呼吸器内科', n:13, first:2, last:0, role:'next', focus:'非CF気管支拡張症の病態・医療政策（EM供給）', tags:['NTM','病態','政策'] },
-  { nameJa:'平井 豊博', en:'Hirai T', inst:'京都大学 呼吸器内科', n:12, first:0, last:8, role:'pi', focus:'気道病変・画像（京大呼吸器主宰）', tags:['画像','COPD'] },
-  { nameJa:'迎 寛', en:'Mukae H', inst:'長崎大学 呼吸器内科', n:12, first:0, last:7, role:'pi', focus:'呼吸器感染症（長崎大主宰）', tags:['感染症'] },
-  { nameJa:'竹内 万彦', en:'Takeuchi K', inst:'三重大学 耳鼻咽喉・頭頸部外科', n:11, first:1, last:3, role:'pi', focus:'PCD診断・日本人創始者変異の疫学（国内PCD診断の第一人者）', tags:['PCD','遺伝'] },
-  { nameJa:'伊藤 優志', en:'Ito M', inst:'複十字病院（結核予防会）', n:11, first:7, last:0, role:'work', focus:'PCD・遺伝性気管支拡張症の精密医療', tags:['PCD','遺伝'] },
-  { nameJa:'福永 興壱', en:'Fukunaga K', inst:'慶應義塾大学 呼吸器内科', n:10, first:0, last:3, role:'pi', focus:'呼吸器・喘息（慶應呼吸器主宰）', tags:['喘息'] },
-  { nameJa:'慶長 直人', en:'Keicho N', inst:'結核研究所', n:9, first:0, last:6, role:'pi', focus:'肺NTMのゲノム・宿主遺伝因子', tags:['NTM','ゲノム'] },
-  { nameJa:'松本 久子', en:'Matsumoto H', inst:'京都大学／近畿大学', n:9, first:1, last:2, role:'next', focus:'喘息-気管支拡張症オーバーラップ', tags:['喘息','ACO'] },
-  { nameJa:'南宮 湖', en:'Namkoong H', inst:'慶應義塾大学', n:9, first:1, last:1, role:'next', focus:'肺NTMのGWAS・宿主感受性ゲノム', tags:['NTM','GWAS'] },
-  { nameJa:'伊藤 穣', en:'Ito Y', inst:'名古屋市立大学 呼吸器内科', n:9, first:3, last:1, role:'next', focus:'NTM臨床・気道マイクロバイオーム', tags:['NTM','微生物叢'] },
-  { nameJa:'尾長谷 靖', en:'Obase Y', inst:'長崎大学 呼吸器内科学（准教授）', n:8, first:1, last:0, role:'next', focus:'喘息・呼吸機能・デジタルヘルス（音声/咳解析）', tags:['喘息','デジタル'] },
-  { nameJa:'土方 美奈子 ら（慶長G）', en:'Hijikata M', inst:'結核研究所', n:8, first:0, last:0, role:'work', focus:'NTM感受性遺伝子（宮林・若林と同グループ）', tags:['NTM','遺伝'] },
+const RESEARCHERS_JP = [
+  { nameJa:'森本 耕三', en:'Morimoto K', inst:'複十字病院（結核予防会）', n:25, first:3, last:6 },
+  { nameJa:'長谷川 直樹', en:'Hasegawa N', inst:'慶應義塾大学 感染症学', n:17, first:0, last:4 },
+  { nameJa:'田辺 直也', en:'Tanabe N', inst:'京都大学 呼吸器内科', n:15, first:7, last:1 },
+  { nameJa:'朝倉 崇徳', en:'Asakura T', inst:'慶應義塾大学 呼吸器内科', n:13, first:2, last:0 },
+  { nameJa:'平井 豊博', en:'Hirai T', inst:'京都大学 呼吸器内科', n:12, first:0, last:8 },
+  { nameJa:'迎 寛', en:'Mukae H', inst:'長崎大学 呼吸器内科', n:12, first:0, last:7 },
+  { nameJa:'竹内 万彦', en:'Takeuchi K', inst:'三重大学 耳鼻咽喉・頭頸部外科', n:11, first:1, last:3 },
+  { nameJa:'伊藤 優志', en:'Ito M', inst:'複十字病院（結核予防会）', n:11, first:7, last:0 },
+  { nameJa:'福永 興壱', en:'Fukunaga K', inst:'慶應義塾大学 呼吸器内科', n:10, first:0, last:3 },
+  { nameJa:'慶長 直人', en:'Keicho N', inst:'結核研究所', n:9, first:0, last:6 },
+  { nameJa:'松本 久子', en:'Matsumoto H', inst:'京都大学／近畿大学', n:9, first:1, last:2 },
+  { nameJa:'南宮 湖', en:'Namkoong H', inst:'慶應義塾大学', n:9, first:1, last:1 },
+  { nameJa:'伊藤 穣', en:'Ito Y', inst:'名古屋市立大学 呼吸器内科', n:9, first:3, last:1 },
+  { nameJa:'尾長谷 靖', en:'Obase Y', inst:'長崎大学 呼吸器内科学（准教授）', n:8, first:1, last:0 },
+  { nameJa:'土方 美奈子 ら（慶長G）', en:'Hijikata M', inst:'結核研究所', n:8, first:0, last:0 },
 ];
-// 国際KOL: 所属はThorax(EMBARC-BRIDGE)等の抄録で確認済みのもの
-const KOL_GLOBAL = [
-  { en:'Chalmers JD', inst:'University of Dundee（EMBARC代表・ERSガイドライン議長）', n:25, focus:'BE全般・レジストリ・治療開発' },
-  { en:'Aliberti S', inst:'Humanitas University, Milan', n:17, focus:'BE表現型・国際レジストリ' },
-  { en:'Sibila O', inst:'Hospital Clínic, Barcelona', n:10, focus:'マイクロバイオーム・バイオマーカー' },
-  { en:'Long MB', inst:'University of Dundee', n:10, focus:'好酸球・炎症（Chalmers G）' },
-  { en:'Chotirmall SH', inst:'NTU, Singapore', n:10, focus:'気道マイクロバイオーム・真菌' },
-  { en:'Choi H', inst:'韓国（Korea）', n:9, focus:'NTM・アジアのBE疫学' },
-  { en:'Loebinger MR', inst:'Royal Brompton Hospital, London', n:8, focus:'NTM・BE臨床試験' },
-  { en:'Ringshausen FC', inst:'Hannover（独BEレジストリ PROGNOSIS）', n:8, focus:'レジストリ・疫学' },
-  { en:'Xu JF', inst:'Shanghai（BE-China レジストリ）', n:8, focus:'中国のBE疫学・気道クリアランス' },
-  { en:'Shoemark A', inst:'University of Dundee', n:7, focus:'PCD・線毛・バイオマーカー' },
-  { en:'Shteinberg M', inst:'Carmel Medical Center, Haifa', n:7, focus:'BE・CF・併存症' },
-  { en:'Haworth CS', inst:'Royal Papworth Hospital, Cambridge', n:6, focus:'NTM・吸入抗菌薬' },
+const RESEARCHERS_GLOBAL = [
+  { en:'Chalmers JD', inst:'University of Dundee（EMBARC代表・ERSガイドライン議長）', n:25 },
+  { en:'Aliberti S', inst:'Humanitas University, Milan', n:17 },
+  { en:'Sibila O', inst:'Hospital Clínic, Barcelona', n:10 },
+  { en:'Long MB', inst:'University of Dundee', n:10 },
+  { en:'Chotirmall SH', inst:'NTU, Singapore', n:10 },
+  { en:'Choi H', inst:'韓国（Korea）', n:9 },
+  { en:'Loebinger MR', inst:'Royal Brompton Hospital, London', n:8 },
+  { en:'Ringshausen FC', inst:'Hannover（独BEレジストリ PROGNOSIS）', n:8 },
+  { en:'Xu JF', inst:'Shanghai（BE-China レジストリ）', n:8 },
+  { en:'Shoemark A', inst:'University of Dundee', n:7 },
+  { en:'Shteinberg M', inst:'Carmel Medical Center, Haifa', n:7 },
+  { en:'Haworth CS', inst:'Royal Papworth Hospital, Cambridge', n:6 },
 ];
 let kolSortKey = 'n';
 function sortKol(key, el){
@@ -9115,56 +9147,46 @@ function kolSearch(en){
   if (sb){ sb.value = en.split(' ')[0]; sb.dispatchEvent(new Event('input',{bubbles:true})); }
   window.scrollTo({top:0,behavior:'smooth'});
 }
-const ROLE_LABEL = { pi:'PI型', work:'実働型', next:'新世代' };
-// 全著者姓インデックス(aui)＋authorsを横断し、当該著者の収録論文数を数える
+// 全著者姓インデックス(aui)＋authorsを横断し、その著者の収録論文数を数える
 function kolPortalCount(en){
   const sur = en.split(' ')[0].toLowerCase();
   return ARTICLES.filter(a => ((a.aui||'') + ' ' + (a.authors||'')).toLowerCase().includes(sur)).length;
 }
+function researcherLinks(en, pc, pmLabel){
+  const pm = `https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(en+'[au]')}+AND+bronchiectasis`;
+  return `<div class="kol-links">
+    ${pc>0?`<span class="kol-link" onclick="kolSearch('${en}')">📄 収録論文を見る (${pc}件)</span>`:`<span class="kol-link kol-link-off" title="本ポータルには収録なし（PubMedで参照）">📄 収録なし</span>`}
+    <a class="kol-link" href="${pm}" target="_blank" rel="noopener noreferrer">🔗 ${pmLabel}</a>
+  </div>`;
+}
 function buildKol(){
-  const jp = document.getElementById('kolJpGrid');
+  const jp = document.getElementById('researcherJpGrid');
   if (!jp) return;
-  const arr = KOL_JP.slice().sort((a,b)=> (b[kolSortKey]||0)-(a[kolSortKey]||0) || b.n-a.n);
+  const arr = RESEARCHERS_JP.slice().sort((a,b)=> (b[kolSortKey]||0)-(a[kolSortKey]||0) || b.n-a.n);
   jp.innerHTML = arr.map((k,idx)=>{
-    const pm = `https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(k.en+'[au]')}+AND+bronchiectasis`;
     const pc = kolPortalCount(k.en);
     return `<div class="kol-card">
       <div class="kol-top"><span class="kol-rank">${idx+1}</span>
-        <span><span class="kol-name">${k.nameJa}</span><span class="kol-name-en">${k.en}</span></span></div>
+        <span><span class="kol-name">${k.nameJa || k.en}</span>${k.nameJa ? `<span class="kol-name-en">${k.en}</span>` : ''}</span></div>
       <div class="kol-inst">🏛️ ${k.inst}</div>
       <div class="kol-metrics">
-        <span class="kol-met" title="PubMed 5年（Japan所属）の論文数">PubMed5年 <b>${k.n}</b></span>
-        <span class="kol-met" title="第一著者回数">筆頭 <b>${k.first}</b></span>
-        <span class="kol-met" title="責任(最終)著者回数">責任 <b>${k.last}</b></span>
-        <span class="kol-met" title="本ポータル収録の論文数（全著者横断）">🗂収録 <b>${pc}</b></span>
-        <span class="kol-role ${k.role}">${ROLE_LABEL[k.role]}</span>
+        <span class="kol-met" title="PubMed 5年（日本の所属）の論文数">PubMed5年 <b>${k.n}</b></span>
+        <span class="kol-met" title="筆頭著者の回数">筆頭 <b>${k.first}</b></span>
+        <span class="kol-met" title="責任（最終）著者の回数">責任 <b>${k.last}</b></span>
+        <span class="kol-met" title="本ポータル収録の論文数（全著者を横断）">🗂収録 <b>${pc}</b></span>
       </div>
-      <div class="kol-focus">${k.focus}</div>
-      <div class="kol-tags">${(k.tags||[]).map(t=>`<span class="kol-tag">${t}</span>`).join('')}</div>
-      ${k.trial?`<div class="kol-focus">🧪 関与試験: ${k.trial}</div>`:''}
-      <div class="kol-links">
-        ${pc>0?`<span class="kol-link" onclick="kolSearch('${k.en}')">📄 収録論文を見る (${pc}件)</span>`:`<span class="kol-link kol-link-off" title="本ポータルには収録なし（PubMedで参照）">📄 収録なし</span>`}
-        <a class="kol-link" href="${pm}" target="_blank" rel="noopener noreferrer">🔗 PubMed著者検索</a>
-      </div>
+      ${researcherLinks(k.en, pc, 'PubMed著者検索')}
     </div>`;
   }).join('');
-  const g = document.getElementById('kolGlobalGrid');
+  const g = document.getElementById('researcherGlobalGrid');
   if (g){
-    const garr = KOL_GLOBAL.slice().sort((a,b)=>b.n-a.n);
-    g.innerHTML = garr.map(k=>{
-      const pm = `https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(k.en+'[au]')}+AND+bronchiectasis`;
-      const pc = kolPortalCount(k.en);
-      return `<div class="kol-card">
+    const garr = RESEARCHERS_GLOBAL.map(k=>({...k, pc: kolPortalCount(k.en)})).sort((a,b)=>b.pc-a.pc);
+    g.innerHTML = garr.map(k=>`<div class="kol-card">
         <div class="kol-top"><span class="kol-name">${k.en}</span></div>
         <div class="kol-inst">🏛️ ${k.inst}</div>
-        <div class="kol-metrics"><span class="kol-met" title="本ポータル収録の論文数（全著者横断）">🗂収録 <b>${pc}</b></span></div>
-        <div class="kol-focus">${k.focus}</div>
-        <div class="kol-links">
-          ${pc>0?`<span class="kol-link" onclick="kolSearch('${k.en}')">📄 収録論文 (${pc}件)</span>`:`<span class="kol-link kol-link-off">📄 収録なし</span>`}
-          <a class="kol-link" href="${pm}" target="_blank" rel="noopener noreferrer">🔗 PubMed</a>
-        </div>
-      </div>`;
-    }).join('');
+        <div class="kol-metrics"><span class="kol-met" title="本ポータル収録の論文数（全著者を横断）">🗂収録 <b>${k.pc}</b></span></div>
+        ${researcherLinks(k.en, k.pc, 'PubMed')}
+      </div>`).join('');
   }
 }
 function buildTrends() {
@@ -9216,34 +9238,7 @@ function buildTrends() {
   });
   cards.push(['🌐 データソース構成', `全${A.length}件`, tBars(tSort(src), '#0891b2')]);
 
-  // ⑦ 主要研究者 TOP10（著者頻度）
-  const an = {};
-  A.forEach(a => {
-    if (!a.authors) return;
-    a.authors.split(/[;・]| et al\.?/).forEach(raw => {
-      const n = raw.trim().replace(/\s+/g, ' ');
-      if (n && n.length >= 2 && !/^\d+$/.test(n)) an[n] = (an[n] || 0) + 1;
-    });
-  });
-  const topAuth = tSort(an, true).filter(e => e[1] >= 2).slice(0, 10);
-  cards.push(['👥 頻出研究者 TOP10', '著者別出現数', tBars(topAuth, '#9333ea')]);
-
-  // ⑦b 日本の研究者 TOP10（PubMed 5年書誌解析・別ソース）
-  // 出典: PubMed "bronchiectasis[tiab] AND Japan[Affiliation]" 2021/06-2026/06、254件中252件を解析。
-  // Japan所属の著者を抽出し論文数で集計（同姓イニシャルは同名異人の可能性あり）。
-  const jpAuthors = [
-    ['森本耕三 (複十字病院)', 25],
-    ['長谷川直樹 (慶應大)', 17],
-    ['田辺直也 (京都大)', 15],
-    ['朝倉崇徳 (慶應大)', 13],
-    ['平井豊博 (京都大)', 12],
-    ['迎 寛 (長崎大)', 12],
-    ['竹内健二 (三重大)', 11],
-    ['伊藤 優志 (複十字病院)', 11],
-    ['福永興壱 (慶應大)', 10],
-    ['慶長直人 (結核研)', 9],
-  ];
-  cards.push(['🔬 日本の研究者 TOP10', 'PubMed 5年・論文数', tBars(jpAuthors, '#be0000')]);
+  // ⑦ 研究者のグラフは2026-12-05に廃止
 
   // ⑧ 日本コンテンツ
   const jp = [
