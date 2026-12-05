@@ -2,7 +2,7 @@
  {
   "id": 890,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "原発性線毛運動不全症における緑膿菌除菌療法の実臨床成績：微生物学的転帰と肺機能",
   "titleEn": "Real-world Pseudomonas aeruginosa eradication therapy in primary ciliary dyskinesia: microbiological and lung function outcomes.",
   "journal": "European Journal of Pediatrics",
@@ -16,12 +16,13 @@
   "summary": "イスラエル単施設のPCD患者83例（うち緑膿菌陽性40例）・除菌療法91コースの後ろ向きコホート研究で、除菌成功は40.7%、小児コースで成人より高率だった（51.1% vs 30.4%、p=0.045）。除菌成功は短期のFEV1改善とは関連せず（中央値変化はいずれも0.5%）、長期的な臨床的利益の検証が必要とされた。",
   "jpView": "本邦では吸入抗菌薬のエビデンス・適応が限られており、緑膿菌の早期除菌の進め方は国際標準と差がある領域である。PCDの小児で除菌成功率が高かった本データは、国内での緑膿菌初回検出時の対応を考える際の参考になる。",
   "pmid": "43132946",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43132946/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43132946/",
+  "cit": 0
  },
  {
   "id": 891,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症の急性増悪時における気管支肺胞洗浄液中のミトコンドリアDNA損傷と炎症マーカー",
   "titleEn": "Mitochondrial DNA Damage and Inflammatory Markers in Bronchoalveolar Lavage Fluid during Acute Exacerbations of Bronchiectasis.",
   "journal": "International Archives of Allergy and Immunology",
@@ -1036,7 +1037,8 @@
   "summary": "北京胸科医院（首都医科大学）で2021〜2025年に分離されたNTM 790株（患者ごとの初回単一菌株）を後ろ向きに解析し、M. intracellulareが51.8%で最多かつ増加傾向（42.4%→59.7%、年あたり調整OR 1.20）、M. abscessus complexは気管支拡張症および入院検体と関連した。M. intracellulareではモキシフロキサシンとST合剤のMIC分布が上方、アミカシンとトブラマイシンは下方へ移動し、菌種・薬剤別のMIC分布監視が従来のS/I/R判定を補完しうると結論した。",
   "pmid": "43055889",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43055889/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "日本は肺非結核性抗酸菌症（特にMAC）の有病率・罹患率が世界的に高く、本研究のように菌種別にMIC分布の経年推移を追う方法は、国内の薬剤感受性データを読み解くうえでも参考になる。なお本邦ではCAM・AZMがNTM症のキードラッグであり、マクロライド以外の薬剤の感受性動向も合わせて把握する意義がある。"
  },
  {
   "id": 829,
@@ -1170,7 +1172,8 @@
   "summary": "中国NTMサーベイランス（CNTMS）参加17施設の6,694例で、NTM肺疾患と肺結核を鑑別するロジスティック回帰とLightGBMのモデルを構築し、外部検証のAUCは約0.79〜0.80だった。ノモグラムでは気管支拡張症・HIV感染・COPD・地域が予測スコアへの主な寄与因子となった。",
   "pmid": "43052916",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43052916/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "日本は肺NTM症（特にMAC）の有病率が世界的に高く、NTM-気管支拡張症オーバーラップは本邦の主要課題であるため、気管支拡張症がNTM肺疾患側への主な寄与因子となった本結果は国内でも関心が高い。ただし中国の多施設データで構築したモデルであり、日本の患者集団での性能は検証されていない。"
  },
  {
   "id": 826,
@@ -1791,7 +1794,8 @@
   "summary": "閉塞性細気管支炎症候群（BOS）と気管支拡張症を併発した肺移植後患者において、Stenotrophomonas maltophiliaに対しネブライザー吸入レボフロキサシンを用いて除菌に成功した症例を報告したレター（抄録なし）。多剤耐性傾向のある本菌に対する吸入抗菌薬の選択肢を示す（Assistance Publique-Hôpitaux de Marseille／Aix Marseille University、フランス）。",
   "pmid": "42968693",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42968693/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "吸入抗菌薬は本邦ではエビデンス・適応が限られており、本報告のレボフロキサシン吸入による除菌は単一症例での経験にとどまる点に留意が必要である。"
  },
  {
   "id": 788,
