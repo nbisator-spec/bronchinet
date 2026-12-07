@@ -1,5 +1,56 @@
 [
  {
+  "id": 892,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "ヒストン脱アセチル化酵素3（HDAC3）は実験的気管支拡張症で好中球細胞外トラップを促進する",
+  "titleEn": "Histone Deacetylase 3 Promotes Neutrophil Extracellular Traps in Experimental Bronchiectasis.",
+  "journal": "American Journal of Respiratory Cell and Molecular Biology",
+  "sjr": "Q1",
+  "if": "5.3",
+  "date": "2026-12-07",
+  "year": 2026,
+  "ev": "原著",
+  "authors": "Gao J, Zhou X, Tian W ほか（Song Y）",
+  "aui": "Gao Zhou Tian Dong Chen Shen Song",
+  "summary": "緑膿菌の反復感染による気管支拡張症マウスモデルで空間トランスクリプトミクス・ATAC-seq等を用いて解析し、HDAC3が病変部のS100A8陽性好中球に集積し、炎症遺伝子プロモーターのアセチル化・解糖系の亢進と関連することを示した。HDAC3の阻害・過剰発現はPGK1 K220アセチル化関連シグナル・解糖流量・PKM2の核内移行・NET関連指標の変化を伴い、代謝とエピジェネティクスを介したNET形成の経路が示唆された。",
+  "pmid": "43146793",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43146793/"
+ },
+ {
+  "id": 893,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "成人気管支拡張症における原発性線毛運動不全症（PCD）スクリーニングの最適化：鼻腔一酸化窒素・PICADAR・併用予測モデルの診断精度比較研究",
+  "titleEn": "Optimising primary ciliary dyskinesia screening in adult bronchiectasis. A comparative diagnostic accuracy study of nasal nitric oxide, PICADAR and a combined predictive model.",
+  "journal": "Therapeutic Advances in Respiratory Disease",
+  "sjr": "Q1",
+  "date": "2026-12-07",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Meechan C, Madden G, Carballo A ほか（Burr L）",
+  "aui": "Meechan Madden Carballo Keating Morgan Burr",
+  "summary": "成人気管支拡張症外来で鼻腔NO（nNO）を測定した125例の後ろ向き診断精度研究で、nNO <77nL/分（感度0.83・特異度0.95）とPICADAR ≥5（感度1.00・特異度0.96）はいずれも良好なPCDスクリーニング精度を示した。両者の併用で感度1.00・特異度0.98と数値上高くなったが有意差はなく、著者らは利用可能なら両者を併用したスクリーニングを提案している。",
+  "pmid": "43147041",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43147041/"
+ },
+ {
+  "id": 894,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "気管支拡張症患者における骨粗鬆症の有病率：系統的レビューとメタ解析",
+  "titleEn": "Prevalence of osteoporosis in patients with bronchiectasis: a systematic review and meta-analysis",
+  "journal": "Frontiers in Medicine",
+  "sjr": "Q1",
+  "if": "3.0",
+  "date": "2026-11-24",
+  "year": 2026,
+  "ev": "メタ解析・SR",
+  "authors": "Na Li, Nan Sun, Mingyang Yi ほか（Zhiwan Wang）",
+  "summary": "31研究・気管支拡張症患者310,115例を統合し、骨粗鬆症の統合有病率は13.6%（95%CI 11.5–16.0%）、trim-and-fill補正後は10.8%であった。研究間の異質性が極めて大きく（I²=99.6%）診断方法も研究により異なるため慎重な解釈が必要としつつ、骨の健康評価への注意を促している。",
+  "url": "https://doi.org/10.3389/fmed.2026.1962942"
+ },
+ {
   "id": 890,
   "cat": "マイクロバイオーム・感染",
   "isNew": false,
@@ -4239,7 +4290,8 @@
   "summary": "ABPAで炎症制御後も気道構造破壊と再燃が続く理由を、線維芽細胞を中心とする機序（IL-4/IL-13による活性化、CCL11を介した好酸球動員の正のフィードバック、筋線維芽細胞への転換と細胞外基質沈着による不可逆的リモデリング・中枢性気管支拡張）として整理した総説（中国・山東第一医科大学）。ペリオスチン・TGF-β・α-SMAがリスク層別化マーカー候補とされ、免疫抑制単独から組織修復の調節を併用する治療への転換を提言している。",
   "pmid": "42798922",
   "url": "https://doi.org/10.3389/falgy.2026.1952768",
-  "cit": 0
+  "cit": 0,
+  "jpView": "本邦ではアレルギー性気管支肺真菌症（ABPM）でSchizophyllumなどアスペルギルス以外の真菌の関与が比較的多いとされ、アスペルギルスを対象に整理された本総説の機序が非アスペルギルス性ABPMにも当てはまるかは、国内の症例で確かめる余地がある。"
  },
  {
   "id": 657,
@@ -4349,7 +4401,8 @@
   "summary": "再発性MAC肺感染・気管支拡張症・大腸癌治療歴のある71歳女性が進行性呼吸困難で受診し、CTで両側広範な空洞性病変と気管支拡張を認め、喀痰培養でMAC再発を確認した。アジスロマイシン・リファンピシン・エタンブトールによるガイドライン治療にもかかわらず呼吸不全が進行し死亡しており、構造的肺疾患・悪性腫瘍既往・治療中断を背景に非HIV患者でも致死的経過をとりうることを示した。",
   "pmid": "42761521",
   "url": "https://doi.org/10.7759/cureus.114787",
-  "cit": 0
+  "cit": 0,
+  "jpView": "日本は肺NTM症、特にMAC症の有病率が世界的に高く、本例のような構造的肺疾患を背景とした難治性MAC症は国内でも重要な課題である。マクロライド（CAM・AZM）がNTM症のキードラッグである点を踏まえ、JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は気管支拡張症へのマクロライド開始前に喀痰抗酸菌培養でNTM感染を除外するよう求めている。"
  },
  {
   "id": 652,
@@ -4386,7 +4439,8 @@
   "summary": "CF様マウス（βENaC過剰発現・CFTR欠損）にアガロースビーズ包埋緑膿菌を感染させ、トブラマイシン抵抗性の持続性バイオフィルム感染モデルを確立し、生体内肺顕微鏡で肺胞マクロファージが次第にバイオフィルムから解離し、動員された好中球も菌を排除できないことを示した。PslとPcrVを標的とする二重特異性抗体gremubamab（MEDI3902）の投与は肺胞マクロファージを保持して貪食能を回復させ、過剰な好中球性炎症を抑制し、菌排除と生存を有意に改善した。",
   "pmid": "42771482",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42771482/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "国内では抗緑膿菌二重特異性抗体AZD0292の治験（jRCT2071260021、12歳以上・慢性緑膿菌感染、募集中）が登録されている（2026年時点）。吸入抗菌薬の国内エビデンス・適応が限られる中、緑膿菌の病原性因子を標的とする抗体という考え方の基礎的な裏付けとなる研究である。"
  },
  {
   "id": 650,
