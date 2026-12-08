@@ -579,9 +579,9 @@
     <div class="dashboard-header">
       <div class="dashboard-title">
         🔥 本日のハイライト
-        <span class="dashboard-badge">NEW 3件</span>
+        <span class="dashboard-badge">NEW 5件</span>
       </div>
-      <div class="dashboard-date">最終更新：2026-12-08 05:04 自動生成</div>
+      <div class="dashboard-date">最終更新：2026-12-09 05:04 自動生成</div>
     </div>
     <div class="dashboard-grid" id="dashboardGrid"></div>
   </div>
@@ -627,7 +627,7 @@
         <div class="filter-bar-top">
           <div class="search-box">
             <span class="search-icon">🔍</span>
-            <input type="text" id="searchInput" placeholder="タイトル・著者名・要約・雑誌名で検索..." oninput="filterArticles()">
+            <input type="text" id="searchInput" placeholder="タイトル・著者名（日本語の姓・フルネームも可）・要約・雑誌名で検索..." oninput="filterArticles()">
           </div>
           <span class="filter-label">並び順：</span>
           <select class="sort-sel" id="sortSel" onchange="filterArticles()">
@@ -636,6 +636,7 @@
             <option value="category">カテゴリ順</option>
           </select>
         </div>
+        <div id="searchHint" style="display:none;font-size:11.5px;color:var(--text-muted);margin:6px 2px 0"></div>
         <div class="cat-chips">
           <div class="chip active" data-cat="all" onclick="setFilter('all',this)">すべて</div>
           <div class="chip" data-cat="治療・薬剤" onclick="setFilter('治療・薬剤',this)">💊 治療・薬剤</div>
@@ -749,6 +750,13 @@
       <div class="sidebar-card">
         <div class="sidebar-header orange">📅 デイリーレポート履歴</div>
         <div class="sidebar-body">
+          <div class="report-item">
+            <div>
+              <div class="report-date">2026年12月09日（05:04）</div>
+              <div class="report-count">新規論文5件・臨床試験0件。daily_scan.py（PubMed E-utilities・curl --retry 3）で11クエリを実行（Q1〜10は掲載日基準・Q11は登録日基準、2026/11/09〜2026/12/09、全クエリで総数と取得件数が一致）。ユニークPMID 121件中、既読除外後の新規候補7件を審査し5件採用（非採用1件・保留1件）。補完ソース（Europe PMC 78件・OpenAlex 112件）からPubMed側の候補に0件を合流、PubMed未収載の新規0件を審査（雑誌論文で掲載14日未満の待機25件）。取得失敗：JRCT: 検索結果が0行（ページ構造の変更か取得失敗）。 非採用1件（ICUアスペルギルス症の診断基準研究：気管支拡張症は主題外）。保留1件（HOME-BRAC試験プロトコル：抄録未掲載・6日目）。新規臨床試験なし（CT.gov・CTIS）。JRCTは検索結果0行で取得失敗（ページ構造の変更か一時的な障害）。臨床試験ウォッチ・承認・薬価ウォッチとも変化なし。</div>
+            </div>
+            <span class="report-link" onclick="showSection('reports',document.querySelectorAll('nav a')[6])">▶ 開く</span>
+          </div>
           <div class="report-item">
             <div>
               <div class="report-date">2026年12月08日（05:04）</div>
@@ -2397,6 +2405,35 @@
   <div class="reports-page-header">
     <h2>📝 デイリーレポート アーカイブ</h2>
     <p>毎朝5時に自動生成される文献サマリーの履歴。既読除外機能により、常に新規情報のみを収録しています。</p>
+  </div>
+
+  <!-- Report 2026-12-09 05:04 -->
+  <div class="report-card">
+    <div class="report-card-header">
+      <div>
+        <div class="report-card-date">📅 2026年12月09日（05:04 自動生成）</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:3px;">daily_scan.py（PubMed E-utilities・curl --retry 3）で11クエリを実行（Q1〜10は掲載日基準・Q11は登録日基準、2026/11/09〜2026/12/09、全クエリで総数と取得件数が一致）。ユニークPMID 121件中、既読除外後の新規候補7件を審査し5件採用（非採用1件・保留1件）。補完ソース（Europe PMC 78件・OpenAlex 112件）からPubMed側の候補に0件を合流、PubMed未収載の新規0件を審査（雑誌論文で掲載14日未満の待機25件）。取得失敗：JRCT: 検索結果が0行（ページ構造の変更か取得失敗）。 非採用1件（ICUアスペルギルス症の診断基準研究：気管支拡張症は主題外）。保留1件（HOME-BRAC試験プロトコル：抄録未掲載・6日目）。新規臨床試験なし（CT.gov・CTIS）。JRCTは検索結果0行で取得失敗（ページ構造の変更か一時的な障害）。臨床試験ウォッチ・承認・薬価ウォッチとも変化なし。</div>
+      </div>
+      <span class="report-card-count">新規 5件・臨床試験 0件</span>
+    </div>
+    <ul class="report-highlight-list">
+      <li>
+        <span class="report-num">1</span>
+        <span>PDE4阻害薬roflumilastのクロスオーバーRCT（ブラジル・30例）：主要評価項目のSGRQは改善せず、FVCは改善</span>
+      </li>
+      <li>
+        <span class="report-num">2</span>
+        <span>イタリア9施設367例：増悪の85%がEMBARC/BRR定義を満たす一方、NTM合併例では定義に合わない増悪が多い</span>
+      </li>
+      <li>
+        <span class="report-num">3</span>
+        <span>カナダ・英国の長期コホート：患者報告の喀痰の色の変化とBESTスコアの変化が次回増悪までの期間短縮と関連（関連論説あり）</span>
+      </li>
+      <li>
+        <span class="report-num">4</span>
+        <span>イタリアの在宅高流量療法509例：適応の17.1%が気管支拡張症で、快適性の高さと関連</span>
+      </li>
+    </ul>
   </div>
 
   <!-- Report 2026-12-08 05:04 -->
@@ -8349,8 +8386,154 @@ function fallbackCopy(text, done) {
   try { document.execCommand('copy'); done(); } catch (e) { bnToast('コピーに失敗しました'); }
   ta.remove();
 }
+// ============================================================
+// 検索（2026-12-08 改修）：著者名を「日本語の姓」「フルネーム」「アクセント記号なし」でも探せるようにする
+//  - 例：「森本」「佐々木 結花」「Kozo Morimoto」「Morimoto K」「Muller」（→ Müller）
+//  - 「著者:Ito」のように書くと、著者名だけを姓の完全一致で探す（Ito で Brito などを拾わない）
+//  - 日本語の姓→ローマ字は下の表（一般的な姓）と、研究者ページの名前から引く
+// ============================================================
+const JP_SURNAMES = {
+  '佐藤':'sato','鈴木':'suzuki','高橋':'takahashi','田中':'tanaka','伊藤':'ito','渡辺':'watanabe','渡邊':'watanabe','渡部':['watanabe','watabe'],
+  '山本':'yamamoto','中村':'nakamura','小林':'kobayashi','加藤':'kato','吉田':'yoshida','山田':'yamada','佐々木':'sasaki','山口':'yamaguchi',
+  '松本':'matsumoto','井上':'inoue','木村':'kimura','林':'hayashi','斎藤':'saito','斉藤':'saito','齋藤':'saito','齊藤':'saito','清水':'shimizu',
+  '山崎':['yamazaki','yamasaki'],'森':'mori','池田':'ikeda','橋本':'hashimoto','阿部':'abe','安部':'abe','石川':'ishikawa','山下':'yamashita',
+  '中島':['nakajima','nakashima'],'石井':'ishii','小川':'ogawa','前田':'maeda','岡田':'okada','長谷川':'hasegawa','藤田':'fujita','後藤':'goto',
+  '近藤':'kondo','村上':'murakami','遠藤':'endo','青木':'aoki','坂本':'sakamoto','福田':'fukuda','太田':'ota','大田':'ota',
+  '西村':'nishimura','藤井':'fujii','金子':'kaneko','岡本':'okamoto','藤原':['fujiwara','fujihara'],'中野':'nakano','三浦':'miura','原田':'harada',
+  '中川':'nakagawa','松田':'matsuda','竹内':'takeuchi','小野':'ono','田村':'tamura','中山':'nakayama','和田':'wada','石田':'ishida','森田':'morita',
+  '上田':'ueda','原':'hara','内田':'uchida','柴田':'shibata','酒井':'sakai','宮崎':['miyazaki','miyasaki'],'横山':'yokoyama','高木':'takagi',
+  '安藤':'ando','宮本':'miyamoto','大野':['ono','ohno'],'小島':['kojima','oshima'],'谷口':'taniguchi','今井':'imai','工藤':'kudo','高田':'takada',
+  '増田':'masuda','丸山':'maruyama','杉山':'sugiyama','村田':'murata','大塚':'otsuka','新井':'arai','小山':['koyama','oyama'],'平野':'hirano',
+  '藤本':'fujimoto','河野':['kono','kawano'],'上野':'ueno','野口':'noguchi','武田':'takeda','松井':'matsui','千葉':'chiba','岩崎':'iwasaki',
+  '菅原':'sugawara','木下':'kinoshita','久保':'kubo','佐野':'sano','野村':'nomura','松尾':'matsuo','市川':'ichikawa','菊地':'kikuchi','菊池':'kikuchi',
+  '杉本':'sugimoto','古川':'furukawa','大西':'onishi','島田':'shimada','水野':'mizuno','桜井':'sakurai','櫻井':'sakurai','高野':'takano','渡邉':'watanabe',
+  '吉川':['yoshikawa','kikkawa'],'山内':'yamauchi','西田':'nishida','飯田':'iida','菅野':['kanno','sugano'],'服部':'hattori','荒木':'araki',
+  '小松':'komatsu','福島':'fukushima','大久保':'okubo','北村':'kitamura','永井':'nagai','中田':'nakata','川口':'kawaguchi','辻':'tsuji','本田':'honda',
+  '岩田':'iwata','中西':'nakanishi','関':'seki','平田':'hirata','須藤':'sudo','川村':'kawamura','早川':'hayakawa','望月':'mochizuki','堀':'hori',
+  '石原':'ishihara','西川':'nishikawa','三上':'mikami','松岡':'matsuoka','浅野':'asano','田口':'taguchi','大橋':'ohashi','松下':'matsushita',
+  '中尾':'nakao','岡崎':'okazaki','小池':'koike','浅井':'asai','秋山':'akiyama','大石':'oishi','堀内':'horiuchi','土屋':'tsuchiya','野田':'noda',
+  '尾崎':'ozaki','矢野':'yano','星野':'hoshino','黒田':'kuroda','松浦':'matsuura','片山':'katayama','岡村':'okamura','宮田':'miyata','森本':'morimoto',
+  '朝倉':'asakura','田辺':'tanabe','田邊':'tanabe','平井':'hirai','迎':'mukae','慶長':'keicho','南宮':'namkoong','尾長谷':'obase','土方':'hijikata',
+  '福永':'fukunaga','髻谷':'motoyama','多賀谷':'tagaya','今野':'konno','金沢':'kanazawa','金澤':'kanazawa','長島':'nagashima','永田':'nagata',
+  '藤澤':'fujisawa','藤沢':'fujisawa',
+  '南':'minami','北':'kita','東':['higashi','azuma'],'西':'nishi','岡':'oka','杉浦':'sugiura','宮下':'miyashita','長尾':'nagao',
+  '吉村':'yoshimura','吉岡':'yoshioka','小倉':'ogura','新谷':['shintani','araya'],'石橋':'ishibashi','高山':'takayama','大谷':['otani','oya'],
+  '山中':'yamanaka','山岸':'yamagishi','坂口':'sakaguchi','寺田':'terada','西山':'nishiyama','冨田':'tomita','富田':'tomita','栗原':'kurihara',
+  '三木':'miki','大川':'okawa','篠原':'shinohara','細川':'hosokawa','津田':'tsuda','天野':'amano','岩井':'iwai','徳田':'tokuda','白石':'shiraishi',
+  '樋口':'higuchi','野中':'nonaka','奥村':'okumura','室':'muro','瀬戸口':'setoguchi','礒部':'isobe','磯部':'isobe','玉置':'tamaki','茂木':'motegi',
+  '弦間':'gemma','巽':'tatsumi','檜澤':'hizawa','桑野':'kuwano','放生':'hojo','門田':'kadota','吾妻':'azuma','宮脇':'miyawaki','玉田':'tamada',
+  '泉':'izumi','高園':'takazono','鏑木':'kaburagi','花田':'hanada','長谷':'hase','若松':'wakamatsu','守屋':'moriya','冨岡':'tomioka'
+};
+// 「o」で始まる・終わる姓は、PubMed で Ohno／Katoh のように書かれることがある
+function bnRomajiVariants(r) {
+  const v = new Set([r]);
+  if (/^o[^aeiouh]/.test(r)) v.add('oh' + r.slice(1));
+  if (/o$/.test(r)) v.add(r + 'h');
+  return [...v];
+}
+let _bnJpDict = null;
+function bnJpDict() {
+  if (_bnJpDict) return _bnJpDict;
+  _bnJpDict = {};
+  Object.entries(JP_SURNAMES).forEach(([k, v]) => { _bnJpDict[k] = [].concat(v); });
+  // 研究者ページの「森本 耕三 / Morimoto K」から姓の対応を足す
+  try {
+    (typeof RESEARCHERS_JP !== 'undefined' ? RESEARCHERS_JP : []).forEach(r => {
+      const ja = (r.nameJa || '').split(/[\s　]/)[0], en = (r.en || '').split(' ')[0].toLowerCase();
+      if (ja && en && /^[a-z'-]+$/.test(en)) _bnJpDict[ja] = [...new Set([...(_bnJpDict[ja] || []), en])];
+    });
+  } catch (e) {}
+  return _bnJpDict;
+}
+// 全角→半角、アクセント記号を外す（Müller→muller）、小文字にする
+function bnNorm(s) {
+  return String(s || '').normalize('NFKC').normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .replace(/[ıİ]/g, 'i').replace(/[łŁ]/g, 'l').replace(/[øØ]/g, 'o').replace(/ß/g, 'ss')
+    .toLowerCase().replace(/[.．・]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+const _bnIdx = new WeakMap();
+function bnIndex(a) {
+  let v = _bnIdx.get(a);
+  if (v) return v;
+  const au = bnNorm((a.aui || '') + ' ' + (a.authors || ''));
+  const names = new Set();
+  au.split(/[\s,、()（）;]+/).forEach(w => {
+    w = w.replace(/^['-]+|['-]+$/g, '');
+    if (!w || w === 'ほか') return;
+    names.add(w);
+    if (w.includes('-')) w.split('-').forEach(p => p && names.add(p));
+  });
+  // 「San Miguel-Pagola」「De Soyza」のような2語の姓
+  const ws = au.split(/[\s,()（）]+/);
+  for (let i = 0; i + 1 < ws.length; i++) names.add(ws[i] + ' ' + ws[i + 1]);
+  v = {
+    hay: bnNorm([a.titleJa, a.titleEn || a.title || '', a.journal, a.summary || '', a.authors || '', a.aui || ''].join(' \u0001 ')).replace(/-/g, ' '),   // long-term ＝ long term
+    au, names
+  };
+  _bnIdx.set(a, v);
+  return v;
+}
+// 日本語の姓（＋名）を、ローマ字の姓に読み替える。「佐々木結花」「佐々木 結花先生」→ sasaki
+function bnJpSurname(raw) {
+  const q = String(raw || '').normalize('NFKC').trim().replace(/(先生|さん|様|氏|教授|医師)$/, '').trim();
+  const parts = q.split(/[\s　]+/);
+  const s = parts.join('');
+  if (!/^[㐀-鿿々ヶ]{1,7}$/.test(s)) return null;
+  const dict = bnJpDict();
+  for (let L = Math.min(4, s.length); L >= 1; L--) {
+    const k = s.slice(0, L);
+    if (!dict[k]) continue;
+    // 1文字の姓（林・森・原など）は、その1文字だけか「林 健一」のように空白で区切ったときだけ（「原因」を拾わない）
+    if (L === 1 && !(s.length === 1 || parts[0] === k)) continue;
+    if (s.length - L > 3) continue;                       // 名は3文字まで
+    return { ja: k, base: dict[k], ro: [...new Set(dict[k].flatMap(bnRomajiVariants))] };
+  }
+  return null;
+}
+// 検索語を一度だけ解析する（記事ごとに作り直さない）
+function bnParseQuery(raw) {
+  let q = String(raw || '').trim();
+  let authorOnly = false;
+  const m = q.match(/^(著者|au|author)\s*[:：]\s*(.*)$/i);
+  if (m) { authorOnly = true; q = m[2].trim(); }
+  const qn = bnNorm(q), qh = qn.replace(/-/g, ' ');
+  const jp = bnJpSurname(q);
+  const toks = qn.split(' ').filter(Boolean);
+  const latinName = toks.length >= 1 && toks.length <= 4 && toks.every(t => /^[a-z'-]+$/.test(t));
+  // 名前として照合する姓の候補（姓の完全一致で見る）
+  let surnames = [];
+  if (jp) surnames = jp.ro;
+  else if (latinName) {
+    if (authorOnly) surnames = toks.filter(t => t.length >= 2);
+    else if (toks.length >= 2) surnames = toks.filter(t => t.length >= 3);   // 「Kozo Morimoto」「James Chalmers」
+    if (toks.length >= 2) surnames.push(toks.join(' '));                     // 「De Soyza」
+  }
+  // 英字の2語以上は、イニシャル（「Chalmers JD」「J.D. Chalmers」）を含むときは姓でも探す。
+  // イニシャルがない（「Kozo Morimoto」「long term」）ときは、そのままの文字列で1件も見つからないときだけ姓で探す（「long term」で Long 氏を拾わない）
+  const hasInitial = toks.length >= 2 && toks.some(t => t.length <= 2);
+  if (!jp && !authorOnly && surnames.length && !hasInitial && typeof ARTICLES !== 'undefined' && ARTICLES.some(a => bnIndex(a).hay.includes(qh))) surnames = [];
+  return { raw: q, qn, qh, authorOnly, jp, surnames };
+}
+function bnMatch(a, P) {
+  if (!P.qn) return true;
+  const ix = bnIndex(a);
+  if (P.surnames.some(s => ix.names.has(s))) return true;
+  if (P.jp && ix.au.includes(bnNorm(P.jp.ja))) return true;                // 日本語で書かれた著者名（学会抄録など）
+  if (P.authorOnly) return ix.au.includes(P.qn);                            // 「著者:Morimoto K」
+  return ix.hay.includes(P.qh);
+}
+function bnSearchHint(P, n) {
+  const el = document.getElementById('searchHint');
+  if (!el) return;
+  let t = '';
+  if (P && P.jp) t = `著者名「${P.jp.ja}」は ${P.jp.base.map(r => r[0].toUpperCase() + r.slice(1)).join('／')} としても探しています（同じ姓の別の人も含まれます）`;
+  else if (P && P.authorOnly && P.qn) t = '著者名だけを、姓の完全一致で探しています';
+  else if (P && n === 0 && /^[\u3400-\u9fff々ヶ\s　]{1,10}$/.test(P.raw)) t = '日本語の名前は、よく使われる姓だけをローマ字に読み替えています。見つからないときは英字の姓（例：Nagase）で検索してください';
+  el.textContent = t;
+  el.style.display = t ? '' : 'none';
+}
 function getFiltered() {
-  const query = document.getElementById('searchInput').value.toLowerCase();
+  const P = bnParseQuery(document.getElementById('searchInput').value);
   const sort = document.getElementById('sortSel').value;
   let filtered = ARTICLES.filter(a => {
     const matchCat = currentFilter === 'all' || a.cat === currentFilter;
@@ -8358,14 +8541,10 @@ function getFiltered() {
     const matchJp = !jpOnly || !!a.jpView;
     const matchCore = !coreOnly || !a.scope;
     const matchFav = !favOnly || isFav(a.id);
-    const matchQ = !query || a.titleJa.toLowerCase().includes(query) ||
-                   (a.titleEn || a.title || '').toLowerCase().includes(query) ||
-                   a.journal.toLowerCase().includes(query) ||
-                   (a.summary && a.summary.toLowerCase().includes(query)) ||
-                   (a.authors && a.authors.toLowerCase().includes(query)) ||
-                   (a.aui && a.aui.toLowerCase().includes(query));
+    const matchQ = bnMatch(a, P);
     return matchCat && matchEv && matchJp && matchCore && matchFav && matchQ;
   });
+  bnSearchHint(P, filtered.length);
   const dkey = a => /^\d{4}/.test(a.date) ? a.date : '';
   if (sort === 'newest') filtered.sort((a, b) => b.year - a.year || dkey(b).localeCompare(dkey(a)));
   else if (sort === 'oldest') filtered.sort((a, b) => a.year - b.year || dkey(a).localeCompare(dkey(b)));
@@ -9228,13 +9407,13 @@ function kolSearch(en){
   const artNav = [...navs].find(a=>/文献一覧/.test(a.textContent));
   showSection('articles', artNav);
   const sb = document.getElementById('searchInput');
-  if (sb){ sb.value = en.split(' ')[0]; sb.dispatchEvent(new Event('input',{bubbles:true})); }
+  if (sb){ sb.value = '著者:' + en.split(' ')[0]; sb.dispatchEvent(new Event('input',{bubbles:true})); }
   window.scrollTo({top:0,behavior:'smooth'});
 }
 // 全著者姓インデックス(aui)＋authorsを横断し、その著者の収録論文数を数える
 function kolPortalCount(en){
-  const sur = en.split(' ')[0].toLowerCase();
-  return ARTICLES.filter(a => ((a.aui||'') + ' ' + (a.authors||'')).toLowerCase().includes(sur)).length;
+  const sur = bnNorm(en.split(' ')[0]);                       // 姓の完全一致（Ito で Brito などを数えない）
+  return ARTICLES.filter(a => bnIndex(a).names.has(sur)).length;
 }
 function researcherLinks(en, pc, pmLabel){
   const pm = `https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(en+'[au]')}+AND+bronchiectasis`;
