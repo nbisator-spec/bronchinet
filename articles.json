@@ -1,8 +1,171 @@
 [
  {
-  "id": 900,
+  "id": 907,
   "cat": "増悪・病態",
   "isNew": true,
+  "titleJa": "気管支拡張症における肺葉間の気管支拡張・壁肥厚の不均一性と臨床的特徴：EMBARCレジストリのデータから",
+  "titleEn": "Heterogeneity in bronchial dilatation and wall thickening between lobes and clinical features in bronchiectasis: data from the EMBARC registry.",
+  "journal": "BMJ Open Respiratory Research",
+  "sjr": "Q1",
+  "if": "4.0",
+  "date": "2026-12-09",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Chen Y, Pieters A, Van Der Veer T ほか（Tiddens H）",
+  "aui": "Chen Pieters Van Der Veer Bonte Ciet Shoemark Aliberti Burgel Goeminne Shteinberg Loebinger Haworth Gramegna Blasi Caudri Chalmers Tiddens",
+  "summary": "EMBARCレジストリ8施設の胸部CT 609件を気管支-動脈（BA）自動解析で定量し、5葉すべてのBA比が得られた516件で葉ごとの気管支拡張（Bout/A）と壁肥厚（Bwa/Boa）の分布を検討した。Bout/A>1.5が全葉にみられたのは9.3%、どの葉にもないのは34.7%で、壁肥厚も全葉25.6%・なし22.5%と葉間の不均一性が大きく、葉単位の表現型評価が診断・治療選択や治療反応のモニタリングに役立つ可能性が示された。",
+  "jpView": "EMBARCは本邦と症例構成が異なり（喘息合併はEMBARC 31%に対し本邦からの報告は7%、本邦ではSBS・NTM症が基礎疾患として比較的多い）、葉別の構造異常パターンを日本の患者に当てはめる際は病因構成の違いに注意が必要である。",
+  "pmid": "43160783",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43160783/",
+  "cit": 0
+ },
+ {
+  "id": 908,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "慢性気道疾患における好中球細胞外トラップ（NETs）と緑膿菌：諸刃の宿主-病原体相互作用",
+  "titleEn": "Neutrophil Extracellular Traps and Pseudomonas aeruginosa in Chronic Airway Disease: A Dual-Edged Host-Pathogen Interaction.",
+  "journal": "Journal of Infectious Diseases",
+  "sjr": "Q1",
+  "date": "2026-12-10",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Dasgupta A, Deepe G, Hudock KM",
+  "aui": "Dasgupta Deepe Hudock",
+  "summary": "嚢胞性線維症や非CF気管支拡張症など持続的な好中球性炎症を伴う疾患で、NETs放出の誘因と、NETsが感染を排除できない状況を整理した総説である。NET由来成分がバイオフィルム構造と緑膿菌の持続感染を形づくる一方、緑膿菌の病原因子や病原適応がNET誘導を修飾する双方向の関係を論じ、抗菌作用を保ちつつ組織傷害を抑える治療戦略の課題を挙げている。",
+  "jpView": "本邦のBE 147例の報告でも検出菌は緑膿菌が最多であり、吸入抗菌薬の国内でのエビデンス・適応が限られる中、緑膿菌の持続感染機序の理解は国内の慢性感染例を考えるうえでの基礎知見となる。",
+  "pmid": "43162393",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43162393/",
+  "cit": 0
+ },
+ {
+  "id": 909,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "気管支拡張症の初回診断記録に先行する血漿プロテオームの特徴：UK Biobankの前向き研究",
+  "titleEn": "Plasma proteomic signatures preceding the first recorded bronchiectasis diagnosis: a prospective UK biobank study.",
+  "journal": "Respiratory Research",
+  "sjr": "Q1",
+  "if": "5.7",
+  "date": "2026-09-10",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Shi Y, Weng D, Wang Y ほか（Xu JF）",
+  "aui": "Shi Weng Wang Jiang Qian Wang Lu Xie Xu",
+  "summary": "UK Biobank Pharma Proteomics Projectの参加者52,916人（追跡中に772人が初めて気管支拡張症と記録）で2,911種のOlinkタンパクと入院時の初回診断の関連を解析し、主解析でFDR<0.05の891タンパク（WFDC2・LAMP3・MSLN・CD80・CEACAM6など）が関連した。5年時点のAUCは臨床モデル0.774に対し臨床+プロテオーム統合モデル0.871で、41タンパクのパネルは外部・前向き検証が必要な候補リスク層別化パネルと位置づけられている。",
+  "pmid": "43161841",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43161841/",
+  "cit": 0
+ },
+ {
+  "id": 910,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "気管支拡張症のFACED重症度別にみたインフルエンザ・肺炎球菌ワクチン接種率",
+  "titleEn": "Influenza and pneumococcal vaccination rates across FACED severity categories in bronchiectasis.",
+  "journal": "BMC Pulmonary Medicine",
+  "sjr": "Q2",
+  "if": "2.8",
+  "date": "2026-09-21",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Gegin S, Özdemir B, Aksu EA ほか（Özdemir L）",
+  "aui": "Gegin Özdemir Aksu Abdullah Gergin Ata Yılmaz Bekdemir Usanmaz Çelik Özdemir",
+  "summary": "トルコの気管支拡張症患者589例の後ろ向きコホートで、2024-2025シーズンのインフルエンザワクチン接種率は21.2%、肺炎球菌ワクチン（PCV13/PPSV23）は62.6%にとどまった。接種率は重症度とともに上昇し（インフルエンザ：軽症16.4%・中等症27.3%・重症32.5%）、軽症と65歳未満が未接種の独立した因子であったことから、病期を問わない早期の接種推進が必要とされた。",
+  "pmid": "43161829",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43161829/",
+  "cit": 0
+ },
+ {
+  "id": 911,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "イラクの気管支拡張症患者における喀痰細菌叢の分類組成と推定機能：16S rRNA遺伝子アンプリコンシーケンスによる解析",
+  "titleEn": "Taxonomic composition and predicted functional potential of the sputum bacterial microbiome in Iraqi patients with bronchiectasis using 16S rRNA gene amplicon sequencing.",
+  "journal": "Journal of Genetic Engineering and Biotechnology",
+  "sjr": "Q2",
+  "date": "2026-09-07",
+  "year": 2026,
+  "ev": "原著",
+  "authors": "Hadi M, Halah Al-Haideri H",
+  "aui": "Hadi Halah Al-Haideri",
+  "summary": "非CF気管支拡張症28例と健常者10例の喀痰を16S rRNA（V3-V4）で解析し、気管支拡張症の喀痰ではPseudomonas・Streptococcus・Neisseria・Haemophilusが優位であった。属の相対存在量に記述的な差はみられたものの、α・β多様性、多重比較補正後の差次的存在量、推定KEGG経路のいずれにも有意差はなく、中東の集団での今後の大規模研究の基礎データと位置づけられている。",
+  "jpView": "検出菌の上位に緑膿菌（Pseudomonas）が入る点は、本邦BE 147例の報告で検出菌が緑膿菌最多であったことと共通しており、地域を越えた比較の参考になる。",
+  "pmid": "43160879",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43160879/",
+  "cit": 0
+ },
+ {
+  "id": 912,
+  "cat": "治療・薬剤",
+  "isNew": true,
+  "titleJa": "気管支拡張症の増悪時、気管支鏡的気道クリアランス後のゲンタマイシン・デキサメタゾン気管支内注入療法の効果：前向きランダム化試験（査読前）",
+  "titleEn": "The effect of Intrabronchial Therapy with Gentamicin and Dexamethasone after Bronchoscopic Airway Clearance in Exacerbations of Bronchiectasis: A Prospective Randomized Study",
+  "journal": "Research Square（プレプリント・査読前）",
+  "date": "2026-12-09",
+  "year": 2026,
+  "ev": "RCT",
+  "authors": "tarhony MSE, magdy M, Ganady AAE ほか（Elhefny AES）",
+  "summary": "【査読前プレプリント】エジプトの単施設で入院を要した非CF気管支拡張症増悪60例を、気管支鏡的気道クリアランス+生食洗浄後にゲンタマイシン80 mg・デキサメタゾン8 mgを気管支内注入する群と洗浄のみの群に1:1で割り付けた患者盲検RCT（NCT06906354）。注入群では持続的な喀痰排出が80.0%から46.7%に減少し（対照群100.0%→93.3%）、症状・肺機能・12か月の増悪も評価されている。",
+  "url": "https://doi.org/10.21203/rs.3.rs-11861205/v1",
+  "cit": 0,
+  "jpView": "国内では吸入抗菌薬のエビデンス・適応が限られており、抗菌薬を気道局所に届ける別の方法を検討した報告として参考になるが、単施設・査読前の結果である点に注意が要る。"
+ },
+ {
+  "id": 913,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "緑膿菌におけるセフィデロコルの多クローン性ヘテロ耐性の遺伝的基盤（査読前）",
+  "titleEn": "Genetic Basis of Cefiderocol Polyclonal Heteroresistance in  Pseudomonas aeruginosa",
+  "journal": "bioRxiv（プレプリント・査読前）",
+  "date": "2026-12-09",
+  "year": 2026,
+  "ev": "原著",
+  "authors": "Kang D, Gulde GW, Thronton PC ほか（Miller WR）",
+  "summary": "【査読前プレプリント】CF・非CF気管支拡張症由来の緑膿菌臨床分離株2パネルで、DNA修復系の変異をもつハイパーミューテーターがセフィデロコルの多クローン性ヘテロ耐性を生じ、耐性亜集団は主に取り込み経路（TonB依存性受容体）の変異を有していた。多くの株でアビバクタムによるAmpC阻害が耐性亜集団の出現を抑え、AmpCとPBP2を同時に阻害するzidebactamでより強い抑制がみられた。",
+  "url": "https://doi.org/10.64898/2026.12.06.771800",
+  "cit": 0
+ },
+ {
+  "id": 914,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "呼吸器検体から分離された非結核性抗酸菌（NTM）の培養分離株・薬剤感受性・治療成績：15年間（2009〜2024年）の後ろ向き症例集積",
+  "titleEn": "Culture isolates, drug susceptibility, and treatment outcomes of non-tuberculous mycobacteria (NTM) isolated from respiratory samples: a 15-Year (2009–2024) retrospective case series",
+  "journal": "BMC Pulmonary Medicine",
+  "sjr": "Q2",
+  "if": "2.8",
+  "date": "2026-11-27",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Aylin Babalık, Ahmet Balıkçı, Beste Bingili ほか（Ayla Türkar）",
+  "summary": "トルコの単一の三次施設で呼吸器検体からNTMが分離された1,545例のうち、診断基準を満たし治療されたのは183例（11.8%）で、遅発育菌ではMAC（84例）とM. kansasii（52例）、迅速発育菌ではM. abscessus complexが主であった。CTが得られた治療例の75.8%に気管支拡張を認め、治療成功は36.8%にとどまり、治療中断・副作用・M. abscessus complexでの併用薬への高い耐性が成績不良の要因とされた。",
+  "jpView": "日本は肺NTM症（特にMAC）の有病率が世界的に高く、CAM・AZMはNTM症のキードラッグである。本研究ではMAC・M. abscessus complexのクラリスロマイシン耐性は6.4%以下であった一方、治療中断や副作用による中止が多く、長期治療の継続支援という点で国内の診療にも参考となる。",
+  "url": "https://doi.org/10.1186/s12890-026-05075-4"
+ },
+ {
+  "id": 915,
+  "cat": "精密医療・エンドタイプ",
+  "isNew": true,
+  "titleJa": "α1-アンチトリプシン欠乏症の臨床的不均一性の探索：EARCOレジストリのスペイン人Pi*ZZ・Pi*SZ患者のクラスタリング解析",
+  "titleEn": "Exploring clinical heterogeneity in alpha-1 antitrypsin deficiency: a clustering analysis of patients with Pi*ZZ and Pi*SZ genotypes from the Spanish data in EARCO registry.",
+  "journal": "Respiratory Research",
+  "sjr": "Q1",
+  "if": "5.7",
+  "date": "2026-09-21",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Villar-Aguilar L, Casal-Guisande M, Villar AF ほか（Torres-Durán M）",
+  "aui": "Villar-Aguilar Casal-Guisande Villar Rodríguez-García Barrecheguren Rodriguez-Hermosa Lopez-Campos Perez Lazaro-Asegurado Roza Bustamante-Ruiz Casas-Maldonado Pérez Calle Miravitlles Torres-Durán",
+  "summary": "EARCOレジストリのスペイン人重症AATD 697例（Pi*ZZ 253例・Pi*SZ 444例）にk-prototypes法による教師なし機械学習を適用し、遺伝子型ごとに4つの臨床群を同定した。Pi*ZZでは肺気腫優位の2群に加え、気管支拡張症をもつ中年の非喫煙女性を中心とする群と、肺機能正常の若年無症状群がみられ、AATDの呼吸器表現型の幅広さが示された。",
+  "pmid": "43161883",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43161883/",
+  "cit": 0
+ },
+ {
+  "id": 900,
+  "cat": "増悪・病態",
+  "isNew": false,
   "titleJa": "中国人コホートにおける原発性線毛運動不全症（PCD）の臨床的・遺伝学的特徴：観察コホート研究",
   "titleEn": "Clinical and genetic characterization of primary ciliary dyskinesia in a Chinese cohort: An observational cohort study.",
   "journal": "PLOS Medicine",
@@ -14,12 +177,13 @@
   "aui": "Huo Jiang Luo Yang Xia Li Yang Wu Tao Chen Zhou Jia Xu Tang Liu Zhou Xie",
   "summary": "中国の三次紹介施設でPCDが疑われた651例を2025年ERS/ATSガイドラインに基づきTEM・高速ビデオ顕微鏡・全エクソーム解析で評価し、155例がガイドライン上の診断分類（確定130例）を満たし、さらに37例を「PCDの可能性あり」とした。26遺伝子に160のまれなバリアント（未報告64）を同定し、影響遺伝子の分布が国際コホートと異なること、TEM単独に頼らない統合的診断の必要性を示した。",
   "pmid": "43153480",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43153480/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43153480/",
+  "cit": 0
  },
  {
   "id": 901,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "関節リウマチと気管支拡張症：全国住民コホート研究における肺炎入院と死亡",
   "titleEn": "Rheumatoid arthritis and bronchiectasis: hospitalization with pneumonia and mortality in a nationwide population-based cohort study.",
   "journal": "Scandinavian Journal of Rheumatology",
@@ -31,12 +195,13 @@
   "aui": "Liebmann Hyldgaard Vognsen Hoegdall Mathioudakis Singanayagam Ellingsen Jensen Sivapalan",
   "summary": "デンマーク全国レジストリ（2010〜2022年）の気管支拡張症成人9,453例（うち関節リウマチ合併337例）を解析し、RA合併は肺炎入院（HR 1.44、95%CI 1.23-1.68）と全死亡（HR 1.29、95%CI 1.09-1.53）のリスク上昇と関連した。感度分析（IPTW）でも結果は一貫していた。",
   "pmid": "43158514",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43158514/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43158514/",
+  "cit": 0
  },
  {
   "id": 902,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "小児気管支拡張症における病因・併存症との関連",
   "titleEn": "Associations of Etiologies and Comorbidities With Bronchiectasis in Children.",
   "journal": "Pediatrics International",
@@ -48,12 +213,13 @@
   "aui": "Önal Hepkaya Akıcı Balık Gürbüz",
   "summary": "トルコの小児気管支拡張症47例で病因と併存症を検討し、感染後が最多で、PCD・誤嚥症候群・免疫不全が続き、喀痰・BALではインフルエンザ菌が主な起炎菌であった。病因とCT所見に有意な関連はなかったが、ビタミンD不足例ではFEV1/FVCが有意に低かった。",
   "pmid": "43156139",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43156139/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43156139/",
+  "cit": 0
  },
  {
   "id": 903,
   "cat": "臨床試験",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症患者における気道クリアランス機器（SIMEOX）とテレフィジオセラピー併用がQOLと増悪率に与える影響：HOME-BRAC無作為化比較試験のプロトコル",
   "titleEn": "Impact of an airway clearance device (SIMEOX) combined with telephysiotherapy on quality of life and pulmonary exacerbation rate in patients with bronchiectasis: study protocol for the HOME-BRAC randomised controlled trial.",
   "journal": "BMJ Open Respiratory Research",
@@ -66,12 +232,13 @@
   "aui": "Leroy Hamidfar Douvry Poncin Roustit Borel Herrero-Cortina De Soyza Bradley McCallion Morin",
   "summary": "気道クリアランス機器SIMEOXと遠隔での理学療法指導（テレフィジオセラピー）の併用が、気管支拡張症患者のQOLと肺増悪率に与える影響を評価するRCT（HOME-BRAC）の試験計画論文（フランス、責任著者は機器メーカーPhysioAssistの所属）。PubMed・出版社ページで抄録を確認できなかったため、内容は題名と著者所属の範囲で記載した。",
   "pmid": "43119354",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43119354/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43119354/",
+  "cit": 0
  },
  {
   "id": 904,
   "cat": "日本発",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症の喀血管理では気管支動脈塞栓術（BAE）を重症度で層別化して位置づけるべきである",
   "titleEn": "Hemoptysis Management in Bronchiectasis Requires Severity-Stratified Positioning of Bronchial Artery Embolization.",
   "journal": "Chest",
@@ -85,12 +252,13 @@
   "summary": "岸和田リハビリテーション病院 喀血・肺循環センターと静岡市立静岡病院の医師によるChest誌へのレター（抄録なし）。題名のとおり、気管支拡張症の喀血管理において気管支動脈塞栓術の位置づけを重症度別に考えるべきと論じている。",
   "jpView": "国内の喀血診療を専門とする施設からの発信であり、気管支拡張症の喀血に対するBAEの適応を重症度で整理するという、国内の臨床経験に基づく問題提起として参照できる。",
   "pmid": "43154717",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43154717/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43154717/",
+  "cit": 0
  },
  {
   "id": 905,
   "cat": "日本発",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "好酸球除去療法と低ガンマグロブリン血症下で非典型的な血清所見を示したprobable ABPAの1例",
   "titleEn": "Probable allergic bronchopulmonary aspergillosis with atypical serologic findings during eosinophil depletion and hypogammaglobulinemia: a case report.",
   "journal": "BMC Pulmonary Medicine",
@@ -104,12 +272,13 @@
   "summary": "喘息と多発性骨髄腫を有し、benralizumabとBCMA標的二重特異性抗体elranatamabを投与中の50歳代女性に、粘液栓・高吸収粘液（HAM）・右上葉の中枢性気管支拡張が出現し、末梢好酸球は消失、総IgE・アスペルギルス特異的IgE/IgGは低値または陰性であったが、気管支洗浄液の菌糸とアスペルギルスDNA陽性などからprobable ABPAと診断した（豊橋市民病院）。薬剤で好酸球や血清マーカーが抑えられる状況では、粘液栓・HAM・中枢性気管支拡張といった画像所見が診断の手がかりになると述べている。",
   "jpView": "日本の診断基準（6項目中5項目を満たす）を用いて評価した国内症例。生物学的製剤の使用が広がる中で、血清マーカーに頼りにくい場面でのABPMの画像診断の重要性を示す報告として、国内の診療に参考になる。",
   "pmid": "43155593",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43155593/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43155593/",
+  "cit": 0
  },
  {
   "id": 906,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "呼吸器感染症よもやま話(59) 気管支拡張症で緑膿菌が生えたら，除菌しますか",
   "journal": "J-IDEO",
   "date": "2026-11",
@@ -156,7 +325,8 @@
   "summary": "イタリア9施設の成人気管支拡張症367例が安定期と典型的な増悪時の症状を報告し、増悪時は咳（87%）・喀痰量増加（81%）・膿性化（77%）が中心で、疲労・労作時呼吸困難と同時にみられた。典型的な増悪の85%がEMBARC/BRRの定義を満たしたが、非結核性抗酸菌症合併例では定義に合わない増悪が多く（p=0.004）、喘息/COPD合併例は呼吸困難・喘鳴、慢性緑膿菌感染例は喀血・夜間呼吸困難が多かった。",
   "jpView": "非結核性抗酸菌症の合併例で国際的な増悪定義に当てはまらない増悪が多いという結果は、肺MAC症の有病率が高い日本では、日常診療での増悪の判定や臨床試験での増悪の数え方を考えるうえで参考になる。",
   "pmid": "43151827",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43151827/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151827/",
+  "cit": 0
  },
  {
   "id": 897,
@@ -174,7 +344,8 @@
   "aui": "Thornton Jackson Seo Fothergill Green Mccauley Mitchelmore Mohan Nazareth Parkins Rabin Wat Wootton Frost",
   "summary": "カナダ（Calgary Bronchiectasis Biobank）と英国（Liverpool POSTED）の非CF気管支拡張症86例・1,193検体を最長20年追跡し、膿性痰は低肺機能・高BSI・増悪の多さ・慢性緑膿菌感染と関連し、喀痰の色は約90%の検体で安定していた。色が変動する患者は持続的な粘液性痰の患者より重症で、研究者評価（Murrayスケール）の色の変化は次回増悪を予測しなかった一方、患者報告の色の変化とBESTスコアの変化は次回増悪までの期間短縮・抗菌薬使用増加と関連した。",
   "pmid": "43151568",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43151568/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151568/",
+  "cit": 0
  },
  {
   "id": 898,
@@ -192,7 +363,8 @@
   "aui": "Choi Chalmers",
   "summary": "ERJ Open Research掲載の論説で、喀痰の色を気管支拡張症の疾患活動性を反映する動的なバイオマーカーとして論じている。同誌同時期のカナダ・英国多施設研究（喀痰の色の変動と臨床転帰）と同じ主題を扱う。",
   "pmid": "43151828",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43151828/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43151828/",
+  "cit": 0
  },
  {
   "id": 899,
@@ -266,7 +438,8 @@
   "summary": "31研究・気管支拡張症患者310,115例を統合し、骨粗鬆症の統合有病率は13.6%（95%CI 11.5–16.0%）、trim-and-fill補正後は10.8%であった。研究間の異質性が極めて大きく（I²=99.6%）診断方法も研究により異なるため慎重な解釈が必要としつつ、骨の健康評価への注意を促している。",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43156663/",
   "pmid": "43156663",
-  "aui": "Li Sun Yi Li Wang"
+  "aui": "Li Sun Yi Li Wang",
+  "cit": 0
  },
  {
   "id": 890,
@@ -7244,7 +7417,8 @@
   "summary": "英ダンディー大学のChalmersらのグループが、リボソームRNAを標的とした新規細菌定量アッセイ（BQA）を開発し、培養・BioFire肺炎パネル・16S rRNAシークエンスとの比較で緑膿菌を高感度に検出できることを示した。BQAは培養陰性であった検体からも最大484日先行して緑膿菌を検出し、除菌成功後の再発例でも陽性を示すなど、早期検出・治療モニタリングでの臨床的有用性が示唆された。",
   "pmid": "42549146",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42549146/",
-  "cit": 1
+  "cit": 1,
+  "jpView": "本邦BE 147例の報告でも検出菌は緑膿菌が最多であり、培養より早期に緑膿菌を検出できる手法は、国内の慢性感染例の管理を考えるうえでも参考になる。"
  },
  {
   "id": 512,
@@ -7303,7 +7477,8 @@
   "summary": "気管支拡張症・COPDを背景とするアレルギー性気管支肺アスペルギルス症（ABPA）の症例をもとに、ステロイド投与開始前に浸潤性肺アスペルギルス症との鑑別を要する点を論じた症例報告。抄録は早期公開段階で未収載のため、詳細はタイトル・キーワードに基づく要約にとどまる。",
   "pmid": "42542160",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42542160/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "本邦ではアスペルギルス以外の真菌（Schizophyllum等）が関与するアレルギー性気管支肺真菌症（ABPM）が比較的多く、ステロイド開始前の評価では原因真菌の同定も含めて考える必要がある。"
  },
  {
   "id": 509,
