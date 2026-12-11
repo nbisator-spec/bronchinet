@@ -1,8 +1,27 @@
 [
  {
+  "id": 916,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "titleJa": "運動線毛病（motile ciliopathy）の表現型スペクトラム",
+  "titleEn": "The phenotypic spectrum of motile ciliopathies.",
+  "journal": "Paediatric Respiratory Reviews",
+  "sjr": "Q1",
+  "if": "4.0",
+  "date": "2026-12-02",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Barber AT, Ferkol TW",
+  "aui": "Barber Ferkol",
+  "summary": "原発性線毛運動不全症（PCD）は運動線毛の機能異常による遺伝的に多様な疾患で、慢性副鼻腔炎・滲出性中耳炎・内臓逆位、および多くの例で気管支拡張症に至る化膿性気管支炎を特徴とする。近年の遺伝学の進歩により、遺伝子型に関連した先天性心疾患・内臓錯位・水頭症や、運動線毛病と感覚線毛病が重なる病態まで表現型が広がっていることを概説した総説。",
+  "pmid": "43167126",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167126/",
+  "cit": 0
+ },
+ {
   "id": 907,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症における肺葉間の気管支拡張・壁肥厚の不均一性と臨床的特徴：EMBARCレジストリのデータから",
   "titleEn": "Heterogeneity in bronchial dilatation and wall thickening between lobes and clinical features in bronchiectasis: data from the EMBARC registry.",
   "journal": "BMJ Open Respiratory Research",
@@ -22,7 +41,7 @@
  {
   "id": 908,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "慢性気道疾患における好中球細胞外トラップ（NETs）と緑膿菌：諸刃の宿主-病原体相互作用",
   "titleEn": "Neutrophil Extracellular Traps and Pseudomonas aeruginosa in Chronic Airway Disease: A Dual-Edged Host-Pathogen Interaction.",
   "journal": "Journal of Infectious Diseases",
@@ -41,7 +60,7 @@
  {
   "id": 909,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症の初回診断記録に先行する血漿プロテオームの特徴：UK Biobankの前向き研究",
   "titleEn": "Plasma proteomic signatures preceding the first recorded bronchiectasis diagnosis: a prospective UK biobank study.",
   "journal": "Respiratory Research",
@@ -60,7 +79,7 @@
  {
   "id": 910,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症のFACED重症度別にみたインフルエンザ・肺炎球菌ワクチン接種率",
   "titleEn": "Influenza and pneumococcal vaccination rates across FACED severity categories in bronchiectasis.",
   "journal": "BMC Pulmonary Medicine",
@@ -79,7 +98,7 @@
  {
   "id": 911,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "イラクの気管支拡張症患者における喀痰細菌叢の分類組成と推定機能：16S rRNA遺伝子アンプリコンシーケンスによる解析",
   "titleEn": "Taxonomic composition and predicted functional potential of the sputum bacterial microbiome in Iraqi patients with bronchiectasis using 16S rRNA gene amplicon sequencing.",
   "journal": "Journal of Genetic Engineering and Biotechnology",
@@ -98,7 +117,7 @@
  {
   "id": 912,
   "cat": "治療・薬剤",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症の増悪時、気管支鏡的気道クリアランス後のゲンタマイシン・デキサメタゾン気管支内注入療法の効果：前向きランダム化試験（査読前）",
   "titleEn": "The effect of Intrabronchial Therapy with Gentamicin and Dexamethasone after Bronchoscopic Airway Clearance in Exacerbations of Bronchiectasis: A Prospective Randomized Study",
   "journal": "Research Square（プレプリント・査読前）",
@@ -114,7 +133,7 @@
  {
   "id": 913,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "緑膿菌におけるセフィデロコルの多クローン性ヘテロ耐性の遺伝的基盤（査読前）",
   "titleEn": "Genetic Basis of Cefiderocol Polyclonal Heteroresistance in  Pseudomonas aeruginosa",
   "journal": "bioRxiv（プレプリント・査読前）",
@@ -129,7 +148,7 @@
  {
   "id": 914,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "呼吸器検体から分離された非結核性抗酸菌（NTM）の培養分離株・薬剤感受性・治療成績：15年間（2009〜2024年）の後ろ向き症例集積",
   "titleEn": "Culture isolates, drug susceptibility, and treatment outcomes of non-tuberculous mycobacteria (NTM) isolated from respiratory samples: a 15-Year (2009–2024) retrospective case series",
   "journal": "BMC Pulmonary Medicine",
@@ -146,7 +165,7 @@
  {
   "id": 915,
   "cat": "精密医療・エンドタイプ",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "α1-アンチトリプシン欠乏症の臨床的不均一性の探索：EARCOレジストリのスペイン人Pi*ZZ・Pi*SZ患者のクラスタリング解析",
   "titleEn": "Exploring clinical heterogeneity in alpha-1 antitrypsin deficiency: a clustering analysis of patients with Pi*ZZ and Pi*SZ genotypes from the Spanish data in EARCO registry.",
   "journal": "Respiratory Research",
@@ -11200,7 +11219,8 @@
   "scope": "CF",
   "pmid": "42272701",
   "url": "https://doi.org/10.3389/fped.2026.1737211",
-  "cit": 0
+  "cit": 0,
+  "jpView": "M. abscessus を含む非結核性抗酸菌（NTM）症は日本で有病率が高く、本例でアジスロマイシンを含む多剤併用が用いられた点は、マクロライドがNTM症の基本薬である国内の診療とも共通する。ただし本例は嚢胞性線維症が背景であり、国内に多い非CF気管支拡張症に合併するNTM症へそのまま当てはめる際は背景疾患の違いに注意が必要である。"
  },
  {
   "id": 308,

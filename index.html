@@ -579,9 +579,9 @@
     <div class="dashboard-header">
       <div class="dashboard-title">
         🔥 本日のハイライト
-        <span class="dashboard-badge">NEW 9件</span>
+        <span class="dashboard-badge">NEW 1件</span>
       </div>
-      <div class="dashboard-date">最終更新：2026-12-11 05:04 自動生成</div>
+      <div class="dashboard-date">最終更新：2026-12-12 05:04 自動生成</div>
     </div>
     <div class="dashboard-grid" id="dashboardGrid"></div>
   </div>
@@ -750,6 +750,13 @@
       <div class="sidebar-card">
         <div class="sidebar-header orange">📅 デイリーレポート履歴</div>
         <div class="sidebar-body">
+          <div class="report-item">
+            <div>
+              <div class="report-date">2026年12月12日（05:04）</div>
+              <div class="report-count">新規論文1件・臨床試験0件。daily_scan.py（PubMed E-utilities・curl --retry 3）で11クエリを実行（Q1〜10は掲載日基準・Q11は登録日基準、2026/11/12〜2026/12/12、全クエリで総数と取得件数が一致）。ユニークPMID 130件中、既読除外後の新規候補1件を審査し1件採用（非採用3件・保留0件）。補完ソース（Europe PMC 96件・OpenAlex 122件）からPubMed側の候補に0件を合流、PubMed未収載の新規3件を審査（雑誌論文で掲載14日未満の待機30件）。取得失敗：JRCT: 検索結果が0行（ページ構造の変更か取得失敗）。 新規PubMed候補は1件（PCDの総説）で採用。補完ソース3件（腎臓学会抄録2件・Figshareデータセット1件）は主題外・論文本体でないため非採用。CT.gov新規1件（NCT07989527：PCDのCT構造的肺障害をAIで診断・追跡する仏ボルドー大学の研究、募集前）は確認のみでカード追加なし。臨床試験ウォッチ：GREAT-2（AZD0292、NCT07088926）が募集終了・追跡中に移行（登録452例、主要完了予定2027-07-05に前倒し）、CHF10196／florensocatib 第III相（Chiesi、NCT07577804）が募集中に移行。承認・薬価ウォッチは新規なし。JRCTは検索結果0行で取得失敗。</div>
+            </div>
+            <span class="report-link" onclick="showSection('reports',document.querySelectorAll('nav a')[6])">▶ 開く</span>
+          </div>
           <div class="report-item">
             <div>
               <div class="report-date">2026年12月11日（05:04）</div>
@@ -2419,6 +2426,31 @@
   <div class="reports-page-header">
     <h2>📝 デイリーレポート アーカイブ</h2>
     <p>毎朝5時に自動生成される文献サマリーの履歴。既読除外機能により、常に新規情報のみを収録しています。</p>
+  </div>
+
+  <!-- Report 2026-12-12 05:04 -->
+  <div class="report-card">
+    <div class="report-card-header">
+      <div>
+        <div class="report-card-date">📅 2026年12月12日（05:04 自動生成）</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:3px;">daily_scan.py（PubMed E-utilities・curl --retry 3）で11クエリを実行（Q1〜10は掲載日基準・Q11は登録日基準、2026/11/12〜2026/12/12、全クエリで総数と取得件数が一致）。ユニークPMID 130件中、既読除外後の新規候補1件を審査し1件採用（非採用3件・保留0件）。補完ソース（Europe PMC 96件・OpenAlex 122件）からPubMed側の候補に0件を合流、PubMed未収載の新規3件を審査（雑誌論文で掲載14日未満の待機30件）。取得失敗：JRCT: 検索結果が0行（ページ構造の変更か取得失敗）。 新規PubMed候補は1件（PCDの総説）で採用。補完ソース3件（腎臓学会抄録2件・Figshareデータセット1件）は主題外・論文本体でないため非採用。CT.gov新規1件（NCT07989527：PCDのCT構造的肺障害をAIで診断・追跡する仏ボルドー大学の研究、募集前）は確認のみでカード追加なし。臨床試験ウォッチ：GREAT-2（AZD0292、NCT07088926）が募集終了・追跡中に移行（登録452例、主要完了予定2027-07-05に前倒し）、CHF10196／florensocatib 第III相（Chiesi、NCT07577804）が募集中に移行。承認・薬価ウォッチは新規なし。JRCTは検索結果0行で取得失敗。</div>
+      </div>
+      <span class="report-card-count">新規 1件・臨床試験 0件</span>
+    </div>
+    <ul class="report-highlight-list">
+      <li>
+        <span class="report-num">1</span>
+        <span>PCDの表現型スペクトラム総説：心疾患・内臓錯位・水頭症など遺伝子型に関連した線毛外の表現型まで拡大（Paediatric Respiratory Reviews）</span>
+      </li>
+      <li>
+        <span class="report-num">2</span>
+        <span>GREAT-2（AZD0292）が募集終了・追跡中へ（452例、主要完了予定を2027年7月に前倒し）</span>
+      </li>
+      <li>
+        <span class="report-num">3</span>
+        <span>CHF10196／florensocatib 第III相（Chiesi）が募集開始</span>
+      </li>
+    </ul>
   </div>
 
   <!-- Report 2026-12-11 05:04 -->
@@ -9028,7 +9060,7 @@ const TRIAL_GROUPS = [
         desc: 'ASPEN試験の日本登録。嚢胞性線維症を伴わない気管支拡張症患者を対象にbrensocatibを1日1回52週間投与したときの有効性・安全性・薬物動態を評価した第3相試験。公表日：令和7年10月29日', url: 'https://jrct.mhlw.go.jp/latest-detail/jRCT2031210048' },
       { name: 'SAVE-BE（HSK31858）', drug: 'HSK31858（DPP-1阻害薬、Haisco）', sponsor: 'Haisco Pharmaceutical', phase: 'Phase II', status: 'COMPLETED', nct: 'NCT05601778', color: '#9f1239',
         desc: '中国開発のDPP-1阻害薬。中国人患者を対象としたPhase 2結果はLancet Respir Med誌に掲載。アジア集団でもクラス効果が再現されることを示した。', url: 'https://pubmed.ncbi.nlm.nih.gov/40154523/' },
-      { name: 'CHF10196 / Florensocatib 第III相（Chiesi）', drug: 'CHF10196 / florensocatib（Chiesi、Haisco導出のHSK31858）', sponsor: 'Chiesi Farmaceutici', phase: 'Phase III', status: 'NOT_YET_RECRUITING', nct: 'NCT07577804', color: '#1d4ed8',
+      { name: 'CHF10196 / Florensocatib 第III相（Chiesi）', drug: 'CHF10196 / florensocatib（Chiesi、Haisco導出のHSK31858）', sponsor: 'Chiesi Farmaceutici', phase: 'Phase III', status: 'RECRUITING', nct: 'NCT07577804', color: '#1d4ed8',
         desc: 'ChiesiがHaiscoから導入したDPP-1（カテプシンC）阻害薬HSK31858（INN: florensocatib）の第III相。12〜85歳の気管支拡張症患者を対象に最長78週の二重盲検プラセボ対照＋非盲検延長で年間増悪率を主要評価。2026年11月開始予定。brensocatib・verducatib・HSK31858に続くDPP-1阻害クラス4番目の第III相。', url: 'https://clinicaltrials.gov/study/NCT07577804' },
       { name: 'HSK31858 肝機能障害PK試験', drug: 'HSK31858（DPP-1阻害薬・Haisco）', sponsor: 'Haisco Pharmaceutical', phase: 'Phase I', status: 'RECRUITING', nct: 'NCT07913009', color: '#7c3aed',
         desc: 'HSK31858錠単回経口投与時の薬物動態・安全性を、軽度・中等度・重度の肝機能障害被験者と肝機能正常者で比較する非盲検第I相（中国、30例予定）。2026年3月開始・主要完了2026年12月予定、CT.gov初回公開2026-11-03。第III相と並行した承認申請向け臨床薬理パッケージの一環とみられる。', url: 'https://clinicaltrials.gov/study/NCT07913009' },
@@ -9045,7 +9077,7 @@ const TRIAL_GROUPS = [
   { name: '抗緑膿菌療法（抗体・グリコミメティック等）', icon: '🦠', color: '#0e7490',
     sub: 'AstraZeneca（AZD0292）／Centauri Therapeutics（CTX-187）',
     trials: [
-      { name: 'AZD0292 Phase IIb GREAT-2', drug: 'AZD0292（AstraZeneca）', sponsor: 'AstraZeneca', phase: 'Phase IIb', status: 'RECRUITING', nct: 'NCT07088926', color: '#0e7490',
+      { name: 'AZD0292 Phase IIb GREAT-2', drug: 'AZD0292（AstraZeneca）', sponsor: 'AstraZeneca', phase: 'Phase IIb', status: 'ACTIVE_NOT_RECRUITING', nct: 'NCT07088926', color: '#0e7490',
         desc: 'PcrVとPslを同時標的とするIgG1kモノクローナル抗体。12歳以上の慢性PA保菌気管支拡張症患者が対象。主要完了予定：2027年12月。', url: 'https://clinicaltrials.gov/study/NCT07088926' },
       { name: 'AZD0292 第2相（日本）', drug: 'AZD0292（アストラゼネカ）', sponsor: 'アストラゼネカ株式会社', phase: 'Phase II', status: '募集中', nct: 'jRCT2071260021', color: '#0e7490',
         desc: '12歳以上の慢性緑膿菌常在化を伴う気管支拡張症患者を対象にAZD0292の有効性・安全性・薬物動態を評価する第2相試験（GREAT試験の日本登録）。公表日：令和8年5月8日', url: 'https://jrct.mhlw.go.jp/latest-detail/jRCT2071260021' },
