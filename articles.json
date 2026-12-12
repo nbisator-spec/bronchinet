@@ -1,8 +1,83 @@
 [
  {
-  "id": 916,
+  "id": 917,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "CAR-T細胞療法後に高頻度でみられる気管支拡張症：低ガンマグロブリン血症との関連",
+  "titleEn": "High Frequency of Bronchiectasis after Chimeric Antigen Receptor T-Cell Therapy Potentially Associated with Hypogammaglobulinemia.",
+  "journal": "Chest",
+  "sjr": "Q1",
+  "if": "9.8",
+  "date": "2026-12-11",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Epstein DJ, Lai YK, Marmor M ほか（Hsu JL）",
+  "aui": "Epstein Lai Marmor Mirza Uemura Guo Mardanzai Omar Milla Muffly Sidana Cheng Hsu",
+  "summary": "CAR-T細胞療法を受けた887例の単施設後ろ向きコホートで、75例（8.5%）に気管支拡張症を認め、うち64.0%はCAR-T後に基準を満たした新規例で、未罹患例からの4年累積発症率は9.1%、90.7%が画像上重症だった。交絡を調整したCox解析で最低IgG 700mg/dL未満は発症リスク上昇と関連し（HR 1.32、95%CI 1.11-1.58）、特に200mg/dL未満で関連が強く、低ガンマグロブリン血症が修正可能な危険因子である可能性が示された。",
+  "pmid": "43172355",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172355/",
+  "cit": 0
+ },
+ {
+  "id": 918,
   "cat": "ガイドライン・総説",
   "isNew": true,
+  "titleJa": "粘液閉塞性疾患における振動型呼気陽圧（OPEP）デバイスAerobika®の有効性：システマティックレビュー",
+  "titleEn": "Efficacy of the Aerobika® Oscillating Positive Expiratory Pressure Device in Muco-Obstructive Respiratory Conditions and Post-Operative Care: A Systematic Review and Exploratory Meta-Analysis.",
+  "journal": "Journal of Clinical Medicine",
+  "sjr": "Q2",
+  "if": "2.9",
+  "date": "2026-11-28",
+  "year": 2026,
+  "ev": "メタ解析・SR",
+  "authors": "Tzouvelekis A, Karamouzos V, Theochari E ほか（Sampsonas F）",
+  "aui": "Tzouvelekis Karamouzos Theochari Komninos Christopoulos Tryfona Tsiri Sotiropoulou Tsirikos Sampsonas",
+  "summary": "COPD・気管支拡張症・嚢胞性線維症・術後を対象に、Aerobika®に関する臨床試験・実臨床コホート・医療経済モデル・ベンチ試験の49記録を統合した。COPDでは実臨床研究で30日以内の増悪・再入院の減少が一貫してみられたが、RCT 2本（n=77）の探索的メタ解析ではFEV1・FVCに有意差がなく、気管支拡張症やPCDでの喀痰排出・症状改善のデータは予備的で確実性が低く、十分な検出力の独立したRCTが必要と結論した。",
+  "pmid": "43175312",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43175312/",
+  "cit": 0
+ },
+ {
+  "id": 919,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "COPD・肺気腫・気管支拡張症・肺癌におけるCTベースの肺フェノタイピング：AI時代のエビデンスの成熟度",
+  "titleEn": "Computed Tomography-Based Lung Phenotyping in COPD, Emphysema, Bronchiectasis, and Lung Cancer: From Morphological Assessment to Quantitative Imaging and Artificial Intelligence.",
+  "journal": "Diagnostics (Basel)",
+  "sjr": "Q2",
+  "if": "3.3",
+  "date": "2026-12-01",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Baurzhan M, Gulyaev A, Kairgeldina S ほか（Temirkhanova A）",
+  "aui": "Baurzhan Gulyaev Kairgeldina Sergazy Shulgau Tekebayev Abzaliyev Mukhamadiev Mansurova Sarsembayeva Temirkhanova",
+  "summary": "深層学習と定量CTを用いた4疾患の文献を、検証の成熟度と報告基準の遵守に着目して批判的に吟味したナラティブレビュー。肺癌リスク層別化は多施設外部検証まで進んだ一方、気管支拡張症のAI支援定量CTはCOPD合併コホートに限られた初期段階で、2つの定量バイオマーカーの直接比較もなく、CLAIM・TRIPOD+AIの遵守と外部検証・前向きアウトカム研究の必要性を指摘した。",
+  "pmid": "43174446",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43174446/",
+  "cit": 0
+ },
+ {
+  "id": 920,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "喀血に対する気管支動脈塞栓術（BAE）の塞栓物質の選択：臨床転帰への影響",
+  "titleEn": "Embolic Agent Selection in Bronchial Artery Embolization for Hemoptysis: Impact on Clinical Outcomes and Rebleeding.",
+  "journal": "Pulmonary Medicine",
+  "sjr": "Q3",
+  "date": "2026-12-11",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Kaya E, Kaya V, Tahtabasi M ほか（Arslan S）",
+  "aui": "Kaya Kaya Tahtabasi Camurcuoglu Ulker Shermatova Arslan",
+  "summary": "2021〜2025年に喀血でBAEを受けた120例（基礎疾患は気管支拡張症35.8%が最多）の単施設後ろ向き研究で、早期臨床成功98.3%、1年再発率8.3%であった。NBCA（21例）は気管支-肺動脈シャントのある例で多く選ばれ、PVA（99例）と比べ早期成功・1年再発に有意差はなかったが手技時間と被ばく量は有意に少なく、NBCA群が少数のため同等性の根拠とはならないとしている。",
+  "pmid": "43173143",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173143/",
+  "cit": 0
+ },
+ {
+  "id": 916,
+  "cat": "ガイドライン・総説",
+  "isNew": false,
   "titleJa": "運動線毛病（motile ciliopathy）の表現型スペクトラム",
   "titleEn": "The phenotypic spectrum of motile ciliopathies.",
   "journal": "Paediatric Respiratory Reviews",
@@ -654,7 +729,8 @@
   "summary": "インドの喘息成人2コホート（導出328例・検証543例、2024年ISHAM-ABPA基準を参照標準）で、A. fumigatus特異的IgE・IgG、血中好酸球数、総IgEからなる0〜10点の検査スコアを作成し、検証群でAUROC 0.984、6点以上で感度91.5%・特異度96.1%を示した。画像を加えるとAUROC 0.998に改善したが、日常診療への導入には独立した前向き検証が必要としている。",
   "pmid": "43107587",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43107587/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "スコアはA. fumigatus特異的IgE・IgGを軸にしている。本邦ではアスペルギルス以外の真菌（Schizophyllum等）が関与するABPMが比較的多いとされ、国内でこの簡易スコアを用いる際はアスペルギルス以外の原因真菌の例を拾えない可能性に留意が必要である。"
  },
  {
   "id": 878,
@@ -725,7 +801,8 @@
   "ev": "メタ解析・SR",
   "authors": "Dalia Mohamed Elhassan, Sarah Mohamed, Hiba Suliman ほか（Mohammed Ateia Alawad Mohammed）",
   "summary": "7件の観察研究（2023〜2026年、RCTなし）を統合し、増悪を評価した5件すべてで高好酸球層でのみICS使用と増悪減少の関連がみられたが、層間差を正式に検定した研究はなかった。COPD合併例では好酸球300/µL以下でICS関連肺炎が増え、ICSは緑膿菌初回分離のリスク上昇とも関連し、血中好酸球はICS選択の仮説生成的マーカーにとどまると結論している（現時点でPubMed未登録のためOpenAlexで取得）。",
-  "url": "https://doi.org/10.7759/cureus.119856"
+  "url": "https://doi.org/10.7759/cureus.119856",
+  "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は、慢性下気道感染や肺炎・NTM誘発の懸念からBEへのICSを「使用しないことを推奨」（喘息合併例を除く）としている。本邦では喘息合併が7%と欧米（EMBARC 31%）より少ないとの報告もあり、好酸球層別の知見を国内に当てはめる際は症例構成の違いに注意が必要である。"
  },
  {
   "id": 882,
@@ -8011,7 +8088,7 @@
   "jpView": "日本人専門医（森本耕三氏・複十字病院／結核予防会）がパネル参加しており、国内に独立した非CF気管支拡張症ガイドラインが無い中（2026年時点）でERS 2025・BTSと並ぶ参照基準となりうるが、長期マクロライドは喀痰NTM陽性例では禁忌で開始前スクリーニングが求められる点はNTM有病率の高い日本でとくに実装上の要点となる。とくに重要な点は、ブレンソカチブの推奨が「DPP-1阻害薬クラス」ではなく同薬に限定され、単剤データからクラス効果は仮定できず他のDPP-1阻害薬の開発完了に伴い推奨は見直され得ると明記されたことである。",
   "pmid": "42480819",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42480819/",
-  "cit": 4
+  "cit": 5
  },
  {
   "id": 481,
@@ -8901,7 +8978,7 @@
   "summary": "気管支拡張症児142組の親子を対象に、保護者代理式QOL尺度「BC-QoL」（感情・身体・社会的well-beingの3領域・23項目）を開発・検証した研究。高い内的整合性（クロンバックα0.97）と再現性（級内相関0.74）、既存尺度PedsQLとの良好な収束的妥当性が確認され、気管支拡張症患児における介入効果評価への活用が期待される。",
   "pmid": "42445236",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42445236/",
-  "cit": 2
+  "cit": 4
  },
  {
   "id": 436,
@@ -11200,7 +11277,7 @@
   "scope": "CF",
   "pmid": "41921915",
   "url": "https://doi.org/10.1016/j.mucimm.2026.03.012",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 307,
@@ -16425,7 +16502,8 @@
   "summary": "EMBARC-BRIDGE研究で欧州8カ国（北・西欧、南欧、英国）の気管支拡張症349例の喀痰をショットガン・メタゲノム解析し、培養で示されていた国間の微生物差を再現するとともに、緑膿菌・インフルエンザ菌・肺炎球菌の検出感度を高め、Pseudomonas・Streptococcus・Haemophilus優位の3クラスターが欧州全域に濃淡をもって分布することを示した。耐性遺伝子プロファイル（レジストーム）は地域間で有意に異なり南欧で多様性が高かった一方、主要3菌属に関連する耐性遺伝子プロファイルは国や地域によらず類似しており、欧州の抗菌薬診療に示唆を与えるとした。",
   "pmid": "40404216",
   "url": "https://pubmed.ncbi.nlm.nih.gov/40404216/",
-  "cit": 19
+  "cit": 19,
+  "jpView": "解析対象は欧州8カ国のみで日本の検体は含まれない。本邦BE 147例の報告でも検出菌は緑膿菌が最多だが、国内の喀痰メタゲノム・耐性遺伝子プロファイルは本研究からは分からず、国内の抗菌薬選択に当てはめるには国内データでの確認が必要である。"
  },
  {
   "id": 34,
