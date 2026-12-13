@@ -1,8 +1,39 @@
 [
  {
+  "id": 921,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "非嚢胞性線維症気管支拡張症におけるアスペルギルス肺疾患：システマティックレビュー",
+  "titleEn": "A Systematic Review of Aspergillus Lung Disease in Non-Cystic Fibrosis Bronchiectasis",
+  "journal": "Journal of Respiration",
+  "date": "2026-11-30",
+  "year": 2026,
+  "ev": "メタ解析・SR",
+  "authors": "Fiona McDonald, Simran Sharma, Megan Wilson ほか（Anthony De Soyza）",
+  "summary": "2015〜2025年の28研究（アジア16・欧州5ほか）を統合し、非CF気管支拡張症ではアスペルギルス感作・慢性定着・ABPAがいずれも増悪・入院の増加、重症度の上昇、肺機能低下、粘液栓と関連することを示した。有病率は地域と検査方法・頻度で大きく異なり、喘息またはCOPDとのオーバーラップ例で感作・ABPAが特に多かった。",
+  "jpView": "本邦ではアレルギー性気管支肺真菌症（ABPM）にアスペルギルス以外の真菌（Schizophyllum等）の関与が比較的多いとされ、検出率の地域差・検査法依存を示した本レビューは、国内データを解釈・比較する際の前提整理に役立つ。",
+  "url": "https://doi.org/10.3390/jor6040033"
+ },
+ {
+  "id": 922,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "非嚢胞性線維症気管支拡張症増悪の臨床サブグループと転帰：病原体と炎症プロファイルの統合",
+  "titleEn": "Clinical Subgroups and Outcomes in Non-Cystic Fibrosis Bronchiectasis Exacerbations: Integrating Pathogen and Inflammatory Profiles",
+  "journal": "Pathogens",
+  "sjr": "Q1",
+  "if": "3.3",
+  "date": "2026-11-30",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Hongqing ZHANG, Xueqing Yang, Jian Tang ほか（Xiaorong Wang）",
+  "summary": "増悪で入院した144例のBALFを標的NGSで解析し、93.8%で病原体を検出（従来法22分類群に対し75分類群）、52.8%で界をまたぐ共検出を認めた。病原体と全身炎症マーカーのクラスタリングで3群（アスペルギルス/インフルエンザ菌・低炎症、中間、緑膿菌・高炎症）に分かれ、BSIと退院後1年の増悪回数（中央値0・1・2回）が段階的に増加した（単施設・要検証）。",
+  "url": "https://doi.org/10.3390/pathogens15121260"
+ },
+ {
   "id": 917,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "CAR-T細胞療法後に高頻度でみられる気管支拡張症：低ガンマグロブリン血症との関連",
   "titleEn": "High Frequency of Bronchiectasis after Chimeric Antigen Receptor T-Cell Therapy Potentially Associated with Hypogammaglobulinemia.",
   "journal": "Chest",
@@ -21,7 +52,7 @@
  {
   "id": 918,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "粘液閉塞性疾患における振動型呼気陽圧（OPEP）デバイスAerobika®の有効性：システマティックレビュー",
   "titleEn": "Efficacy of the Aerobika® Oscillating Positive Expiratory Pressure Device in Muco-Obstructive Respiratory Conditions and Post-Operative Care: A Systematic Review and Exploratory Meta-Analysis.",
   "journal": "Journal of Clinical Medicine",
@@ -40,7 +71,7 @@
  {
   "id": 919,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "COPD・肺気腫・気管支拡張症・肺癌におけるCTベースの肺フェノタイピング：AI時代のエビデンスの成熟度",
   "titleEn": "Computed Tomography-Based Lung Phenotyping in COPD, Emphysema, Bronchiectasis, and Lung Cancer: From Morphological Assessment to Quantitative Imaging and Artificial Intelligence.",
   "journal": "Diagnostics (Basel)",
@@ -59,7 +90,7 @@
  {
   "id": 920,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "喀血に対する気管支動脈塞栓術（BAE）の塞栓物質の選択：臨床転帰への影響",
   "titleEn": "Embolic Agent Selection in Bronchial Artery Embolization for Hemoptysis: Impact on Clinical Outcomes and Rebleeding.",
   "journal": "Pulmonary Medicine",
@@ -853,9 +884,11 @@
   "date": "2026-11-16",
   "year": 2026,
   "ev": "観察研究",
-  "authors": "Yunqi Wei, Minqi Wu, Jianping Jiang ほか（汪海芹）",
+  "authors": "Wei Y, Wu M, Jiang J ほか（Wang H）",
   "summary": "入院した気管支拡張症438例を入院時好酸球数で3群（<10、10〜100、≥100×10⁶/L）に分けた後ろ向き研究で、極低好酸球群は好中球数・CRP・SII・NLRが有意に高く、退院後1年以内の増悪頻度も高かった。単変量Cox解析では好酸球・好中球・血小板の独立した予測能は示せず、低好酸球群での好酸球＋好中球の組合せはAUC 0.781と探索的な関連にとどまった。",
-  "url": "https://doi.org/10.3389/fmed.2026.1916927"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43178596/",
+  "pmid": "43178596",
+  "aui": "Wei Wu Jiang Mo Wang"
  },
  {
   "id": 873,
@@ -873,7 +906,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43122026/",
   "pmid": "43122026",
   "aui": "Pan Li Zhang Qu Liu Du Qiao Zhi Gao Qi",
-  "cit": 0
+  "cit": 0,
+  "jpView": "本邦ではアレルギー性気管支肺真菌症（ABPM）にアスペルギルス以外の真菌（Schizophyllum等）の関与が比較的多いとされ、A. fumigatus特異的IgE/IgGを中心とする本総説のマーカーを国内で用いる際は、原因真菌の違いを念頭に置く必要がある。"
  },
  {
   "id": 865,
@@ -914,7 +948,8 @@
   "ev": "総説",
   "authors": "松本 久子",
   "summary": "気管支拡張症の喘息合併は約15〜31%、重症喘息の気管支拡張合併は25〜68%とされ、合併例は増悪が多いことを整理し、Type 2炎症の程度で病態が異なる（Type 2 Low型は感染・入院が多くグラム陰性菌検出率が高い）と述べる講演抄録。呼気NO低値の合併例では好中球性炎症・粘液栓・細菌定着が相互に増幅するため、好中球性炎症への治療や排痰指導・呼吸リハなど積極的介入が求められるとする。",
-  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_135s_2/_article/-char/ja/"
+  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_135s_2/_article/-char/ja/",
+  "jpView": "日本呼吸器学会『咳嗽・喀痰の診療ガイドライン第2版2025』は、気管支拡張症の喘息合併がEMBARCの31%に対し本邦の報告では7%と低いことを挙げ、ICSは喘息合併例を除き使用しないことを推奨しており、本講演の合併例の病態整理はこの国内の位置づけと併せて読める。"
  },
  {
   "id": 868,
@@ -2223,7 +2258,8 @@
   "summary": "ABPAの治療（全身ステロイド・抗真菌薬・生物学的製剤）に伴う炎症バイオマーカーの変化を総説し、血清総IgEはベースラインから20%以上の低下で治療反応、治療後ベースラインから50%以上の上昇＋臨床・画像悪化で増悪を示すが、抗IgE・抗IL-4/IL-13・抗TSLP療法下では解釈が難しいと指摘した。好酸球数・FeNOは治療機序に強く依存し、組換えA. fumigatus抗原・TARC・ペリオスチン・EDN等の新規マーカーも日常モニタリングに足る縦断的検証はなく、臨床・画像と統合した評価を推奨している（Army Institute of Cardiothoracic Sciences／PGIMER Chandigarh、インド）。",
   "pmid": "42973553",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42973553/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "本邦ではABPMにアスペルギルス以外の真菌（Schizophyllum等）の関与が比較的多いとされ、A. fumigatus抗原に基づくマーカーで治療反応を追う際には、原因真菌の確認が前提となる。"
  },
  {
   "id": 794,
@@ -2579,7 +2615,8 @@
   "summary": "トルコ（ガジアンテプ市立病院・チュクロワ大学）の前向き研究で、安定期の非CF気管支拡張症79例の血清IL-25・IL-33・TSLP・IL-4・IL-5・IL-13・IL-17Aを測定し、IL-25とIL-5の上昇が増悪頻度・救急受診・入院およびFACEDスコアでの重症度と関連した（BSIとは関連なし）。IL-25上昇は直近の入院・救急受診とともに1年後の死亡・罹患の独立した危険因子であり、アラーミン経路が新たな治療標的となりうると結論した。",
   "pmid": "42942383",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42942383/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "IL-33経路を標的とする抗IL-33抗体itepekimabは気管支拡張症で治験段階にあり、日本でも試験登録がある（jRCT2031250053、2026年時点）。本研究のアラーミンと重症度の関連は、こうした治療標的の病態的背景を示すデータである。"
  },
  {
   "id": 775,
