@@ -1,8 +1,59 @@
 [
  {
-  "id": 921,
+  "id": 923,
   "cat": "マイクロバイオーム・感染",
   "isNew": true,
+  "titleJa": "米国における喀痰分離 Mycobacterium intracellulare subsp. chimaera の臨床的意義",
+  "titleEn": "The Significance of Sputum Isolates of Mycobacterium intracellulare Subspecies chimaera in the United States.",
+  "journal": "CHEST Pulmonary",
+  "sjr": "Q1",
+  "date": "2026-09-21",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "McShane PJ, Brown-Elliott BA, Philley JV ほか（Wallace RJ）",
+  "aui": "McShane Brown-Elliott Philley Molina Griffith Wallace",
+  "summary": "結節性気管支拡張症または上葉線維空洞型＋肺気腫の95例（単施設、2012〜2023年）で、M. chimaera が1回のみ分離された例の91%は診断基準を満たさず無治療で経過した。複数回分離の47%は肺MAC症と診断され、結節性気管支拡張型で12か月以上のガイドライン治療を受けた11例は全例が持続的な培養陰性化を得た（線維空洞型は8例中3例）。",
+  "jpView": "日本は肺MAC症の有病率が世界的に高く、単回分離例の扱いは国内の気管支拡張症診療でも日常的な判断課題である。JRS 2025はマクロライド長期療法の開始前に喀痰抗酸菌培養でNTM感染がないことの確認を求めており、分離菌の臨床的意義の判断に関わるデータといえる。",
+  "pmid": "43182521",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43182521/",
+  "cit": 0
+ },
+ {
+  "id": 924,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "成人非嚢胞性線維症気管支拡張症における非結核性抗酸菌の世界的有病率：システマティックレビューとメタ解析",
+  "titleEn": "Global prevalence of nontuberculous Mycobacteria in adults with non-cystic fibrosis bronchiectasis: systematic review and meta-analysis",
+  "journal": "Respiratory Research",
+  "sjr": "Q1",
+  "if": "5.7",
+  "date": "2026-12-01",
+  "year": 2026,
+  "ev": "メタ解析・SR",
+  "authors": "Vanessa Albano Barcellos, Fernanda de Miranda Schmitz, Marina Ferreira Luz ほか（Paulo de Tarso Roth Dalcin）",
+  "summary": "22研究・215,740例の統合で、成人非CF気管支拡張症のNTM分離率は10.1%（95%CI 6.1〜16.3%）だったが、異質性が極めて大きく（I²=99.8%）予測区間は1〜63%と広かった。地域間の有意差はなく、研究単位では女性・喘息の割合が高いほどNTM有病率が高い傾向があり、分離菌はMACが主体だった。",
+  "jpView": "日本は肺NTM症（特にMAC）の有病率が世界的に高く、本邦BE 147例の報告でも基礎疾患の18%がNTM症である。統合値10%は国内の実態と単純には比較できず、標準化した抗酸菌検査の必要性という結論は国内の診療にも当てはまる。",
+  "url": "https://doi.org/10.1186/s12931-026-04003-8"
+ },
+ {
+  "id": 925,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "エジプトの原発性免疫不全症の乳児・小児・思春期患者における肺病変の表現型分類：横断研究",
+  "titleEn": "Phenotyping of pulmonary manifestations in infants, children and adolescents with primary immunodeficiency in Egypt: a cross-sectional study",
+  "journal": "Egyptian Journal of Bronchology",
+  "sjr": "Q2",
+  "date": "2026-12-01",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Mohamed Fawzy Ismael, Angi A Alwakeel, Amal Mohamed Osman ほか（Magdy Mohamed Ebrahim Zedan）",
+  "summary": "エジプトの単施設で先天性免疫異常症の小児40例を調べ、39例に肺病変があり、気管支拡張型（CTで確認）47.5%と非気管支拡張型50.0%がほぼ同頻度だった。気管支拡張型は年長児と症候群性複合免疫不全に多く、診断遅延が長かった（中央値88か月 vs 12か月、年齢調整後も有意）。",
+  "url": "https://doi.org/10.1186/s43168-026-00743-9"
+ },
+ {
+  "id": 921,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": false,
   "titleJa": "非嚢胞性線維症気管支拡張症におけるアスペルギルス肺疾患：システマティックレビュー",
   "titleEn": "A Systematic Review of Aspergillus Lung Disease in Non-Cystic Fibrosis Bronchiectasis",
   "journal": "Journal of Respiration",
@@ -17,7 +68,7 @@
  {
   "id": 922,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "非嚢胞性線維症気管支拡張症増悪の臨床サブグループと転帰：病原体と炎症プロファイルの統合",
   "titleEn": "Clinical Subgroups and Outcomes in Non-Cystic Fibrosis Bronchiectasis Exacerbations: Integrating Pathogen and Inflammatory Profiles",
   "journal": "Pathogens",
@@ -888,7 +939,8 @@
   "summary": "入院した気管支拡張症438例を入院時好酸球数で3群（<10、10〜100、≥100×10⁶/L）に分けた後ろ向き研究で、極低好酸球群は好中球数・CRP・SII・NLRが有意に高く、退院後1年以内の増悪頻度も高かった。単変量Cox解析では好酸球・好中球・血小板の独立した予測能は示せず、低好酸球群での好酸球＋好中球の組合せはAUC 0.781と探索的な関連にとどまった。",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43178596/",
   "pmid": "43178596",
-  "aui": "Wei Wu Jiang Mo Wang"
+  "aui": "Wei Wu Jiang Mo Wang",
+  "cit": 0
  },
  {
   "id": 873,
@@ -2729,7 +2781,8 @@
   "summary": "トルコ・アンカラの施設による後ろ向きコホート研究（163例）で、安定期の血中好酸球数で好酸球減少（≤100/µL、30.1%）・中間・好酸球増多（≥300/µL、23.9%）に層別すると、好酸球減少群は中間群より喀痰培養陽性率（53.1% vs 21.3%）、緑膿菌検出率（26.5% vs 9.3%）、好中球/リンパ球比が高かった。多変量解析ではいずれの群も増悪と有意に関連せず、血中好酸球数は線形の予後マーカーではなく表現型分類の実用的指標になりうると結論した。",
   "pmid": "42942513",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42942513/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "血中好酸球の評価はICS使用の判断にも関わるが、JRS『咳嗽・喀痰の診療ガイドライン2025』はBEへのICSを（喘息合併例を除き）「使用しないことを推奨」としている。本邦BEは喘息合併の報告が7%とEMBARC（31%）より低く、好酸球表現型の分布が海外コホートと異なる可能性に留意が要る。"
  },
  {
   "id": 769,
@@ -11708,7 +11761,7 @@
   "scope": "CF",
   "pmid": "41973991",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41973991/",
-  "cit": 0
+  "cit": 3
  },
  {
   "id": 281,
@@ -14862,7 +14915,7 @@
   "jpView": "ASPEN試験の日本人サブ解析。国内の気管支拡張症は欧米よりNTM・後天性の比重が高く、日本人での有効性・安全性データはDPP-1阻害薬の国内導入を見据える上で重要。本剤は2026年8月24日に国内承認された。",
   "pmid": "41519018",
   "url": "https://doi.org/10.1016/j.resinv.2025.101357",
-  "cit": 1
+  "cit": 3
  },
  {
   "id": 120,
