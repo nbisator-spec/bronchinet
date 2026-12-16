@@ -1,8 +1,76 @@
 [
  {
+  "id": 930,
+  "cat": "日本発",
+  "isNew": true,
+  "titleJa": "免疫正常の気管支拡張症患者におけるActinomyces graevenitziiとノカルジア属の同時分離：2症例報告",
+  "titleEn": "Co-Isolation of Actinomyces graevenitzii and Nocardia Species in Immunocompetent Patients With Bronchiectasis: Report of Two Cases.",
+  "journal": "Respirology Case Reports",
+  "sjr": "Q3",
+  "date": "2026-12-14",
+  "year": 2026,
+  "ev": "症例報告",
+  "authors": "Inada S, Yoshimoto N, Hayashi A ほか（Okusaki K）",
+  "aui": "Inada Yoshimoto Hayashi Murai Oride Mikami Takahashi Mishima Oda Okusaki",
+  "summary": "土壌曝露歴のある免疫正常の気管支拡張症女性2例で、A. graevenitziiとノカルジア属（N. otitidiscaviarum、N. beijingensis）が同時に分離された症例報告。1例は増悪時に分離され標準量ST合剤で重篤な副作用が出たが低用量（トリメトプリム4 mg/kg/日）で良好に経過し、もう1例は気道定着と判断して抗菌薬なしで安定しており、局所病変では低用量・短期治療で足りる可能性と過剰治療回避の重要性を示した。",
+  "jpView": "国内の一般病院（三原市医師会病院）からの症例報告。抗酸菌以外にもノカルジア・放線菌が気管支拡張症の喀痰から分離されうることを示し、分離菌の臨床的意義を見極めて過剰治療を避けるという視点は国内の日常診療でも参考になる。",
+  "pmid": "43195382",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195382/"
+ },
+ {
+  "id": 931,
+  "cat": "学会動向",
+  "isNew": true,
+  "titleJa": "2026年ハワイ気管支拡張症・非結核性抗酸菌症（NTM）教育・臨床リソース・患者支援ワークショップからの知見",
+  "titleEn": "Insights from the 2026 Hawai'i bronchiectasis and nontuberculous mycobacteria education, clinical resource and patient advocacy workshop.",
+  "journal": "Therapeutic Advances in Respiratory Disease",
+  "sjr": "Q1",
+  "date": "2026-12-15",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Honda JR, Ok DE, Akamine CM ほか（Gross JE）",
+  "aui": "Honda Ok Akamine Torrence Henderson Kemble Chan Hill Kobayashi Bello Gross",
+  "summary": "米国で肺NTM症の有病率が最も高いハワイで2026年3月に開かれた研究・臨床・患者支援ワークショップの報告で、環境リザーバーとしてのハワイ、診断・管理上の課題、NTM症の抗菌薬治療、患者の視点などの議論をまとめた。ハワイ州保健局が2026年3月からNTMを届出対象疾患としたことが紹介され、症例の系統的な把握による発生率・有病率の正確な推定が期待されるとしている。",
+  "jpView": "日本も肺NTM症（特にMAC）の有病率・罹患率が世界的に高い地域であり、高有病地域での届出制度・環境リザーバー研究・患者参加の取り組みは、国内のNTM-気管支拡張症オーバーラップの疫学把握や診療体制を考えるうえで参考になる。",
+  "pmid": "43191051",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191051/"
+ },
+ {
+  "id": 932,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "日本の喘息患者における肺NTM症による入院負担の増分",
+  "titleEn": "Incremental Hospitalization Burden of NTM-PD Among Patients with Asthma in Japan",
+  "journal": "Journal of Asthma and Allergy",
+  "sjr": "Q1",
+  "date": "2026-12-01",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Ping Wang, Kozo Morimoto, Naoki Hasegawa ほか（Mariam Hassan）",
+  "summary": "日本の保険請求データ（JMDC、2015〜2020年）で、肺NTM症を発症した喘息患者257例と性・年齢をマッチさせたNTM症のない喘息患者771例を比較した後ろ向き研究。NTM症群では診断前1年の気管支拡張症（11.7% vs 0.4%）・COPD（38.1% vs 9.6%）の併存が多く、診断後1年の呼吸器関連入院は17.1% vs 2.3%（多変量解析のオッズ比6.0、95%CI 3.2〜11.4）と大きな入院負担の増分を示した。",
+  "jpView": "日本の保険請求データに基づく国内データ。本邦の気管支拡張症では喘息合併が少ない（本邦7% vs EMBARC 31%）とされる一方、喘息患者で肺NTM症を発症した群に気管支拡張症の併存が多いことを示しており、喘息・NTM症・気管支拡張症の重なりを国内で把握するうえで参考になる。",
+  "url": "https://doi.org/10.2147/jaa.s611498"
+ },
+ {
+  "id": 933,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "右胸心・気管支拡張症・粟粒結核を呈した成人で診断された原発性線毛機能不全症（PCD）",
+  "titleEn": "Primary ciliary dyskinesia diagnosed in an adult with dextrocardia, bronchiectasis and miliary tuberculosis",
+  "journal": "BMJ Case Reports",
+  "sjr": "Q4",
+  "if": "0.4",
+  "date": "2026-12-01",
+  "year": 2026,
+  "ev": "症例報告",
+  "authors": "Shubham Khairnar, Ramniwas Jalandra, Aashi Agrawal",
+  "summary": "長年の呼吸器症状・気管支拡張症・慢性副鼻腔炎・右胸心を有し、粟粒影を伴う肺結核で受診した30代女性の症例報告。抗結核治療後も気管支拡張症が残ったため線毛疾患を疑い、専門的なPCD検査が利用できない中で全エクソーム解析によりDNAAF1のヘテロ接合性病的可能性変異などを同定し、表現型と合わせて診断を支持する所見と解釈した（単一ヘテロ変異のみでは分子診断は確定しないと明記）。",
+  "url": "https://doi.org/10.1136/bcr-2026-275591"
+ },
+ {
   "id": 926,
   "cat": "治療・薬剤",
-  "isNew": true,
+  "isNew": false,
   "dpp1": true,
   "titleJa": "非CF気管支拡張症の成人・青年におけるブレンソカチブの曝露-反応関係",
   "titleEn": "Exposure-Response Relationships of Brensocatib in Adults and Adolescent Patients with Non-Cystic Fibrosis Bronchiectasis.",
@@ -16,12 +84,13 @@
   "summary": "WILLOW・ASPEN両試験の1,431例を用いて、ブレンソカチブの定常状態曝露量（AUC24）と有効性・安全性の関係を解析したInsmed社の研究。AUC24を連続変数とした場合は有意な関係はなかったが、AUC24>1100 ng·h/mLで増悪率・初回増悪までの期間の有意な改善、AUC24>1531 ng·h/mL（25mgで>99%、10mgで45%が該当）でFEV1の維持がみられ、歯周病・肺炎との関連はなく過角化症は軽度ながら有意な曝露依存傾向を示したことから、12歳以上では25mg1日1回が10mgより臨床的利益が大きい可能性が示された。",
   "jpView": "国内ではブリヌスプリ錠25mgとして2026年8月24日に承認され、用法・用量は成人及び12歳以上の小児に25mg1日1回（米国は10mg・25mgの2用量）で、本解析は25mgの用量選択の根拠となる曝露-反応データにあたる。なお薬価算定資料では、国際共同第III相試験に日本人小児の組み入れはなかったとされている。",
   "pmid": "43190399",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43190399/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43190399/",
+  "cit": 0
  },
  {
   "id": 927,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "呼吸器疾患における気道粘液機能異常：病態生理・薬理学的標的・去痰薬（mucoactive）療法",
   "titleEn": "Airway mucus dysfunction in pulmonary diseases: Pathophysiology, pharmacological targets, and mucoactive therapies.",
   "journal": "Pharmacological Reviews",
@@ -34,12 +103,13 @@
   "summary": "気道粘液の生物学と、COPD・CF・気管支拡張症・喘息・IPFなどにおける粘液機能異常の機序を整理し、N-アセチルシステイン・エルドステイン・カルボシステイン・アンブロキソール・ドルナーゼアルファ・浸透圧性薬剤などの去痰薬（mucoactive）のエビデンスを概説した総説。COPDとCFでは一部薬剤に増悪抑制などの支持がある一方、気管支拡張症・喘息・IPFでの有益性は不確かであると結論し、ムチン・イオン輸送・CFTR等を標的とする新規戦略も論じている。",
   "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』も、BEへの喀痰調整薬（L-カルボシステイン等）はRCT 4本528例のSRに基づき「ルーチンで用いるにはエビデンスが不十分」としており、本総説の「BEでの有益性は不確か」という評価と一致する。",
   "pmid": "43186345",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43186345/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43186345/",
+  "cit": 0
  },
  {
   "id": 928,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症の死亡解析では増悪・入院を時間依存的に扱うべきである（レター）",
   "titleEn": "Accounting for Time-varying Exacerbations and Hospitalizations in Bronchiectasis Mortality Analyses.",
   "journal": "Archivos de Bronconeumología",
@@ -51,12 +121,13 @@
   "aui": "Ke",
   "summary": "新疆医科大学の著者によるArchivos de Bronconeumología誌へのレター（抄録なし）。題名のとおり、気管支拡張症の死亡解析において増悪や入院を時間とともに変化する変数として扱う必要性を論じており、対象とした研究や論点の詳細は原文で確認が必要。",
   "pmid": "43187355",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43187355/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187355/",
+  "cit": 0
  },
  {
   "id": 929,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "マクロライド・アミカシン耐性の線維空洞型MAC肺疾患の治療成功例",
   "titleEn": "Successful treatment of macrolide- and amikacin-resistant fibrocavitary Mycobacterium avium complex pulmonary disease: a case report",
   "journal": "ASM Case Reports",
@@ -10696,7 +10767,7 @@
   "jpView": "好酸球性エンドタイプとAspergillus感作/感染の関連は、日本でもABPM（アレルギー性気管支肺真菌症）合併例が比較的多いことを踏まえ、好酸球数≥300/μL患者へのAspergillus特異的IgE・喀痰PCR検索強化を支持するデータ。",
   "pmid": "41690778",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41690778/",
-  "cit": 7
+  "cit": 8
  },
  {
   "id": 354,
@@ -12797,7 +12868,7 @@
   "jpView": "アミカシンリポソーム吸入（ARIKAYCE）は難治性MAC肺症に国内承認済み（2021年）。NTM多発の日本では本剤の位置づけが特に重要。",
   "pmid": "41915555",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41915555/",
-  "cit": 4
+  "cit": 5
  },
  {
   "id": 234,
@@ -15986,7 +16057,7 @@
   "jpView": "抗菌薬曝露とNTM新規分離の関連。マクロライド長期療法が一般的な日本で、NTM耐性化・新規感染への留意点を示す。",
   "pmid": "41076063",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41076063/",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 63,
@@ -16523,7 +16594,7 @@
   "jpView": "好中球性炎症の整理は、マクロライド長期療法やDPP-1(カテプシンC)阻害薬の作用機序を国内の文脈で説明する際の基盤となる。",
   "pmid": "40425105",
   "url": "https://www.sciencedirect.com/science/article/abs/pii/S0954611125002410",
-  "cit": 9
+  "cit": 16
  },
  {
   "id": 26,
