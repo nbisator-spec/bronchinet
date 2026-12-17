@@ -1,8 +1,118 @@
 [
  {
+  "id": 934,
+  "cat": "精密医療・エンドタイプ",
+  "isNew": true,
+  "titleJa": "好酸球性気管支拡張症：米国Bronchiectasis and NTM Research Registry（BRR）における臨床的特徴",
+  "titleEn": "Eosinophilic Bronchiectasis: Clinical Outcomes from the Bronchiectasis and Nontuberculous Mycobacteria Research Registry.",
+  "journal": "Chest",
+  "sjr": "Q1",
+  "if": "9.8",
+  "date": "2026-12-16",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Maselli DJ, Brunton AE, Choate R ほか（Restrepo MI）",
+  "aui": "Maselli Brunton Choate Jakharia Korah-Sedgwick Miller Solomon McGinniss Park Yates Mayer Aksamit Metersky Restrepo",
+  "summary": "米国BRRの2,122例の横断解析で、血中好酸球数≥300/μLの好酸球性エンドタイプは400例（18.9%）だった。好酸球性群は%FEV1が低く（70.9 vs 75.7%）、増悪経験者が多く（44.5 vs 37.3%）、呼吸器症状の訴えも多かったが、多変量解析では増悪リスクとの関連はなく（RR 0.97、95%CI 0.78〜1.20）、%FEV1の低下とは関連が残った（平均差−3.68%）。好酸球性群の中でNTM症の有無による増悪・肺機能の差はなく、NTM症は呼吸困難の増加と関連した。",
+  "jpView": "NTM症の多い米国レジストリで好酸球性エンドタイプとNTM症の関係を見た解析で、肺NTM症（特にMAC）の有病率が高い日本でも、好酸球数とNTM症の併存を合わせて評価する視点の参考になる。本邦BEでは喘息合併が少ない（本邦7% vs EMBARC 31%）とされ、ICSは喘息合併例を除き「使用しないことを推奨」とされている点も踏まえて読む必要がある。",
+  "pmid": "43198660",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198660/",
+  "cit": 0
+ },
+ {
+  "id": 935,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "気管支拡張症における末梢血単球数と主要心血管イベント（MACE）・全死亡リスク",
+  "titleEn": "Monocyte Count and Risk of Major Adverse Cardiovascular Events and All-Cause Mortality in Bronchiectasis.",
+  "journal": "Mayo Clinic Proceedings: Innovations, Quality & Outcomes",
+  "sjr": "Q2",
+  "date": "2026-12-08",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Chen CH, Wu TJ, Kuo KC ほか（Wang HC）",
+  "aui": "Chen Wu Kuo Tsao Wang Wang Lai Wu Wang",
+  "summary": "TriNetXの多施設電子カルテデータ（2007〜2024年）で、MACE既往のない成人気管支拡張症患者を単球数高値（≥0.95 K/μL）と低値に分け、傾向スコアマッチング後の各9,048例を比較した後ろ向きコホート研究。1年以内のMACE（14.2% vs 12.7%、HR 1.15）と全死亡（13.2% vs 11.2%、HR 1.21）はいずれも高値群で多く、主に心不全（HR 1.31）と不整脈・心停止（HR 1.24）による。性・年齢・喘息・COPDのサブグループで一貫し、持続高値例で点推定値が大きかった。",
+  "pmid": "43202072",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43202072/"
+ },
+ {
+  "id": 936,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "肺NTM症と肺結核を鑑別するベッドサイドCTスコア：5所見モデルの作成と内部検証",
+  "titleEn": "A Bedside CT Score for Discriminating NTM Pulmonary Disease from Tuberculosis: Derivation and Internal Validation of a Five-Feature Model.",
+  "journal": "International Journal of Infectious Diseases",
+  "sjr": "Q1",
+  "date": "2026-12-16",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Wang Y, Wang Y, Wang Y ほか（An H）",
+  "aui": "Wang Wang Wang Guo Pang Wang An",
+  "summary": "中国の単施設で培養確定の肺結核350例と肺NTM症417例（MAC 202例など）を後ろ向きに比較し、年齢・性とCT 5所見のモデル（AUC 0.861）を作成した。細気管支炎・浸潤影・気管支拡張はNTM症、結節・空洞は結核を示唆し、簡易スコアの補正AUCは0.850、T-SPOT.TB併用で0.921に上がったが、MACでの感度は63.4%と最も低く、結節・気管支拡張型MACが疑われる画像では低スコアでも臨床的な疑いを優先すべきとした。",
+  "jpView": "日本は肺NTM症（特にMAC）の有病率が世界的に高く、本研究でも鑑別が最も難しかったのが結節・気管支拡張型を含むMACである。国内でマクロライド長期投与を始める前にNTM症を除外する手順（JRS 2025）とも関わる、画像による鑑別の限界を示すデータとして参考になる。",
+  "pmid": "43198765",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43198765/",
+  "cit": 0
+ },
+ {
+  "id": 937,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "titleJa": "2026年CHEST成人気管支拡張症ガイドラインの解説と中国の臨床実践への示唆（中国語・英文抄録）",
+  "titleEn": "[Interpretation of the 2026 CHEST guideline for adult bronchiectasis and implications for clinical practice in China].",
+  "journal": "Zhonghua Yi Xue Za Zhi",
+  "date": "2026-12-15",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Zhang PP, Mao B, Xu JF",
+  "aui": "Zhang Mao Xu",
+  "summary": "2026年に米国胸部医学会（ACCP）が公表した成人気管支拡張症の診療ガイドライン（8つの臨床的疑問、条件付き推奨13件と根拠不十分の声明1件：増悪時の抗菌薬、緑膿菌除菌、長期抗菌薬・抗炎症療法、気道クリアランス、喀血、外科切除）を、中国の気管支拡張症レジストリと国内研究に照らして解説した。中国では増悪・入院の負担が大きい一方、継続的な微生物学的監視、安定期の気道クリアランス、予防的治療の実施が不十分であり、病因評価・treatable traits・微生物学的状態・増悪リスク・治療反応・アクセスに基づく実装が必要とした。",
+  "jpView": "日本には非CF気管支拡張症に特化した独立の診療ガイドラインがなく（2026年時点）、国際ガイドラインを自国のレジストリで読み替える本稿の手法は国内での参照に役立つ。CHEST/ACCP 2026では長期マクロライドが条件付き推奨であるのに対し、JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は強い推奨（確実性A、EM優先、開始前のNTM除外）としている点も対比として押さえておきたい。",
+  "pmid": "43199219",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43199219/",
+  "cit": 0
+ },
+ {
+  "id": 938,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "ANCA関連血管炎の肺病変は病態について何を語るか（ミニレビュー）",
+  "titleEn": "Lung lesions in ANCA-associated Vasculitis: what do they tell us about the pathogenesis?",
+  "journal": "Rheumatology (Oxford, England)",
+  "sjr": "Q1",
+  "if": "4.7",
+  "date": "2026-12-16",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Specks U",
+  "aui": "Specks",
+  "summary": "ANCA関連血管炎の患者でみられる気管支拡張症、UIPパターンの間質性肺疾患、多発血管炎性肉芽腫症の好中球性壊死性肉芽腫、肺毛細血管炎に関する臨床観察をまとめたミニレビュー。気管支拡張症・UIP型ILD・壊死性肉芽腫はANCA出現や全身性血管炎に先行することが多く、気道中心のB細胞に富む異所性リンパ組織と好中球細胞外トラップ（NETs）形成亢進を共有することから、遺伝的素因のある患者でMPO・PR3への免疫寛容の破綻に関わると推測した。",
+  "pmid": "43203146",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43203146/"
+ },
+ {
+  "id": 939,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "肺感染に続発した緑膿菌性眼内炎：症例報告",
+  "titleEn": "Pseudomonas aeruginosa endophthalmitis secondary to pulmonary infection: A case report.",
+  "journal": "IDCases",
+  "sjr": "Q3",
+  "if": "1.0",
+  "date": "2026-12-04",
+  "year": 2026,
+  "ev": "症例報告",
+  "authors": "Gao Y, Zhu R, Wang S ほか（Wang J）",
+  "aui": "Gao Zhu Wang Wang",
+  "summary": "外傷・手術歴のない51歳男性の内因性眼内炎の症例で、胸部CTで気管支拡張症を認め、気管支肺胞洗浄液と硝子体液のPCRで緑膿菌が検出されて肺からの内因性経路が示唆された。硝子体手術と反復硝子体内抗菌薬投与でも最終視力は手動弁にとどまり、慢性肺疾患の患者で原因不明の重い眼内炎では内因性緑膿菌性眼内炎を考え、早期の硝子体手術などを検討すべきとした。",
+  "pmid": "43201921",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43201921/"
+ },
+ {
   "id": 930,
   "cat": "日本発",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "免疫正常の気管支拡張症患者におけるActinomyces graevenitziiとノカルジア属の同時分離：2症例報告",
   "titleEn": "Co-Isolation of Actinomyces graevenitzii and Nocardia Species in Immunocompetent Patients With Bronchiectasis: Report of Two Cases.",
   "journal": "Respirology Case Reports",
@@ -15,12 +125,13 @@
   "summary": "土壌曝露歴のある免疫正常の気管支拡張症女性2例で、A. graevenitziiとノカルジア属（N. otitidiscaviarum、N. beijingensis）が同時に分離された症例報告。1例は増悪時に分離され標準量ST合剤で重篤な副作用が出たが低用量（トリメトプリム4 mg/kg/日）で良好に経過し、もう1例は気道定着と判断して抗菌薬なしで安定しており、局所病変では低用量・短期治療で足りる可能性と過剰治療回避の重要性を示した。",
   "jpView": "国内の一般病院（三原市医師会病院）からの症例報告。抗酸菌以外にもノカルジア・放線菌が気管支拡張症の喀痰から分離されうることを示し、分離菌の臨床的意義を見極めて過剰治療を避けるという視点は国内の日常診療でも参考になる。",
   "pmid": "43195382",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43195382/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195382/",
+  "cit": 0
  },
  {
   "id": 931,
   "cat": "学会動向",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "2026年ハワイ気管支拡張症・非結核性抗酸菌症（NTM）教育・臨床リソース・患者支援ワークショップからの知見",
   "titleEn": "Insights from the 2026 Hawai'i bronchiectasis and nontuberculous mycobacteria education, clinical resource and patient advocacy workshop.",
   "journal": "Therapeutic Advances in Respiratory Disease",
@@ -33,12 +144,13 @@
   "summary": "米国で肺NTM症の有病率が最も高いハワイで2026年3月に開かれた研究・臨床・患者支援ワークショップの報告で、環境リザーバーとしてのハワイ、診断・管理上の課題、NTM症の抗菌薬治療、患者の視点などの議論をまとめた。ハワイ州保健局が2026年3月からNTMを届出対象疾患としたことが紹介され、症例の系統的な把握による発生率・有病率の正確な推定が期待されるとしている。",
   "jpView": "日本も肺NTM症（特にMAC）の有病率・罹患率が世界的に高い地域であり、高有病地域での届出制度・環境リザーバー研究・患者参加の取り組みは、国内のNTM-気管支拡張症オーバーラップの疫学把握や診療体制を考えるうえで参考になる。",
   "pmid": "43191051",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43191051/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191051/",
+  "cit": 0
  },
  {
   "id": 932,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "日本の喘息患者における肺NTM症による入院負担の増分",
   "titleEn": "Incremental Hospitalization Burden of NTM-PD Among Patients with Asthma in Japan",
   "journal": "Journal of Asthma and Allergy",
@@ -54,7 +166,7 @@
  {
   "id": 933,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "右胸心・気管支拡張症・粟粒結核を呈した成人で診断された原発性線毛機能不全症（PCD）",
   "titleEn": "Primary ciliary dyskinesia diagnosed in an adult with dextrocardia, bronchiectasis and miliary tuberculosis",
   "journal": "BMJ Case Reports",
@@ -13467,7 +13579,7 @@
   "scope": "PCD",
   "pmid": "42180707",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42180707/",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 202,
@@ -13857,7 +13969,8 @@
   "summary": "6〜18歳の非CF気管支拡張症小児100例でFeNOを測定し病因・肺機能・CT所見との関連を検討。FeNOはFEV1・FVCと正相関し喘息合併例で高値を示したが、CT病変範囲との相関は認めず、FeNOはT2炎症フェノタイプのマーカーとして有用と結論した。（PubMed PMID: 42201195）",
   "pmid": "42201195",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42201195/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "本邦の気管支拡張症では喘息合併が少ない（本邦7% vs EMBARC 31%）とされ、ICSは喘息合併例を除き「使用しないことを推奨」とされている。T2炎症の指標としてFeNOをどう位置づけるかを国内で考える際の比較材料になる（ただし本研究は小児が対象）。"
  },
  {
   "id": 182,
@@ -14581,7 +14694,7 @@
   "summary": "小児気管支拡張症のQOL評価ツールを系統的にレビュー。731論文を精査した結果、小児特異的に検証されたQOL尺度は存在せず、成人ツールを転用する状況が続いていることを示し、小児専用ツール開発の緊急性を訴えた。（PubMed PMID: 41689271）",
   "pmid": "41689271",
   "url": "https://doi.org/10.1002/ppul.71490",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 155,
@@ -16852,7 +16965,7 @@
   "jpView": "成人BE管理の最新と将来の総説。独立GLが無い日本で、国際的な管理像を把握する参照。",
   "pmid": "38782469",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11211698/",
-  "cit": 108
+  "cit": 109
  },
  {
   "id": 43,
