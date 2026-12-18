@@ -1,8 +1,95 @@
 [
  {
+  "id": 940,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "titleJa": "慢性化膿性肺疾患・非CF気管支拡張症・入院を要する肺炎の小児・青年における排痰管理：ERSガイドライン",
+  "titleEn": "European Respiratory Society guidelines for airway clearance management of children and adolescents with chronic suppurative lung diseases, bronchiectasis unrelated to cystic fibrosis or hospitalised pneumonia.",
+  "journal": "European Respiratory Journal",
+  "sjr": "Q1",
+  "if": "23.8",
+  "date": "2026-12-17",
+  "year": 2026,
+  "ev": "ガイドライン",
+  "authors": "Laird PJ, Janssens J, Sevilla RC ほか（Kantar A）",
+  "aui": "Laird Janssens Sevilla Fortescue Grimwood Jones Powell Powell Herrero-Cortina Kortianou Israeli Caudri Polverino Mazulov Coskun Constant Möller Spinou Souto-Miranda Tonia Probyn Demonceau Stovold Boyd Chang Kantar",
+  "summary": "ERSタスクフォースがGRADEに基づき、6つのPICOと2つの叙述的課題から小児・青年の排痰管理（排痰手技・吸入粘液作動薬・運動）の推奨をまとめた。慢性化膿性肺疾患・気管支拡張症では機器の有無を問わず排痰手技の実施を条件付きで推奨し、運動を排痰手技の代わりにすることは推奨せず、リスク児の増悪時は排痰手技を条件付きで推奨する一方で粘液作動薬のルーチン使用は勧めず、健常児の肺炎入院では排痰手技を行わないことを提案した。",
+  "jpView": "日本には非CF気管支拡張症に特化した独立した診療ガイドラインがなく（2026年時点）、小児の排痰管理についても本ガイドラインのような国際推奨を参照することになる。粘液作動薬のルーチン使用を勧めない点は、JRS『咳嗽・喀痰の診療ガイドライン第2版2025』で喀痰調整薬が「ルーチンで用いるにはエビデンスが不十分」とされた評価と方向が一致する。",
+  "pmid": "43205944",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43205944/",
+  "cit": 0
+ },
+ {
+  "id": 941,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "イングランドにおける気管支拡張症の罹患率・有病率・死亡率の推移（2010〜2025年）",
+  "titleEn": "Incidence, prevalence, and mortality of bronchiectasis in England from 2010 to 2025.",
+  "journal": "European Respiratory Journal",
+  "sjr": "Q1",
+  "if": "23.8",
+  "date": "2026-12-17",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Deshler LN, Stone PW, Cook S ほか（Quint JK）",
+  "aui": "Deshler Stone Cook Ioannides Quint",
+  "summary": "英国CPRD Aurumと二次医療データを連結し、成人の気管支拡張症85,950例（追跡開始時年齢中央値70歳）を解析した。罹患率は2010年の1,000人年あたり0.39から2025年の0.55へ、有病率は0.19%から0.55%へ上昇し、増悪率は2010年の100人年あたり53.15から2019年の45.42へ低下（2020〜2021年に急減後再上昇）、粗全死亡率は2015年以降ほぼ横ばいだった。",
+  "pmid": "43205941",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43205941/",
+  "cit": 0
+ },
+ {
+  "id": 942,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "titleJa": "先天性免疫異常症（IEI）の小児・成人における気管支拡張症の有病率と予測因子：系統的レビュー・メタ解析のプロトコル",
+  "titleEn": "Prevalence and predictors of bronchiectasis in children and adults with inborn errors of immunity: protocol for a systematic review and meta-analysis.",
+  "journal": "Systematic Reviews",
+  "sjr": "Q1",
+  "date": "2026-09-26",
+  "year": 2026,
+  "ev": "メタ解析・SR",
+  "authors": "Marangu-Boore D, Maina M, Livinski AA ほか（Notarangelo LD）",
+  "aui": "Marangu-Boore Maina Livinski Delmonte Notarangelo",
+  "summary": "米国NIH（NIAID）のグループによる系統的レビュー・メタ解析の計画書で、結果はまだ報告されていない。2014年以降の英語論文をPubMed・Embase・Scopus・Web of Scienceで検索し、IUIS 2024分類のIEI患者（CFのみの患者は除外）におけるCTで定義した気管支拡張症の有病率と予測因子を推定する（PROSPERO CRD420251056451）。",
+  "pmid": "43207029",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43207029/",
+  "cit": 0
+ },
+ {
+  "id": 943,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "titleJa": "気管支拡張症関連肺癌における選択的ニッチ圧と上皮クローン進化：叙述的総説",
+  "titleEn": "Selective Niche Pressure and Epithelial Clonal Evolution in Bronchiectasis-Associated Lung Cancer: A Narrative Review",
+  "journal": "Journal of Inflammation Research",
+  "sjr": "Q2",
+  "if": "4.1",
+  "date": "2026-12-01",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Fang Yang, Chaoyue Liang, Yan Zuo ほか（Jing Luo）",
+  "summary": "気管支拡張症で報告される肺癌罹患の増加について、緑膿菌関連のディスバイオシス・好中球性炎症・NET蓄積・反復する上皮傷害修復が上皮のクローン選択とフィールド発癌を促すという「選択的ニッチ圧」仮説を整理した叙述的総説。喫煙・COPD・結核既往・監視バイアスや逆因果が関連の解釈を複雑にすることにも触れている。",
+  "url": "https://doi.org/10.2147/jir.s659401"
+ },
+ {
+  "id": 944,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "限局性嚢胞状気管支拡張症と肺真菌定着を伴う思春期患者の持続性喀血を肺葉切除で管理した1例",
+  "titleEn": "Persistent Hemoptysis in an Adolescent With Localized Cystic Bronchiectasis and Pulmonary Fungal Colonization Managed by Lobectomy: A Case Report",
+  "journal": "Cureus",
+  "date": "2026-12-05",
+  "year": 2026,
+  "ev": "症例報告",
+  "authors": "Nandita Das, Sandeep A Naik, Sujoy Das",
+  "summary": "左下葉に限局した嚢胞状・円柱状気管支拡張症（PCDが強く疑われる）の14歳男児で、抗菌薬・トラネキサム酸に反応しない喀血に対し気管支動脈塞栓術を試みたが血管の蛇行で不成功となり、左下葉切除で喀血は直ちに止まった。喀痰培養はCandida albicans陽性だったが、切除標本では組織侵襲のないアスペルギルス様の菌糸塊が見られ、術後ボリコナゾールを3か月投与した。",
+  "url": "https://doi.org/10.7759/cureus.120753"
+ },
+ {
   "id": 934,
   "cat": "精密医療・エンドタイプ",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "好酸球性気管支拡張症：米国Bronchiectasis and NTM Research Registry（BRR）における臨床的特徴",
   "titleEn": "Eosinophilic Bronchiectasis: Clinical Outcomes from the Bronchiectasis and Nontuberculous Mycobacteria Research Registry.",
   "journal": "Chest",
@@ -22,7 +109,7 @@
  {
   "id": 935,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症における末梢血単球数と主要心血管イベント（MACE）・全死亡リスク",
   "titleEn": "Monocyte Count and Risk of Major Adverse Cardiovascular Events and All-Cause Mortality in Bronchiectasis.",
   "journal": "Mayo Clinic Proceedings: Innovations, Quality & Outcomes",
@@ -34,12 +121,13 @@
   "aui": "Chen Wu Kuo Tsao Wang Wang Lai Wu Wang",
   "summary": "TriNetXの多施設電子カルテデータ（2007〜2024年）で、MACE既往のない成人気管支拡張症患者を単球数高値（≥0.95 K/μL）と低値に分け、傾向スコアマッチング後の各9,048例を比較した後ろ向きコホート研究。1年以内のMACE（14.2% vs 12.7%、HR 1.15）と全死亡（13.2% vs 11.2%、HR 1.21）はいずれも高値群で多く、主に心不全（HR 1.31）と不整脈・心停止（HR 1.24）による。性・年齢・喘息・COPDのサブグループで一貫し、持続高値例で点推定値が大きかった。",
   "pmid": "43202072",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43202072/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43202072/",
+  "cit": 0
  },
  {
   "id": 936,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "肺NTM症と肺結核を鑑別するベッドサイドCTスコア：5所見モデルの作成と内部検証",
   "titleEn": "A Bedside CT Score for Discriminating NTM Pulmonary Disease from Tuberculosis: Derivation and Internal Validation of a Five-Feature Model.",
   "journal": "International Journal of Infectious Diseases",
@@ -58,7 +146,7 @@
  {
   "id": 937,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "2026年CHEST成人気管支拡張症ガイドラインの解説と中国の臨床実践への示唆（中国語・英文抄録）",
   "titleEn": "[Interpretation of the 2026 CHEST guideline for adult bronchiectasis and implications for clinical practice in China].",
   "journal": "Zhonghua Yi Xue Za Zhi",
@@ -76,7 +164,7 @@
  {
   "id": 938,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "ANCA関連血管炎の肺病変は病態について何を語るか（ミニレビュー）",
   "titleEn": "Lung lesions in ANCA-associated Vasculitis: what do they tell us about the pathogenesis?",
   "journal": "Rheumatology (Oxford, England)",
@@ -89,12 +177,13 @@
   "aui": "Specks",
   "summary": "ANCA関連血管炎の患者でみられる気管支拡張症、UIPパターンの間質性肺疾患、多発血管炎性肉芽腫症の好中球性壊死性肉芽腫、肺毛細血管炎に関する臨床観察をまとめたミニレビュー。気管支拡張症・UIP型ILD・壊死性肉芽腫はANCA出現や全身性血管炎に先行することが多く、気道中心のB細胞に富む異所性リンパ組織と好中球細胞外トラップ（NETs）形成亢進を共有することから、遺伝的素因のある患者でMPO・PR3への免疫寛容の破綻に関わると推測した。",
   "pmid": "43203146",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43203146/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43203146/",
+  "cit": 0
  },
  {
   "id": 939,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "肺感染に続発した緑膿菌性眼内炎：症例報告",
   "titleEn": "Pseudomonas aeruginosa endophthalmitis secondary to pulmonary infection: A case report.",
   "journal": "IDCases",
@@ -107,7 +196,8 @@
   "aui": "Gao Zhu Wang Wang",
   "summary": "外傷・手術歴のない51歳男性の内因性眼内炎の症例で、胸部CTで気管支拡張症を認め、気管支肺胞洗浄液と硝子体液のPCRで緑膿菌が検出されて肺からの内因性経路が示唆された。硝子体手術と反復硝子体内抗菌薬投与でも最終視力は手動弁にとどまり、慢性肺疾患の患者で原因不明の重い眼内炎では内因性緑膿菌性眼内炎を考え、早期の硝子体手術などを検討すべきとした。",
   "pmid": "43201921",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43201921/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43201921/",
+  "cit": 0
  },
  {
   "id": 930,
@@ -3488,7 +3578,7 @@
   "summary": "腸内細菌由来の代謝物・菌体成分による肺免疫の調節、パターン認識受容体シグナル、双方向の免疫・生態学的リモデリングといった腸‐肺クロストークの中核機序を整理し、喘息・COPD・嚢胞性線維症・気管支拡張症および肺炎・敗血症関連ARDSとの関連エビデンスを疾患別に統合した総説（広州医科大学第一附属医院・呼吸器疾患国家重点実験室ほか）。腸‐肺シグネチャーのバイオマーカー／treatable traitとしての可能性と、微生物叢を標的とする新規介入の課題・研究優先事項を論じた。",
   "pmid": "42864764",
   "url": "https://doi.org/10.1002/resp.70329",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 746,
@@ -15740,7 +15830,8 @@
   "summary": "北京同仁病院の安定期NCFB患者162名を対象に末梢血好酸球数別の臨床特性を後ろ向きに検討した中国単施設研究。血中好酸球レベルによる気管支拡張症の臨床サブタイプ分類と精密医療への応用可能性を示した。（PubMed PMID: 42108176）",
   "pmid": "42108176",
   "url": "https://doi.org/10.3760/cma.j.cn112147-20251120-00279",
-  "cit": 0
+  "cit": 0,
+  "jpView": "中国単施設での好酸球数による層別化で、本邦では気管支拡張症への喘息合併が少ない（本邦7% vs EMBARC 31%）と報告されており、症例構成の違いに注意して読む必要がある。JRS『咳嗽・喀痰の診療ガイドライン第2版2025』ではICSは喘息合併例を除き「使用しないことを推奨」とされている点も参考になる。"
  },
  {
   "id": 91,
