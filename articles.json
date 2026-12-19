@@ -1,8 +1,27 @@
 [
  {
-  "id": 940,
+  "id": 945,
   "cat": "ガイドライン・総説",
   "isNew": true,
+  "titleJa": "慢性呼吸器疾患の新たな概念：病態生理から精密医療へ",
+  "titleEn": "Emerging concepts in chronic respiratory diseases -from pathophysiology to precision medicine.",
+  "journal": "European Journal of Internal Medicine",
+  "sjr": "Q1",
+  "date": "2026-12-18",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Lahousse L",
+  "aui": "Lahousse",
+  "summary": "COPDと成人喘息を中心に、多疾患併存・末梢気道障害・粘液栓・標的治療の機序・AIの役割を整理したナラティブレビューで、気管支拡張症の診断の進歩にも簡潔に触れている。気管支拡張症は気道病変の連続体の一部として喘息・COPDと共通の機序を持ちつつも独立した疾患として扱うべきとし、画像・バイオマーカー・治療可能形質を統合した精密医療への移行を論じている。",
+  "pmid": "43212137",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212137/",
+  "cit": 0,
+  "jpView": "国内では2026年時点で非CF気管支拡張症に特化した独立ガイドラインはなく、日本呼吸器学会『咳嗽・喀痰の診療ガイドライン第2版2025』のBE章が国内の主な推奨である。喘息との連続性を論じる際は、喘息合併が本邦BEの報告で7%とEMBARC（31%）より低い点に注意が要る。"
+ },
+ {
+  "id": 940,
+  "cat": "ガイドライン・総説",
+  "isNew": false,
   "titleJa": "慢性化膿性肺疾患・非CF気管支拡張症・入院を要する肺炎の小児・青年における排痰管理：ERSガイドライン",
   "titleEn": "European Respiratory Society guidelines for airway clearance management of children and adolescents with chronic suppurative lung diseases, bronchiectasis unrelated to cystic fibrosis or hospitalised pneumonia.",
   "journal": "European Respiratory Journal",
@@ -22,7 +41,7 @@
  {
   "id": 941,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "イングランドにおける気管支拡張症の罹患率・有病率・死亡率の推移（2010〜2025年）",
   "titleEn": "Incidence, prevalence, and mortality of bronchiectasis in England from 2010 to 2025.",
   "journal": "European Respiratory Journal",
@@ -41,7 +60,7 @@
  {
   "id": 942,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "先天性免疫異常症（IEI）の小児・成人における気管支拡張症の有病率と予測因子：系統的レビュー・メタ解析のプロトコル",
   "titleEn": "Prevalence and predictors of bronchiectasis in children and adults with inborn errors of immunity: protocol for a systematic review and meta-analysis.",
   "journal": "Systematic Reviews",
@@ -59,7 +78,7 @@
  {
   "id": 943,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症関連肺癌における選択的ニッチ圧と上皮クローン進化：叙述的総説",
   "titleEn": "Selective Niche Pressure and Epithelial Clonal Evolution in Bronchiectasis-Associated Lung Cancer: A Narrative Review",
   "journal": "Journal of Inflammation Research",
@@ -75,7 +94,7 @@
  {
   "id": 944,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "限局性嚢胞状気管支拡張症と肺真菌定着を伴う思春期患者の持続性喀血を肺葉切除で管理した1例",
   "titleEn": "Persistent Hemoptysis in an Adolescent With Localized Cystic Bronchiectasis and Pulmonary Fungal Colonization Managed by Lobectomy: A Case Report",
   "journal": "Cureus",
@@ -3597,7 +3616,8 @@
   "summary": "一般内科のトップ誌Annals of Internal Medicineに掲載された、気管支拡張症に関する新たな指針を取り上げたニュース記事（抄録なし）。本文は購読制で未確認のため、対象となる指針の詳細は原文で確認を要する。",
   "pmid": "42863119",
   "url": "https://doi.org/10.7326/ANNALS-26-04202-IM",
-  "cit": 0
+  "cit": 0,
+  "jpView": "国内では2026年時点でBEに特化した独立ガイドラインはなく、日本呼吸器学会『咳嗽・喀痰の診療ガイドライン第2版2025』がBE章とCQ8（マクロライド少量長期療法を強く推奨・エビデンスの確実性A、EM優先）を設けている。海外の新しい指針を読む際の国内の参照点となる。"
  },
  {
   "id": 742,
@@ -5174,7 +5194,8 @@
   "year": 2026,
   "authors": "山城 春華",
   "summary": "気道クリアランス療法に関連する力学的刺激が気道の多線毛細胞分化に与える影響を解析する科研費研究課題。",
-  "url": "https://cir.nii.ac.jp/crid/1040590681488041856"
+  "url": "https://cir.nii.ac.jp/crid/1040590681488041856",
+  "jpView": "国内の科研費による研究課題で、気道クリアランス療法の作用を多線毛細胞分化という細胞レベルで検討する日本発の基礎研究である。"
  },
  {
   "id": 659,
@@ -5892,7 +5913,8 @@
   "summary": "ブラジル・スペインの気管支拡張症研究者による論説（要旨なし）。病因・表現型の不均一性を克服するうえで、各国・地域のローカルレジストリ整備が果たす役割の重要性を論じている。",
   "pmid": "42740724",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42740724/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "本邦BE 147例の報告では基礎疾患に副鼻腔気管支症候群25%・NTM症18%が含まれ、喘息合併は7%（EMBARC 31%）と欧米と症例構成が異なる。地域ごとのレジストリの意義を論じる本稿の論点は、日本の症例構成を踏まえた国内データの必要性とも重なる。"
  },
  {
   "id": 622,
@@ -7736,7 +7758,8 @@
   "summary": "気管支拡張症は喘息やCOPDを上回る研究成長率を示す拡大領域にあるとし、この分野における主要な10の変化を要約した論説。今後は予防への注力に加え、治療薬・RCT参加を含む医療アクセスの公平性確保や、小児・成人双方における研究成果の臨床転帰への橋渡しが一層求められると論じている。",
   "pmid": "42569927",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42569927/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "国内でも日本呼吸器学会『咳嗽・喀痰の診療ガイドライン第2版2025』がBE章を設け、マクロライド少量長期療法を強く推奨（エビデンスの確実性A、EM優先・開始前のNTM除外）としている。一方、BEに特化した独立ガイドラインは2026年時点で国内にない。"
  },
  {
   "id": 524,
@@ -9933,7 +9956,7 @@
   "jpView": "AATD診断・スクリーニングのGL（スペイン）。α1-アンチトリプシン欠乏は日本人・東アジアでは稀とされ、原因不明の気管支拡張症でのAATD検索の優先度は欧米と異なる点に留意。",
   "pmid": "42392940",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42392940/",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 408,
@@ -15813,7 +15836,7 @@
   "summary": "喘息・COPDを含む慢性気道疾患を持つ喫煙者への即時禁煙外来紹介の12ヶ月禁煙アウトカムを多施設RCTで検討。即時予約スケジューリングが長期的な禁煙継続率を有意に改善することを示した。（PubMed PMID: 42121293）",
   "pmid": "42121293",
   "url": "https://doi.org/10.1186/s13722-026-00676-0",
-  "cit": 1
+  "cit": 2
  },
  {
   "id": 92,
