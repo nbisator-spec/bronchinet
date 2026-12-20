@@ -1,8 +1,24 @@
 [
  {
+  "id": 946,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "気管支動脈塞栓術後の喀血再発リスク予測モデルの開発",
+  "titleEn": "Development of a risk prediction model for hemoptysis recurrence after bronchial artery embolization based on logistic regression analysis.",
+  "journal": "World Journal of Methodology",
+  "date": "2026-12-20",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Zhu HJ, Qu CZ, Zhao PP",
+  "aui": "Zhu Qu Zhao",
+  "summary": "大量喀血で気管支動脈塞栓術（BAE）を受けた168例の単施設後ろ向きコホートで、1年累積再発率は26.45%であり、基礎疾患COPD（気管支拡張症比OR 2.85）、ゼラチンスポンジ使用（PVA比OR 2.12）、広範な病変、血管変異が独立した再発因子であった。これらを用いたモデルはAUC 0.845（ブートストラップ補正C統計量0.810）を示したが、著者は外部検証までは臨床使用を推奨しないとしている。",
+  "pmid": "43214288",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214288/"
+ },
+ {
   "id": 945,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "慢性呼吸器疾患の新たな概念：病態生理から精密医療へ",
   "titleEn": "Emerging concepts in chronic respiratory diseases -from pathophysiology to precision medicine.",
   "journal": "European Journal of Internal Medicine",
@@ -267,10 +283,12 @@
   "date": "2026-12-01",
   "year": 2026,
   "ev": "観察研究",
-  "authors": "Ping Wang, Kozo Morimoto, Naoki Hasegawa ほか（Mariam Hassan）",
+  "authors": "Wang P, Morimoto K, Hasegawa N ほか（Hassan M）",
   "summary": "日本の保険請求データ（JMDC、2015〜2020年）で、肺NTM症を発症した喘息患者257例と性・年齢をマッチさせたNTM症のない喘息患者771例を比較した後ろ向き研究。NTM症群では診断前1年の気管支拡張症（11.7% vs 0.4%）・COPD（38.1% vs 9.6%）の併存が多く、診断後1年の呼吸器関連入院は17.1% vs 2.3%（多変量解析のオッズ比6.0、95%CI 3.2〜11.4）と大きな入院負担の増分を示した。",
   "jpView": "日本の保険請求データに基づく国内データ。本邦の気管支拡張症では喘息合併が少ない（本邦7% vs EMBARC 31%）とされる一方、喘息患者で肺NTM症を発症した群に気管支拡張症の併存が多いことを示しており、喘息・NTM症・気管支拡張症の重なりを国内で把握するうえで参考になる。",
-  "url": "https://doi.org/10.2147/jaa.s611498"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43217430/",
+  "pmid": "43217430",
+  "aui": "Wang Morimoto Hasegawa Welch Hassan"
  },
  {
   "id": 933,
@@ -1242,10 +1260,12 @@
   "date": "2026-11-17",
   "year": 2026,
   "ev": "メタ解析・SR",
-  "authors": "Dalia Mohamed Elhassan, Sarah Mohamed, Hiba Suliman ほか（Mohammed Ateia Alawad Mohammed）",
+  "authors": "Elhassan DM, Mohamed S, Suliman H ほか（Alawad Mohammed MA）",
   "summary": "7件の観察研究（2023〜2026年、RCTなし）を統合し、増悪を評価した5件すべてで高好酸球層でのみICS使用と増悪減少の関連がみられたが、層間差を正式に検定した研究はなかった。COPD合併例では好酸球300/µL以下でICS関連肺炎が増え、ICSは緑膿菌初回分離のリスク上昇とも関連し、血中好酸球はICS選択の仮説生成的マーカーにとどまると結論している（現時点でPubMed未登録のためOpenAlexで取得）。",
-  "url": "https://doi.org/10.7759/cureus.119856",
-  "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は、慢性下気道感染や肺炎・NTM誘発の懸念からBEへのICSを「使用しないことを推奨」（喘息合併例を除く）としている。本邦では喘息合併が7%と欧米（EMBARC 31%）より少ないとの報告もあり、好酸球層別の知見を国内に当てはめる際は症例構成の違いに注意が必要である。"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214216/",
+  "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は、慢性下気道感染や肺炎・NTM誘発の懸念からBEへのICSを「使用しないことを推奨」（喘息合併例を除く）としている。本邦では喘息合併が7%と欧米（EMBARC 31%）より少ないとの報告もあり、好酸球層別の知見を国内に当てはめる際は症例構成の違いに注意が必要である。",
+  "pmid": "43214216",
+  "aui": "Elhassan Mohamed Suliman Abakar Sibirah Ahmed Jadelmula Elradi Abdelrahman Elsheikh Alhajri Alawad Mohammed"
  },
  {
   "id": 882,
@@ -9031,7 +9051,7 @@
   "jpView": "verducatib（BI 1291583）の非臨床薬理。DPP-1阻害の選択性・可逆性という分子特性を理解するための基礎資料になる。",
   "pmid": "37542002",
   "url": "https://pubmed.ncbi.nlm.nih.gov/37542002/",
-  "cit": 23
+  "cit": 28
  },
  {
   "id": 465,
@@ -11194,7 +11214,8 @@
   "year": 2026,
   "authors": "松本 久子",
   "summary": "気管支拡張症に関連する科研費（KAKEN）研究課題：「気道局所及び全身性のefferocytosis不全を軸にした気管支拡張症病態の解明」。日本国内の研究パイプライン把握用（CiNii Research経由）。",
-  "url": "https://cir.nii.ac.jp/crid/1040307900729774080"
+  "url": "https://cir.nii.ac.jp/crid/1040307900729774080",
+  "jpView": "国内の科研費研究課題で、気道局所と全身のefferocytosis（死細胞の貪食処理）不全から気管支拡張症の病態を解明しようとするもの。好中球性炎症の収束に着目した国内の基礎研究の動向として参照できる。"
  },
  {
   "id": 331,
@@ -11206,7 +11227,8 @@
   "year": 2026,
   "authors": "佐野 寛仁",
   "summary": "気管支拡張症に関連する科研費（KAKEN）研究課題：「気管支拡張症における酸化ストレスの病態形成機序解明と新規エンドタイプ同定」。日本国内の研究パイプライン把握用（CiNii Research経由）。",
-  "url": "https://cir.nii.ac.jp/crid/1040022457868858496"
+  "url": "https://cir.nii.ac.jp/crid/1040022457868858496",
+  "jpView": "国内の科研費研究課題で、酸化ストレスからみた気管支拡張症の病態とエンドタイプの同定を扱う。日本人患者のエンドタイプを検討する国内研究として、成果の論文発表が待たれる。"
  },
  {
   "id": 332,
@@ -11244,7 +11266,8 @@
   "year": 2026,
   "authors": "竹内 万彦・後藤 慎平",
   "summary": "気管支拡張症に関連する科研費（KAKEN）研究課題：「多線毛形成リプログラミングによる気管支拡張症に対する新規治療法の開発」。日本国内の研究パイプライン把握用（CiNii Research経由）。",
-  "url": "https://cir.nii.ac.jp/crid/1040585407824970368"
+  "url": "https://cir.nii.ac.jp/crid/1040585407824970368",
+  "jpView": "国内の科研費研究課題で、多線毛形成のリプログラミングによる気管支拡張症の新しい治療法の開発を扱う。線毛機能に着目した国内の基礎研究の動向を示すもので、成果は今後の論文発表で確認が必要。"
  },
  {
   "id": 335,
@@ -11256,7 +11279,8 @@
   "year": 2026,
   "authors": "三上 優・佐藤 雅昭・松崎 博崇 ほか",
   "summary": "気管支拡張症に関連する科研費（KAKEN）研究課題：「粘液閉塞肺疾患の気道上皮における、低酸素誘導因子の役割解明と治療応用」。日本国内の研究パイプライン把握用（CiNii Research経由）。",
-  "url": "https://cir.nii.ac.jp/crid/1040866882794188928"
+  "url": "https://cir.nii.ac.jp/crid/1040866882794188928",
+  "jpView": "国内の科研費研究課題で、粘液閉塞を伴う肺疾患の気道上皮における低酸素誘導因子の役割を扱う。気道粘液に着目した国内の基礎研究の動向として参照でき、成果は今後の論文発表で確認が必要。"
  },
  {
   "id": 336,
@@ -11333,7 +11357,8 @@
   "year": 2026,
   "authors": "後藤 慎平・竹内 万彦",
   "summary": "気管支拡張症に関連する科研費（KAKEN）研究課題：「iPS細胞を用いた難治性気管支拡張症の新規診断法の確立と治療法の開発」。日本国内の研究パイプライン把握用（CiNii Research経由）。",
-  "url": "https://cir.nii.ac.jp/crid/1040862776833060480"
+  "url": "https://cir.nii.ac.jp/crid/1040862776833060480",
+  "jpView": "国内で採択された科研費研究課題で、iPS細胞を用いて難治性気管支拡張症の診断法・治療法の開発をめざす国内の基礎研究の方向性を示す。研究成果は今後の論文発表で確認する必要がある。"
  },
  {
   "id": 342,
