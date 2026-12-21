@@ -1,8 +1,26 @@
 [
  {
+  "id": 947,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "ハイポチオシアン酸による緑膿菌の殺菌は細菌のグルタチオンによって減弱される",
+  "titleEn": "Hypothiocyanite-mediated killing of Pseudomonas aeruginosa is tempered by bacterial glutathione.",
+  "journal": "Microbiology Spectrum",
+  "sjr": "Q1",
+  "if": "3.8",
+  "date": "2026-12-21",
+  "year": 2026,
+  "ev": "原著",
+  "authors": "Gokanapudi N, Stecenko AA, Swenson C ほか（Rada B）",
+  "aui": "Gokanapudi Stecenko Swenson Rada",
+  "summary": "生体内のペルオキシダーゼ系が産生する抗菌性酸化物質ハイポチオシアン酸（HOSCN）は、標準株（PAO1・PA14）、CF由来10株、非CF気管支拡張症由来4株を含む全ての緑膿菌に用量依存的な殺菌作用を示し（IC50 39.1〜322.5 μM）、メロペネム高度耐性の多剤耐性株も感受性を保った。グルタチオン還元酵素（gor）・合成酵素（gshA・gshB）の遺伝子破壊でHOSCN感受性が高まり、細菌のグルタチオン代謝がHOSCNへの耐性機構であることが示された（in vitro研究）。",
+  "pmid": "43220464",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43220464/"
+ },
+ {
   "id": 946,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支動脈塞栓術後の喀血再発リスク予測モデルの開発",
   "titleEn": "Development of a risk prediction model for hemoptysis recurrence after bronchial artery embolization based on logistic regression analysis.",
   "journal": "World Journal of Methodology",
@@ -13,7 +31,8 @@
   "aui": "Zhu Qu Zhao",
   "summary": "大量喀血で気管支動脈塞栓術（BAE）を受けた168例の単施設後ろ向きコホートで、1年累積再発率は26.45%であり、基礎疾患COPD（気管支拡張症比OR 2.85）、ゼラチンスポンジ使用（PVA比OR 2.12）、広範な病変、血管変異が独立した再発因子であった。これらを用いたモデルはAUC 0.845（ブートストラップ補正C統計量0.810）を示したが、著者は外部検証までは臨床使用を推奨しないとしている。",
   "pmid": "43214288",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43214288/"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43214288/",
+  "cit": 0
  },
  {
   "id": 945,
@@ -288,7 +307,8 @@
   "jpView": "日本の保険請求データに基づく国内データ。本邦の気管支拡張症では喘息合併が少ない（本邦7% vs EMBARC 31%）とされる一方、喘息患者で肺NTM症を発症した群に気管支拡張症の併存が多いことを示しており、喘息・NTM症・気管支拡張症の重なりを国内で把握するうえで参考になる。",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43217430/",
   "pmid": "43217430",
-  "aui": "Wang Morimoto Hasegawa Welch Hassan"
+  "aui": "Wang Morimoto Hasegawa Welch Hassan",
+  "cit": 0
  },
  {
   "id": 933,
@@ -769,7 +789,8 @@
   "summary": "トルコの小児気管支拡張症47例で病因と併存症を検討し、感染後が最多で、PCD・誤嚥症候群・免疫不全が続き、喀痰・BALではインフルエンザ菌が主な起炎菌であった。病因とCT所見に有意な関連はなかったが、ビタミンD不足例ではFEV1/FVCが有意に低かった。",
   "pmid": "43156139",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43156139/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』が引く本邦BE 147例の報告では、基礎疾患は特発性34%・SBS 25%・NTM症18%・感染後14%であり、感染後・PCD・誤嚥・免疫不全が上位を占めた本小児コホートとは構成が異なる。病因検索の重点は年齢層や地域によって変わりうる点に注意が要る。"
  },
  {
   "id": 903,
@@ -1265,7 +1286,8 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43214216/",
   "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は、慢性下気道感染や肺炎・NTM誘発の懸念からBEへのICSを「使用しないことを推奨」（喘息合併例を除く）としている。本邦では喘息合併が7%と欧米（EMBARC 31%）より少ないとの報告もあり、好酸球層別の知見を国内に当てはめる際は症例構成の違いに注意が必要である。",
   "pmid": "43214216",
-  "aui": "Elhassan Mohamed Suliman Abakar Sibirah Ahmed Jadelmula Elradi Abdelrahman Elsheikh Alhajri Alawad Mohammed"
+  "aui": "Elhassan Mohamed Suliman Abakar Sibirah Ahmed Jadelmula Elradi Abdelrahman Elsheikh Alhajri Alawad Mohammed",
+  "cit": 0
  },
  {
   "id": 882,
@@ -16289,7 +16311,7 @@
   "jpView": "AATD遺伝子型別の気管支拡張症特性。AATDが稀な日本では頻度は低いが、非Pi*ZZ型にも及ぶという知見は、国内で稀な本病因を検討する際の参考になる。",
   "pmid": "41668877",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41668877/",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 64,
@@ -16886,7 +16908,7 @@
   "jpView": "本邦のBE 147例では副鼻腔気管支症候群（SBS）が25%を占め、欧米より比較的多い。上気道の微生物叢の乱れが下気道の転帰と結びつくという本結果は、SBSの比率が高い国内の症例構成において上気道の評価を重視する根拠となりうる。",
   "pmid": "40938736",
   "url": "https://pubmed.ncbi.nlm.nih.gov/40938736/",
-  "cit": 5
+  "cit": 8
  },
  {
   "id": 28,
