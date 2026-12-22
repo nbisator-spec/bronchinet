@@ -627,10 +627,10 @@
         <div class="filter-bar-top">
           <div class="search-box">
             <span class="search-icon">🔍</span>
-            <input type="text" id="searchInput" placeholder="タイトル・著者名（日本語の姓・フルネームも可）・要約・雑誌名で検索..." oninput="filterArticles()">
+            <input type="text" id="searchInput" placeholder="タイトル・著者名（日本語の姓・フルネームも可）・要約・雑誌名で検索..." oninput="currentPage = 1; filterArticles()">
           </div>
           <span class="filter-label">並び順：</span>
-          <select class="sort-sel" id="sortSel" onchange="filterArticles()">
+          <select class="sort-sel" id="sortSel" onchange="currentPage = 1; filterArticles()">
             <option value="newest">新しい順</option>
             <option value="oldest">古い順</option>
             <option value="category">カテゴリ順</option>
@@ -659,6 +659,7 @@
           <div class="ev-chip" data-ev="RCT" onclick="setEvFilter('RCT',this)">🧪 RCT</div>
           <div class="ev-chip" data-ev="臨床試験" onclick="setEvFilter('臨床試験',this)">🧬 臨床試験</div>
           <div class="ev-chip" data-ev="観察研究" onclick="setEvFilter('観察研究',this)">📈 観察研究</div>
+          <div class="ev-chip" data-ev="検証研究" onclick="setEvFilter('検証研究',this)" title="診断・評価法などの妥当性を検証した研究">🔎 検証研究</div>
           <div class="ev-chip" data-ev="総説" onclick="setEvFilter('総説',this)">📚 総説</div>
           <div class="ev-chip" data-ev="原著" onclick="setEvFilter('原著',this)">📄 原著</div>
           <div class="ev-chip" data-ev="症例報告" onclick="setEvFilter('症例報告',this)">📝 症例報告</div>
@@ -698,7 +699,7 @@
             <div class="trial-name">AZD0292（抗PA二重特異性抗体）</div>
             <div class="trial-meta">
               <span class="trial-badge phase">Phase IIb</span>
-              <span class="trial-badge recruiting">RECRUITING</span>
+              <span class="trial-badge" style="background:#e0f2fe;color:#0369a1">ACTIVE_NOT_RECRUITING</span>
               <a class="trial-badge nct" href="https://clinicaltrials.gov/study/NCT07088926" target="_blank" rel="noopener">NCT07088926</a>
             </div>
           </div>
@@ -708,14 +709,6 @@
               <span class="trial-badge phase">Phase II</span>
               <span class="trial-badge recruiting">RECRUITING</span>
               <a class="trial-badge nct" href="https://clinicaltrials.gov/study/NCT06559150" target="_blank" rel="noopener">NCT06559150</a>
-            </div>
-          </div>
-          <div class="trial-item">
-            <div class="trial-name">Itepekimab（抗IL-33）</div>
-            <div class="trial-meta">
-              <span class="trial-badge phase">Phase II</span>
-              <span class="trial-badge recruiting">RECRUITING</span>
-              <a class="trial-badge nct" href="https://clinicaltrials.gov/study/NCT06280391" target="_blank" rel="noopener">NCT06280391</a>
             </div>
           </div>
           <div class="trial-item">
@@ -2479,11 +2472,11 @@
       <div class="guide-card-desc">NTM肺疾患・気管支拡張症の患者向け情報・サポート団体（米国）。ウェビナー、Provider Referral List、多言語の患者パンフレットを提供。</div>
     </div>
   </a>
-  <a class="guide-card res-card" href="https://www.copdfoundation.org/bronchiectasis-and-ntm" target="_blank" rel="noopener noreferrer">
+  <a class="guide-card res-card" href="https://www.bronchandntm.org/" target="_blank" rel="noopener noreferrer">
     <div class="guide-card-icon">💙</div>
     <div>
       <div class="guide-card-title">COPD Foundation — Bronchiectasis &amp; NTM</div>
-      <div class="guide-card-meta">copdfoundation.org</div>
+      <div class="guide-card-meta">bronchandntm.org</div>
       <div class="guide-card-desc">米国の患者・研究支援団体。BRRレジストリの母体であり、患者教育資料・研究助成・コミュニティ支援を展開。</div>
     </div>
   </a>
@@ -3098,7 +3091,7 @@
       </li>
       <li>
         <span class="report-num">3</span>
-        <span>喘息合併（Type 2 Low型の難治性）、COPD併存のCT定量評価、NTM慢性感染による気管支拡張の悪循環など、国内KOLの論点が一度に出た</span>
+        <span>喘息合併（Type 2 Low型の難治性）、COPD併存のCT定量評価、NTM慢性感染による気管支拡張の悪循環など、国内の専門家の論点が一度に出た</span>
       </li>
     </ul>
   </div>
@@ -8681,6 +8674,7 @@ const EVID = {
   "RCT":         {bg:"#dcfce7", fg:"#15803d", ic:"🧪"},
   "臨床試験":     {bg:"#d1fae5", fg:"#047857", ic:"🧬"},
   "観察研究":     {bg:"#dbeafe", fg:"#1d4ed8", ic:"📈"},
+  "検証研究":     {bg:"#fce7f3", fg:"#9d174d", ic:"🔎"},
   "総説":         {bg:"#e0e7ff", fg:"#4338ca", ic:"📚"},
   "原著":         {bg:"#f1f5f9", fg:"#475569", ic:"📄"},
   "症例報告":     {bg:"#fef3c7", fg:"#b45309", ic:"📝"},
@@ -8920,7 +8914,14 @@ function bnParseQuery(raw) {
   // イニシャルがない（「Kozo Morimoto」「long term」）ときは、そのままの文字列で1件も見つからないときだけ姓で探す（「long term」で Long 氏を拾わない）
   const hasInitial = toks.length >= 2 && toks.some(t => t.length <= 2);
   if (!jp && !authorOnly && surnames.length && !hasInitial && typeof ARTICLES !== 'undefined' && ARTICLES.some(a => bnIndex(a).hay.includes(qh))) surnames = [];
-  return { raw: q, qn, qh, authorOnly, jp, surnames };
+  // 2語以上（「緑膿菌 マクロライド」）は、すべての語を含む文献を探す。英字だけの語句（「long term」）は、
+  // そのままの並びで1件でも見つかればそれを優先し、見つからないときだけ「すべての語を含む」に切り替える
+  let words = [];
+  if (!jp && !authorOnly && toks.length >= 2) {
+    const phraseHit = typeof ARTICLES !== 'undefined' && ARTICLES.some(a => bnIndex(a).hay.includes(qh));
+    if (!phraseHit || /[^\x00-\x7f]/.test(qn)) words = toks.map(t => t.replace(/-/g, ' ').trim()).filter(Boolean);
+  }
+  return { raw: q, qn, qh, authorOnly, jp, surnames, words };
 }
 function bnMatch(a, P) {
   if (!P.qn) return true;
@@ -8928,6 +8929,7 @@ function bnMatch(a, P) {
   if (P.surnames.some(s => ix.names.has(s))) return true;
   if (P.jp && ix.au.includes(bnNorm(P.jp.ja))) return true;                // 日本語で書かれた著者名（学会抄録など）
   if (P.authorOnly) return ix.au.includes(P.qn);                            // 「著者:Morimoto K」
+  if (P.words.length) return P.words.every(w => ix.hay.includes(w));
   return ix.hay.includes(P.qh);
 }
 function bnSearchHint(P, n) {
@@ -8937,6 +8939,7 @@ function bnSearchHint(P, n) {
   if (P && P.jp) t = `著者名「${P.jp.ja}」は ${P.jp.base.map(r => r[0].toUpperCase() + r.slice(1)).join('／')} としても探しています（同じ姓の別の人も含まれます）`;
   else if (P && P.authorOnly && P.qn) t = '著者名だけを、姓の完全一致で探しています';
   else if (P && n === 0 && /^[\u3400-\u9fff々ヶ\s　]{1,10}$/.test(P.raw)) t = '日本語の名前は、よく使われる姓だけをローマ字に読み替えています。見つからないときは英字の姓（例：Nagase）で検索してください';
+  if (!t && P && P.words.length && !P.surnames.length) t = `${P.words.length}つの言葉をすべて含む文献を探しています`;
   el.textContent = t;
   el.style.display = t ? '' : 'none';
 }
@@ -8977,8 +8980,8 @@ function filterArticles() {
   document.getElementById('filteredCount').textContent = filtered.length + trialExtra;
   document.getElementById('totalCount').textContent = ARTICLES.length;
 
-  const total = Math.ceil(filtered.length / PER_PAGE);
-  const page = ARTICLES.slice((currentPage - 1) * PER_PAGE, currentPage * PER_PAGE);
+  // 絞り込みで件数が減ったとき、存在しないページを開いて「0件」に見えるのを防ぐ
+  currentPage = Math.min(currentPage, Math.max(1, Math.ceil(filtered.length / PER_PAGE)));
   const paginated = filtered.slice((currentPage - 1) * PER_PAGE, currentPage * PER_PAGE);
 
   renderGrid(paginated, showTrials);
@@ -9351,7 +9354,7 @@ const TRIAL_GROUPS = [
     sub: 'Verducatib / Brensocatib / HSK31858',
     trials: [
       { name: 'AIRTIVITY™（Verducatib Phase III）', drug: 'Verducatib / BI 1291583（Boehringer Ingelheim）', sponsor: 'Boehringer Ingelheim', phase: 'Phase III', status: 'RECRUITING', nct: 'NCT06872892', color: '#1d4ed8',
-        desc: 'カテプシンC（DPP-1）阻害薬の第2弾。52週間プラセボ対照RCT。ASPENに続くDPP-1阻害クラスの第3相試験として最も注目される。主要エンドポイント：年間増悪率。', url: 'https://clinicaltrials.gov/study/NCT06872892' },
+        desc: 'カテプシンC（DPP-1）阻害薬。12歳以上の気管支拡張症患者（目標1,755例）を対象に、1日1回の経口投与をプラセボと比較する二重盲検RCT。主要評価項目：増悪の年率（最長76週）。', url: 'https://clinicaltrials.gov/study/NCT06872892' },
       { name: 'AIRTIVITY™ 日本（Verducatib Phase III）', drug: 'Verducatib / BI 1291583（日本BI）', sponsor: '日本ベーリンガーインゲルハイム', phase: 'Phase III', status: '募集中', nct: 'jRCT2071250036', color: '#1d4ed8',
         desc: 'AIRTIVITY試験日本登録。Verducatib（BI 1291583）2.5mgを1日1回最長76週間投与。Brensocatibとは別のBoehringer IngelheimのDPP-1阻害薬。公表日：令和8年4月14日', url: 'https://jrct.mhlw.go.jp/latest-detail/jRCT2071250036' },
       { name: 'Clairleafᵀᴹ（Verducatib 長期延長）', drug: 'Verducatib / BI 1291583（BI）', sponsor: 'Boehringer Ingelheim', phase: 'Phase II', status: 'ACTIVE_NOT_RECRUITING', nct: 'NCT05846230', color: '#3b82f6',
@@ -9362,7 +9365,7 @@ const TRIAL_GROUPS = [
         desc: '非CF気管支拡張症患者を対象にVerducatib 1日1回24週間以上投与の有効性・安全性・忍容性を評価した第2相試験（日本登録）。公表日：令和5年9月6日', url: 'https://jrct.mhlw.go.jp/latest-detail/jRCT2041220074' },
       { name: 'Verducatib Phase 1（日本）', drug: 'Verducatib / BI 1291583（日本BI）', sponsor: '日本ベーリンガーインゲルハイム', phase: 'Phase I', status: '研究終了', nct: 'jRCT2071210111', color: '#94a3b8',
         desc: '日本人健康男性被験者を対象にVerducatib単回漸増・反復投与の安全性・忍容性・薬物動態を評価した第1相試験。AIRTIVITY試験への布石。公表日：令和6年8月19日', url: 'https://jrct.mhlw.go.jp/latest-detail/jRCT2071210111' },
-      { name: 'Brensocatib ASPEN ✅ FDA承認', drug: 'Brensocatib（Insmed）', sponsor: 'Insmed / BI', phase: 'Phase III', status: 'COMPLETED ✅ FDA承認', nct: 'NCT04594369', color: '#065f46',
+      { name: 'Brensocatib ASPEN ✅ FDA承認', drug: 'Brensocatib（Insmed）', sponsor: 'Insmed', phase: 'Phase III', status: 'COMPLETED ✅ FDA承認', nct: 'NCT04594369', color: '#065f46',
         desc: '1721例を対象とした気管支拡張症史上最大規模のRCT。10mg・25mgともに増悪率約20%低下。2025年8月12日にFDA承認（Brinsupri™）。年間増悪率：プラセボ1.29 vs 治療0.79/0.81。', url: 'https://www.nejm.org/doi/abs/10.1056/NEJMoa2411664' },
       { name: 'ASPEN 日本サブグループ', drug: 'Brensocatib（インスメッド）', sponsor: 'インスメッド合同会社', phase: 'Phase III', status: '研究終了', nct: 'jRCT2031210048', color: '#065f46',
         desc: 'ASPEN試験の日本登録。嚢胞性線維症を伴わない気管支拡張症患者を対象にbrensocatibを1日1回52週間投与したときの有効性・安全性・薬物動態を評価した第3相試験。公表日：令和7年10月29日', url: 'https://jrct.mhlw.go.jp/latest-detail/jRCT2031210048' },
@@ -9659,8 +9662,8 @@ const LANDSCAPE = [
       uk: '✅ 承認 (2026/2/20)', cn: '未承認（2026/9時点）' },
     { name: 'Verducatib (BI 1291583)', company: '日本ベーリンガーインゲルハイム', kw: ['Verducatib','BI 1291583','ベルデュカチブ','AIRTIVITY','Airleaf','Clairleaf'],
       us: 'Phase III', eu: 'Phase III', jp: 'Phase III（治験中）' },
-    { name: 'HSK31858', company: 'Haisco（中国）', kw: ['HSK31858','SAVE-BE'],
-      us: '—', eu: '—', jp: '—', cn: 'Phase 2 完了・未承認（2026/9時点）' },
+    { name: 'HSK31858 / Florensocatib (CHF10196)', company: 'Haisco（中国）／Chiesi', kw: ['HSK31858','florensocatib','CHF10196','SAVE-BE'],
+      us: 'Phase III（Chiesi・2026/12時点）', eu: '—', jp: '—', cn: 'Phase III・未承認（2026/9時点）' },
   ]},
   { cls: '抗緑膿菌抗体', icon: '🦠', color: '#0e7490', drugs: [
     { name: 'AZD0292', company: 'AstraZeneca（アストラゼネカ）', kw: ['AZD0292','GREAT-2'],
