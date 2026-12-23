@@ -1,8 +1,61 @@
 [
  {
+  "id": 953,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "Mycobacterium fortuitum complex臨床分離株の菌種分布と臨床的特徴",
+  "titleEn": "Clinical characteristics and species distribution of Mycobacterium fortuitum complex isolates.",
+  "journal": "BMC Microbiology",
+  "sjr": "Q1",
+  "if": "4.2",
+  "date": "2026-09-25",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Yuliani Y, Wongjarit K, Chanchaem P ほか（Rotcheewaphan S）",
+  "aui": "Yuliani Wongjarit Chanchaem Phongkhun Visedthorn Petsong Kaewsapsak Payungporn Rotcheewaphan",
+  "summary": "タイの大学による研究で、61例由来のMycobacterium fortuitum complex（MFC）71株をrpoB遺伝子の長鎖シーケンスで同定し、M. fortuitum（50.7%）、M. mageritense（18.3%）、M. farcinogenes（15.5%）などに分類した（定着83.6%・肺疾患13.1%）。M. mageritenseは肺疾患・気管支拡張症・アミカシン感受性低下と関連し、MALDI-TOF MSと長鎖rpoB解析の菌種レベルの一致率は69.0%だった。",
+  "jpView": "日本は肺非結核性抗酸菌症（特にMAC）の有病率が世界的に高く、気管支拡張症との重なりは本邦の主要な課題である。本研究はMAC以外の迅速発育菌でも菌種によって気管支拡張症との関連や薬剤感受性が異なることを示しており、菌種同定の意義を考える参考になる。",
+  "pmid": "43228964",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43228964/",
+  "cit": 0
+ },
+ {
+  "id": 954,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "気管支拡張症609例における肺構造異常のCT自動解析：EMBARCレジストリからの知見",
+  "titleEn": "Automatic CT analysis of structural lung abnormalities in 609 patients with bronchiectasis disease: insights from the EMBARC registry",
+  "journal": "ERJ Open Research",
+  "sjr": "Q1",
+  "if": "4.0",
+  "date": "2026-12-10",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Yuxin Chen, Angelina Pieters, Tjeerd van der Veer ほか（Harm A.W.M. Tiddens）",
+  "summary": "EMBARCレジストリの609例のCTを自動解析し、気管支・動脈ペア13万5,489組のうち73%に気管支拡張、49%に壁肥厚を認め、気管支を完全に閉塞する粘液栓は88%の患者で検出された（中央値8個）。粘液栓の数は緑膿菌感染・重症増悪・原発性線毛運動不全症と関連し、喘息やCOPDの合併例では拡張が軽く壁肥厚が強かった。",
+  "jpView": "喘息合併はEMBARCの31%に対し本邦からの報告では7%と低く、本邦ではSBS・NTM症が基礎疾患として比較的多い。喘息・COPD合併例で拡張が軽く壁肥厚が強いという本研究の所見を踏まえると、国内の患者では構造異常の分布が異なる可能性がある。",
+  "url": "https://doi.org/10.1183/23120541.01123-2026"
+ },
+ {
+  "id": 955,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "原発性線毛運動不全症の不死化細胞モデル：DNAH5ノックアウトBCi-NS1.1細胞株",
+  "titleEn": "An immortalised DNAH5 knock out BCi-NS1.1 cell model of primary ciliary dyskinesia",
+  "journal": "ERJ Open Research",
+  "sjr": "Q1",
+  "if": "4.0",
+  "date": "2026-12-10",
+  "year": 2026,
+  "ev": "原著",
+  "authors": "Janice L. Coles, Carolina Jaramillo Oquendo, Katie L. Horton ほか（Claire L. Jackson）",
+  "summary": "不死化ヒト気管支上皮細胞株BCi-NS1.1でDNAH5をCRISPR-Cas9によりノックアウトし、線毛の不動化と超微細構造異常を示す原発性線毛運動不全症（PCD）の細胞モデルを樹立した。DNAH5変異をもつPCD患者27例の鼻腔細胞と一致する特徴を示し、呼吸器ウイルス感染で抗ウイルス応答遺伝子の発現が上昇したことから、分子・薬剤の前臨床試験に利用できるとされる。",
+  "url": "https://doi.org/10.1183/23120541.01096-2026"
+ },
+ {
   "id": 948,
   "cat": "精密医療・エンドタイプ",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症急性増悪の症状に基づく表現型分類：SPACE-BE研究",
   "titleEn": "Symptom-based phenotyping in acute exacerbation of bronchiectasis: the SPACE-BE study.",
   "journal": "ERJ Open Research",
@@ -16,12 +69,13 @@
   "summary": "香港の単施設で増悪入院した気管支拡張症200例を前向きに登録し、症状のクラスター解析で喀血優位型（18%）・全身炎症型（28%）・呼吸困難＋閉塞性気道型（31%）・呼吸困難＋膿性痰型（24%）の4群に分けた（レター形式の報告）。呼吸困難＋膿性痰型は急性呼吸不全69%・院内死亡15%と転帰が最も悪く、1年以内に再増悪した82例では主要6症状の再現性が高かった（κ 0.662〜0.927）。",
   "pmid": "43225776",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43225776/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』のメタ解析では、マクロライド少量長期療法は増悪頻度を減らす一方、入院を要する増悪の有意な低下は示されていない。入院増悪を症状で分けて転帰を示した本研究は、国内で重い増悪の評価を考えるうえで参考になる。"
  },
  {
   "id": 949,
   "cat": "日本発",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "喀痰の得られにくい肺非結核性抗酸菌症疑い患者における、Lung Flute ECOを用いた反復・非侵襲的喀痰採取による微生物学的診断",
   "titleEn": "Repeated noninvasive sputum collection using Lung Flute ECO for microbiological diagnosis in sputum-scarce patients with suspected nontuberculous mycobacterial pulmonary disease.",
   "journal": "Journal of Infection and Chemotherapy",
@@ -41,7 +95,7 @@
  {
   "id": 950,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症の重症度と気道局所の免疫グロブリン：EMBARC-BRIDGEコホートの解析",
   "titleEn": "Local airway immunoglobulins across the spectrum of disease severity in patients with bronchiectasis: analysis from the EMBARC-BRIDGE cohort.",
   "journal": "ERJ Open Research",
@@ -61,7 +115,7 @@
  {
   "id": 951,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "ニュージーランド・カウンティーズマヌカウ地域に住む気管支拡張症小児の身体活動量",
   "titleEn": "Physical activity levels in children with bronchiectasis living in Counties Manukau, New Zealand",
   "journal": "New Zealand Journal of Physiotherapy",
@@ -76,7 +130,7 @@
  {
   "id": 952,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "米国の気管支拡張症患者における入院と再入院リスク",
   "titleEn": "Hospitalizations and Risk of Readmissions in Patients With Bronchiectasis in the United States",
   "journal": "CHEST Pulmonary",
@@ -86,7 +140,8 @@
   "ev": "観察研究",
   "authors": "Sunjay R. Devarajan, Maitreyee Mohanty, Guilherme Lopes ほか（John M. Fastenau）",
   "summary": "米国の気管支拡張症患者の入院経過と再入院リスクを調べた研究で、ベースラインの入院回数の多さ、初回入院の長さ、COPDまたは喘息の既往が関連因子として挙げられ、90日以内の再入院は平均在院7.9日・総費用24,576ドルであった。公開されている抄録は一部が欠けており、対象数や解析方法は原著での確認が必要である（CHEST Pulmonary、PubMed未収載時点）。",
-  "url": "https://doi.org/10.1016/j.chpulm.2026.100322"
+  "url": "https://doi.org/10.1016/j.chpulm.2026.100322",
+  "jpView": "再入院の関連因子に喘息・COPDの既往が挙げられているが、気管支拡張症の喘息合併は国際レジストリEMBARCの31%に対し本邦からの報告では7%と低い。合併症の構成が異なるため、国内の患者に当てはめる際は注意が必要である。"
  },
  {
   "id": 947,
@@ -212,9 +267,12 @@
   "date": "2026-12-01",
   "year": 2026,
   "ev": "総説",
-  "authors": "Fang Yang, Chaoyue Liang, Yan Zuo ほか（Jing Luo）",
+  "authors": "Yang F, Liang C, Zuo Y ほか（Luo J）",
   "summary": "気管支拡張症で報告される肺癌罹患の増加について、緑膿菌関連のディスバイオシス・好中球性炎症・NET蓄積・反復する上皮傷害修復が上皮のクローン選択とフィールド発癌を促すという「選択的ニッチ圧」仮説を整理した叙述的総説。喫煙・COPD・結核既往・監視バイアスや逆因果が関連の解釈を複雑にすることにも触れている。",
-  "url": "https://doi.org/10.2147/jir.s659401"
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43230175/",
+  "pmid": "43230175",
+  "aui": "Yang Liang Zuo Zhou Zhang Zhou Li Lan Bu Zhang Li Kong Luo",
+  "cit": 0
  },
  {
   "id": 944,
@@ -1566,7 +1624,8 @@
   "ev": "総説",
   "authors": "多賀谷 悦子",
   "summary": "喘息・COPD・気管支拡張症に共通する病態として気道粘液の過剰産生とクリアランス障害を取り上げ、粘液栓が気流閉塞・感染・増悪・呼吸機能低下を結びつける重要な病態であると論じる講演抄録。気管支拡張症では構造破壊・粘液貯留・慢性感染・好中球性炎症によるvicious vortexに加え、好酸球性炎症や喘息合併フェノタイプも注目されているとする。",
-  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_184s_1/_article/-char/ja/"
+  "url": "https://www.jstage.jst.go.jp/article/jsrcr/36/supplement/36_184s_1/_article/-char/ja/",
+  "jpView": "国内学会の講演で、気道粘液を喘息・COPD・気管支拡張症に共通する病態として整理している。気管支拡張症の喀痰調整薬については、JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は「ルーチンで用いるにはエビデンスが不十分」としており、病態の理解と治療の根拠の間にはまだ隔たりがある。"
  },
  {
   "id": 862,
@@ -9186,7 +9245,7 @@
   "jpView": "verducatib第2相AIRLEAFの試験デザイン。後続の第III相AIRTIVITYは日本も参加（jRCT2071250036）しており、国内治験の位置づけを理解する前提資料。",
   "pmid": "37465817",
   "url": "https://pubmed.ncbi.nlm.nih.gov/37465817/",
-  "cit": 37
+  "cit": 40
  },
  {
   "id": 455,
@@ -10562,7 +10621,7 @@
   "jpView": "EMBARCの19,324例が示す「増悪蓄積モデル」は、日本のNTM主体コホートにおいても増悪早期抑制・DPP-1阻害薬（Verducatib/Brensocatib）の介入タイミングを議論する際の重要なエビデンス基盤となる。",
   "pmid": "42348458",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42348458/",
-  "cit": 1
+  "cit": 3
  },
  {
   "id": 382,
@@ -17040,7 +17099,7 @@
   "jpView": "NTM-BEオーバーラップが多い日本で、NET優位の重症表現型の同定は病態理解と治療標的(好中球性炎症)の議論に資する。",
   "pmid": "41738242",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41738242/",
-  "cit": 3
+  "cit": 5
  },
  {
   "id": 30,
@@ -17218,7 +17277,7 @@
   "jpView": "成人BE管理の最新と将来の総説。独立GLが無い日本で、国際的な管理像を把握する参照。",
   "pmid": "38782469",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11211698/",
-  "cit": 109
+  "cit": 115
  },
  {
   "id": 43,
