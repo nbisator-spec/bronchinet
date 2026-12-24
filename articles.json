@@ -1,8 +1,132 @@
 [
  {
-  "id": 953,
+  "id": 956,
+  "cat": "日本発",
+  "isNew": true,
+  "titleJa": "市中肺炎で入院した成人における緑膿菌の呼吸器検体分離を予測する臨床スコアの開発と内部検証：日本の多施設後ろ向きコホート研究",
+  "titleEn": "Development and Internal Validation of a Clinical Prediction Score for Respiratory Isolation of Pseudomonas aeruginosa in Adults Hospitalised with Community-Acquired Pneumonia in Japan: A Multicentre Retrospective Cohort Study.",
+  "journal": "International Journal of Infectious Diseases",
+  "sjr": "Q1",
+  "date": "2026-12-23",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Fukushima K, Iwanaga N, Takazono T ほか（Mukae H）",
+  "aui": "Fukushima Iwanaga Takazono Setoguchi Mihara Umemura Kondo Sawai Hashiguchi Morimoto Koga Ito Ashizawa Yoshida Takeda Ide Hosogaya Izumikawa Yanagihara Mukae",
+  "summary": "国内7病院で市中肺炎と診断され呼吸器培養を行った1,542例を解析し、緑膿菌の分離は112例（7.3%）で、施設入所、経口ステロイド・免疫抑制薬、気管切開、1年以内の緑膿菌分離、気管支拡張症の5つが独立した危険因子であった。5因子の臨床スコアのAUCは導出コホート0.77、検証コホート0.75で中等度の識別能を示し、抗緑膿菌薬の経験的投与の判断に役立つ可能性がある（長崎大学病院ほか）。",
+  "jpView": "国内7病院のデータから、気管支拡張症が市中肺炎での緑膿菌分離の独立した危険因子の一つと示された。本邦の気管支拡張症147例の報告でも検出菌は緑膿菌が最多であり、国内で気管支拡張症のある患者の肺炎に抗緑膿菌薬を使うかを考える際の参考になる（外部検証は今後の課題）。",
+  "pmid": "43234266",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234266/",
+  "cit": 0
+ },
+ {
+  "id": 957,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "titleJa": "インドにおける結核後肺疾患：微生物学的治癒の後に残された課題",
+  "titleEn": "Post-tuberculosis lung disease in India: The unfinished agenda after microbiological cure.",
+  "journal": "Indian Journal of Tuberculosis",
+  "sjr": "Q3",
+  "date": "2026-12-11",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Rath N, Nikam C, Munje R ほか（Arora VK）",
+  "aui": "Rath Nikam Munje Chopra Arora",
+  "summary": "結核後肺疾患（PTLD）の疫学・病態・臨床表現型・診断・管理を、結核負担の大きいインドの状況に焦点を当てて論じた総説で、閉塞性・拘束性・混合性の換気障害が結核後に多く、多剤耐性結核の経験者で負担が大きいとしている。国の結核対策にPTLDの評価を組み込む「Care beyond Cure」の枠組みと、高分解能CTがない一次・地区レベルの医療でも使える表現型別の管理フローチャートを提案した。",
+  "pmid": "43234565",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43234565/",
+  "cit": 0
+ },
+ {
+  "id": 958,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "気管支拡張症における運動制限の機序：単施設観察コホート研究",
+  "titleEn": "Mechanisms of Exercise Limitation in Bronchiectasis: A Single-Center Observational Cohort Study.",
+  "journal": "Respiratory Care",
+  "sjr": "Q2",
+  "if": "2.1",
+  "date": "2026-12-16",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Banker A, Patel DR, Aksamit TR ほか（Kanj AN）",
+  "aui": "Banker Patel Aksamit Chalmers Lim Mankad Niven Olson Yadav Kanj",
+  "summary": "気管支拡張症患者の運動制限の機序を検討した米国メイヨー・クリニックの単施設観察コホート研究。PubMed・出版社ページで抄録を確認できなかったため内容は題名と著者所属の範囲で記載しており、対象数・方法・結果は原著での確認が必要である。",
+  "pmid": "43197523",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43197523/",
+  "cit": 0
+ },
+ {
+  "id": 959,
+  "cat": "増悪・病態",
+  "isNew": true,
+  "titleJa": "気管支拡張症の健康教育における大規模言語モデルの比較評価：質・信頼性・読みやすさ・理解しやすさ・行動しやすさ",
+  "titleEn": "Comparative evaluation of large language models for bronchiectasis health education: quality, reliability, readability, understandability, and actionability",
+  "journal": "Frontiers in Medicine",
+  "sjr": "Q1",
+  "if": "3.0",
+  "date": "2026-12-11",
+  "year": 2026,
+  "ev": "検証研究",
+  "authors": "Shuhao Wang, Jingjing Zhang, Jianya Yang ほか（Suyun Li）",
+  "summary": "気管支拡張症に関する30の英語の質問に対するChatGPT・DeepSeek・Doubaoの回答を複数の評価尺度で比べ、全体の質の指標（GQS）の中央値は3.00、重要な情報の欠落が8.89%にみられ、文章は総じて読みにくかった。ChatGPTは質（GQS・EQIP）、DeepSeekは理解しやすさ・行動しやすさ・読みやすさの得点が高く、患者教育や医療判断に使う前には医療専門職への相談が必要と結論した（中国・河南中医薬大学第一附属医院ほか）。",
+  "url": "https://doi.org/10.3389/fmed.2026.1981289"
+ },
+ {
+  "id": 960,
   "cat": "マイクロバイオーム・感染",
   "isNew": true,
+  "titleJa": "原発性線毛運動不全症に合併した複数菌による脳膿瘍：症例報告",
+  "titleEn": "Primary ciliary dyskinesia associated by polymicrobial brain abscess: a case report",
+  "journal": "BMC Pulmonary Medicine",
+  "sjr": "Q2",
+  "if": "2.8",
+  "date": "2026-12-11",
+  "year": 2026,
+  "ev": "症例報告",
+  "authors": "Long He, Qi chao Jing, Ming Zhao ほか（Feng Ding）",
+  "summary": "CFAP300のホモ接合性スプライス部位変異をもつ原発性線毛運動不全症（PCD）で、長年の気管支拡張症と反復する肺感染のある33歳男性が、右半身のけいれんを契機に脳膿瘍と診断された中国の症例報告。喀痰からは多剤耐性緑膿菌、膿瘍からはS. anginosusと嫌気性菌が検出され、抗菌薬と定位的ドレナージで頭蓋内感染は改善したが、重い肺疾患と呼吸不全などのため退院約1か月後に死亡した。",
+  "scope": "PCD",
+  "url": "https://doi.org/10.1186/s12890-026-05100-6"
+ },
+ {
+  "id": 961,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "titleJa": "アレルギー性気管支肺アスペルギルス症（ABPA）：診断・表現型・新規治療戦略の包括的総説",
+  "titleEn": "Allergic Bronchopulmonary Aspergillosis (ABPA): A Comprehensive Review of Diagnosis, Phenotypes, and Novel Therapeutic Strategies",
+  "journal": "Journal of Clinical Medicine",
+  "sjr": "Q2",
+  "if": "2.9",
+  "date": "2026-12-11",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Francesco Menzella, Rory Chan, Alvise Berti ほか（Francesco Bini）",
+  "summary": "ABPAの免疫病態、診断バイオマーカー、臨床・画像による表現型分類、治療をまとめた総説で、ISHAM 2024年改訂基準やEAACIの枠組みにより、気管支拡張症を生じる前の血清学的段階を含めた早期の診断が可能になりつつあるとしている。急性期の第一選択は全身性ステロイドまたはトリアゾール系抗真菌薬で、難治・治療依存例では抗IgE・抗IL-5/IL-5Rα・抗IL-4Rα抗体などに増悪減少と経口ステロイド減量の効果が期待されるが、エビデンスの限界と前向き試験の必要性も指摘した。",
+  "jpView": "本邦ではアスペルギルス以外の真菌（Schizophyllum等）が関与するアレルギー性気管支肺真菌症（ABPM）が比較的多いとされる。A. fumigatusを中心に組み立てられた診断の枠組みを国内で用いる際は、他の原因真菌の可能性もあわせて考える必要がある。",
+  "url": "https://doi.org/10.3390/jcm15249731"
+ },
+ {
+  "id": 962,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "dpp1": true,
+  "titleJa": "気道疾患で自然免疫を標的とする治療における生体防御の働きと感染リスク",
+  "titleEn": "Host-defense operations and infection risk during therapies targeting innate immunity in airway disease",
+  "journal": "Frontiers in Immunology",
+  "sjr": "Q1",
+  "if": "5.9",
+  "date": "2026-12-11",
+  "year": 2026,
+  "ev": "総説",
+  "authors": "Zhu Mei, Yi Jian, Yuhang Bao ほか（Fashuang Yang）",
+  "summary": "DPP-1阻害薬の気管支拡張症での承認を背景に、自然免疫を標的とする治療が感染防御に与える影響を「排除と物理的クリアランス」「殺菌と抗ウイルス応答」「組織内感染の制御」「損傷への耐容」の4つの働きに分けて整理した総説（中国）。臨床試験で安全性の懸念が見えないことは生物学的に中立であることを意味せず、約24〜52週の治療期間や高リスク集団の少なさから、時間をかけて現れる気道の菌叢などの変化は捉えにくいと指摘した。",
+  "jpView": "国内ではDPP-1阻害薬のbrensocatibが2026年8月に承認され、10月に薬価収載された。日本は肺非結核性抗酸菌症の有病率が高く、本邦の気管支拡張症147例の報告でも検出菌は緑膿菌が最多であるため、長期投与中の感染の経過をどう観察するかを考えるうえで参考になる。",
+  "url": "https://doi.org/10.3389/fimmu.2026.1983506"
+ },
+ {
+  "id": 953,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": false,
   "titleJa": "Mycobacterium fortuitum complex臨床分離株の菌種分布と臨床的特徴",
   "titleEn": "Clinical characteristics and species distribution of Mycobacterium fortuitum complex isolates.",
   "journal": "BMC Microbiology",
@@ -22,7 +146,7 @@
  {
   "id": 954,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症609例における肺構造異常のCT自動解析：EMBARCレジストリからの知見",
   "titleEn": "Automatic CT analysis of structural lung abnormalities in 609 patients with bronchiectasis disease: insights from the EMBARC registry",
   "journal": "ERJ Open Research",
@@ -39,7 +163,7 @@
  {
   "id": 955,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "原発性線毛運動不全症の不死化細胞モデル：DNAH5ノックアウトBCi-NS1.1細胞株",
   "titleEn": "An immortalised DNAH5 knock out BCi-NS1.1 cell model of primary ciliary dyskinesia",
   "journal": "ERJ Open Research",
@@ -1728,7 +1852,8 @@
   "ev": "観察研究",
   "authors": "J He, M Long, JD Chalmers",
   "summary": "欧州EMBARC-BRIDGEコホートの気管支拡張症387例で血清アズロシジン-1（AZU-1、DPP-1阻害の標的となる好中球タンパク）を測定したところ、年齢・肺機能・重症度（BSI・Reiff）・QOLとは関連しなかったが、前年に増悪があった患者で有意に高く（3,013.4対2,511.9 ng/mL）、年間増悪回数とも相関した。単独のバイオマーカーとしての価値は限定的ながら、全身の好中球が増悪リスクに関与する可能性が示唆された。",
-  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.339"
+  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.339",
+  "jpView": "国内では2026年8月にDPP-1阻害薬brensocatibが非嚢胞性線維症性気管支拡張症に承認された。DPP-1に関わる好中球タンパクと増悪歴の関連を示した本報告は欧州コホートの予備データであり、基礎疾患の構成が異なる日本の患者で同じ関連がみられるかは確認が必要である。"
  },
  {
   "id": 844,
@@ -1799,7 +1924,8 @@
   "ev": "観察研究",
   "authors": "Michael Carling, Joseph Kibbler, A Konkoth ほか（P Jones）",
   "summary": "英国19施設の成人気管支拡張症1,031例の監査で、年間増悪中央値2回、慢性緑膿菌感染18.2%、NTM 2.5%、長期マクロライド使用36.6%であり、2017年のBTS監査に比べ原因検索は改善したものの免疫・微生物学的評価の不足が残った。大規模施設では理学療法へのアクセスや文書化した自己管理計画の使用が多く、自己管理計画の使用は全体で2017年より低下していた（25.7%対40.9%）。",
-  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.65"
+  "url": "https://doi.org/10.1136/thorax-2026-btsabstracts.65",
+  "jpView": "JRS『咳嗽・喀痰の診療ガイドライン第2版2025』は、増悪歴のある気管支拡張症へのマクロライド少量長期療法を強く推奨し、第一選択をエリスロマイシンとして、開始前に喀痰抗酸菌培養でNTM感染がないことの確認を求めている。長期マクロライド使用36.6%と微生物学的評価の不足を示した英国の監査は、国内で同様の診療実態を調べる際の参考になる。"
  },
  {
   "id": 849,
@@ -2034,7 +2160,8 @@
   "summary": "イタリア・パヴィアの三次医療機関で2023〜2024年に入院した成人47例・53入院を後ろ向きに記述した研究で、急性呼吸不全は22.6%、緑膿菌は35.8%で検出され、細菌・NTM・真菌・ウイルスの4領域のうち2領域以上の関与が45.3%に認められた（入院期間中央値18.5日対15日、記述的比較）。静注抗菌薬は96.2%、吸入アミカシンは52.8%、全身ステロイドは52.8%（COPD・喘息の記録がない30例中15例を含む）で使用され、全体の入院期間中央値は16日、院内死亡は1例だった。",
   "pmid": "43082608",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43082608/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "本研究では入院中に吸入アミカシンと全身ステロイドがそれぞれ52.8%で使われていた。日本では気管支拡張症に対する吸入抗菌薬のエビデンスと適応が限られるため、入院治療の内容をそのまま国内に当てはめることは難しいが、緑膿菌が多い点は本邦の報告（検出菌は緑膿菌が最多）と共通する。"
  },
  {
   "id": 838,
@@ -9058,7 +9185,7 @@
   "summary": "CFTRモジュレーター時代における嚢胞性線維症（CF）肺疾患の臨床的・心理社会的・経済的負担のレビュー。症状・肺機能・QOLは大きく改善したが残存する負担を整理。CF気管支拡張症の文脈で参照される。",
   "pmid": "40961131",
   "url": "https://pubmed.ncbi.nlm.nih.gov/40961131/",
-  "cit": 4
+  "cit": 5
  },
  {
   "id": 457,
@@ -16721,7 +16848,7 @@
   "jpView": "HSK31858(Haisco)は中国主導の第3のDPP-1阻害薬で、日本への展開情報は確認されていない(2026年時点)。brensocatib(Insmed)・verducatib(Boehringer)に続くDPP-1阻害薬の開発状況を把握するうえで参考になる。",
   "pmid": "40154523",
   "url": "https://pubmed.ncbi.nlm.nih.gov/40154523/",
-  "cit": 29
+  "cit": 47
  },
  {
   "id": 9,
