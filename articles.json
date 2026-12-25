@@ -1,8 +1,40 @@
 [
  {
+  "id": 963,
+  "cat": "ガイドライン・総説",
+  "isNew": true,
+  "titleJa": "原発性線毛運動不全症の遺伝子バリアントと臨床表現型の世界的全体像：システマティックレビュー・メタ解析",
+  "titleEn": "Global landscape of genetic variants and clinical phenotypes of primary ciliary dyskinesia: a systematic review and meta-analysis",
+  "journal": "Medicine Plus",
+  "sjr": "Q3",
+  "date": "2026-12-01",
+  "year": 2026,
+  "ev": "メタ解析・SR",
+  "authors": "Feng Yang, Siwei Yang, Yuan Jiang ほか（Zhigang Liu）",
+  "summary": "356報・4,076例の原発性線毛運動不全症（PCD。疑い例を含む）を統合し、単一遺伝子に割り当てられた3,148例（80遺伝子）ではDNAH5・DNAH11・CCDC40・CCDC39が43.6%を占め、反復して報告されたアレルの52.3%は1つの大陸だけで報告されていた。DNAH11群の91.4%、HYDIN群の70.5%は線毛の超微細構造が正常で、構造・機能・遺伝学的評価を組み合わせる重要性が示された一方、気管支拡張症と特定の遺伝子との関連は多重検定の補正後には残らなかった。",
+  "url": "https://doi.org/10.1016/j.medp.2026.100190"
+ },
+ {
+  "id": 964,
+  "cat": "マイクロバイオーム・感染",
+  "isNew": true,
+  "titleJa": "下気道感染症における重複感染に関連する宿主・病原体因子：気管支肺胞洗浄液の標的次世代シーケンスを用いた後ろ向き研究",
+  "titleEn": "Host and pathogen factors associated with co-infection in lower respiratory tract infection: a retrospective BALF-based tNGS study",
+  "journal": "BMC Infectious Diseases",
+  "sjr": "Q1",
+  "if": "3.0",
+  "date": "2026-12-12",
+  "year": 2026,
+  "ev": "観察研究",
+  "authors": "Mengyuan Li, Shuting Ye, Chongyang Wang ほか（Cheng Zheng）",
+  "summary": "中国・台州市立病院の単施設後ろ向き研究で、気管支肺胞洗浄液の標的次世代シーケンス（tNGS）と従来の微生物検査を受け下気道感染症と診断された248例（単独感染144例・重複感染104例）を解析し、気管支拡張症は重複感染の独立した危険因子（OR 2.994、95%CI 1.589-5.642）、血清アルブミン高値は保護的な因子であった。tNGSは従来法より多くの病原体を検出し（344対143）、緑膿菌は病原体の共起ネットワークで最も結びつきの多い菌であった。",
+  "jpView": "本邦の気管支拡張症147例の報告でも検出菌は緑膿菌が最多で、NTM症を基礎疾患とする例が18%を占める。国内で気管支拡張症のある患者の下気道感染を診るときに、複数の病原体の関与を考えるうえで参考になる（中国の単施設の成績である点に注意）。",
+  "url": "https://doi.org/10.1186/s12879-026-15012-9"
+ },
+ {
   "id": 956,
   "cat": "日本発",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "市中肺炎で入院した成人における緑膿菌の呼吸器検体分離を予測する臨床スコアの開発と内部検証：日本の多施設後ろ向きコホート研究",
   "titleEn": "Development and Internal Validation of a Clinical Prediction Score for Respiratory Isolation of Pseudomonas aeruginosa in Adults Hospitalised with Community-Acquired Pneumonia in Japan: A Multicentre Retrospective Cohort Study.",
   "journal": "International Journal of Infectious Diseases",
@@ -21,7 +53,7 @@
  {
   "id": 957,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "インドにおける結核後肺疾患：微生物学的治癒の後に残された課題",
   "titleEn": "Post-tuberculosis lung disease in India: The unfinished agenda after microbiological cure.",
   "journal": "Indian Journal of Tuberculosis",
@@ -39,7 +71,7 @@
  {
   "id": 958,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症における運動制限の機序：単施設観察コホート研究",
   "titleEn": "Mechanisms of Exercise Limitation in Bronchiectasis: A Single-Center Observational Cohort Study.",
   "journal": "Respiratory Care",
@@ -58,7 +90,7 @@
  {
   "id": 959,
   "cat": "増悪・病態",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "気管支拡張症の健康教育における大規模言語モデルの比較評価：質・信頼性・読みやすさ・理解しやすさ・行動しやすさ",
   "titleEn": "Comparative evaluation of large language models for bronchiectasis health education: quality, reliability, readability, understandability, and actionability",
   "journal": "Frontiers in Medicine",
@@ -69,12 +101,13 @@
   "ev": "検証研究",
   "authors": "Shuhao Wang, Jingjing Zhang, Jianya Yang ほか（Suyun Li）",
   "summary": "気管支拡張症に関する30の英語の質問に対するChatGPT・DeepSeek・Doubaoの回答を複数の評価尺度で比べ、全体の質の指標（GQS）の中央値は3.00、重要な情報の欠落が8.89%にみられ、文章は総じて読みにくかった。ChatGPTは質（GQS・EQIP）、DeepSeekは理解しやすさ・行動しやすさ・読みやすさの得点が高く、患者教育や医療判断に使う前には医療専門職への相談が必要と結論した（中国・河南中医薬大学第一附属医院ほか）。",
-  "url": "https://doi.org/10.3389/fmed.2026.1981289"
+  "url": "https://doi.org/10.3389/fmed.2026.1981289",
+  "jpView": "日本には非嚢胞性線維症の気管支拡張症に特化した独立の診療ガイドラインがなく（2026年時点）、患者向けの説明も国内の診療状況に合わせる必要がある。本研究は英語の質問による評価であり、日本語での回答の質はこの結果からは分からない。"
  },
  {
   "id": 960,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "原発性線毛運動不全症に合併した複数菌による脳膿瘍：症例報告",
   "titleEn": "Primary ciliary dyskinesia associated by polymicrobial brain abscess: a case report",
   "journal": "BMC Pulmonary Medicine",
@@ -91,7 +124,7 @@
  {
   "id": 961,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "アレルギー性気管支肺アスペルギルス症（ABPA）：診断・表現型・新規治療戦略の包括的総説",
   "titleEn": "Allergic Bronchopulmonary Aspergillosis (ABPA): A Comprehensive Review of Diagnosis, Phenotypes, and Novel Therapeutic Strategies",
   "journal": "Journal of Clinical Medicine",
@@ -108,7 +141,7 @@
  {
   "id": 962,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "dpp1": true,
   "titleJa": "気道疾患で自然免疫を標的とする治療における生体防御の働きと感染リスク",
   "titleEn": "Host-defense operations and infection risk during therapies targeting innate immunity in airway disease",
@@ -2498,7 +2531,8 @@
   "summary": "中国・麗水市で結核治療成功後の667例を横断的に解析し、結核後肺疾患に伴う気流閉塞の有病率は14.5%だった。多変量解析ではBMI<18.5、肺気腫、気管支拡張症（OR 3.75）、結核性胸膜炎の既往、結核性瘢痕、CTスコア、年齢が独立した関連因子だった。",
   "pmid": "43052784",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43052784/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "低体重（BMI 18.5未満）が気流閉塞の関連因子の一つとされた。日本人のCOPDは痩せ型が多いとされており、国内で結核の既往がある痩せた患者を診るときに、気流閉塞と気管支拡張症の有無をあわせて確認する参考になる（中国の横断研究である点に注意）。"
  },
  {
   "id": 827,
@@ -4565,7 +4599,7 @@
   "summary": "トロント小児病院で2000〜2022年に確定診断されたPCD小児96例（診断時年齢中央値7歳）の後ろ向きコホートで、BMIまたは体重のzスコア<−1の低栄養は受診ごとにFEV1 zスコア0.21低下と関連し、低栄養を一度でも呈した患者は常に栄養良好な患者よりFEV1 zスコアが全体で1.30低かった。一方、FEV1低下速度や次回増悪までの期間には両群で差がなかった。",
   "pmid": "42001405",
   "url": "https://doi.org/10.1002/ppul.71634",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 714,
@@ -7622,7 +7656,7 @@
   "jpView": "本邦ではABPMにアスペルギルス以外の真菌（Schizophyllum等）が関与する例が比較的多いとされており、アスペルギルスを中心とする本総説の診断戦略を国内に適用する際は、原因真菌の違いを踏まえた検査が必要となる。",
   "pmid": "42612667",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42612667/",
-  "cit": 1
+  "cit": 2
  },
  {
   "id": 548,
@@ -13799,7 +13833,7 @@
   "scope": "PCD",
   "pmid": "41738162",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41738162/",
-  "cit": 0
+  "cit": 4
  },
  {
   "id": 213,
@@ -16509,7 +16543,7 @@
   "summary": "米国全支払者DB（2017-2021年, 気管支拡張症232,825例）で、気管支拡張症入院はCOPD比1.2倍・喘息比3.0倍の死亡リスク（年齢・併存症調整後）、在院日数・費用ともに最高だった。COVID-19禍でも入院減少は8%（COPD 26%・喘息 28%）と最小で、COPD合併の有無は死亡率を変えなかった。（PubMed PMID: 41220813）",
   "pmid": "41220813",
   "url": "https://doi.org/10.1183/23120541.00048-2025",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 72,
@@ -16685,7 +16719,7 @@
   "summary": "アルゼンチンの呼吸器中間ケアユニットの前向き単施設パイロットコホートで、CTで確定した気管支拡張症による急性呼吸不全に一次治療として高流量鼻カニューレ（HFNC）を用いた26例（年齢中央値67歳）の最初の3日間の喀痰量を定量し、72時間の累積は中央値510 mLで1日目から3日目にかけ増加した。呼吸数・酸素化・呼吸困難は経時的に変化し、NIVや挿管への移行はなく院内死亡は11.5%（全例が挿管拒否の意思表示あり）だったが、非対照デザインのため記述的結果であり治療効果の根拠と解釈すべきでないと明記している。",
   "pmid": "42024583",
   "url": "https://doi.org/10.1177/19433654261437778",
-  "cit": 0
+  "cit": 1
  },
  {
   "id": 58,
