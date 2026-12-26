@@ -2,7 +2,7 @@
  {
   "id": 963,
   "cat": "ガイドライン・総説",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "原発性線毛運動不全症の遺伝子バリアントと臨床表現型の世界的全体像：システマティックレビュー・メタ解析",
   "titleEn": "Global landscape of genetic variants and clinical phenotypes of primary ciliary dyskinesia: a systematic review and meta-analysis",
   "journal": "Medicine Plus",
@@ -17,7 +17,7 @@
  {
   "id": 964,
   "cat": "マイクロバイオーム・感染",
-  "isNew": true,
+  "isNew": false,
   "titleJa": "下気道感染症における重複感染に関連する宿主・病原体因子：気管支肺胞洗浄液の標的次世代シーケンスを用いた後ろ向き研究",
   "titleEn": "Host and pathogen factors associated with co-infection in lower respiratory tract infection: a retrospective BALF-based tNGS study",
   "journal": "BMC Infectious Diseases",
@@ -2817,7 +2817,8 @@
   "summary": "呼吸器症状のある患者2,179例と健常者827例（インド・Christian Medical College）を前向きに登録し、モバイル端末で録音した咳嗽音のAI解析を、スパイロメトリーおよび医師の臨床診断と比較した。正常・異常の判別精度は90%、疾患別分類（喘息・COPD・ILD・気管支拡張症）の精度は83〜93%で、スクリーニングツールとして有望だが、疾患・重症度別の性能にはさらなる改良が必要とされた。",
   "pmid": "43016516",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43016516/",
-  "cit": 0
+  "cit": 0,
+  "jpView": "日本では40歳以上のCOPDの推定有病率8.6%に対し、診断を受けている人は10%未満とされ（JRS COPDガイドライン第7版2026）、簡便なスクリーニング手段の検討は国内の過小診断の課題とも関わる。ただし本研究はインドのデータであり、日本の患者での判別性能は示されていない。"
  },
  {
   "id": 804,
@@ -10977,7 +10978,7 @@
   "summary": "喘息・COPD・CF・気管支拡張症・呼吸器感染症を横断し、呼吸器マイクロバイオームを「状態遷移」エコロジーの枠組みで整理したミニレビュー。粘膜免疫・粘液・腸-肺軸・代謝産物が微生物叢の安定性と疾患感受性を制御するメカニズムを論じ、マイクロバイオーム指向の精密介入に向けた方法論的優先課題を提示する。",
   "pmid": "42329775",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42329775/",
-  "cit": 1
+  "cit": 3
  },
  {
   "id": 375,
@@ -15345,7 +15346,7 @@
   "jpView": "ABPAとBEの因果の構造的評価。日本ではABPMでAspergillus以外の真菌も関与するため、国内の真菌関連BE診療の文脈づけに有用。",
   "pmid": "41943086",
   "url": "https://doi.org/10.1111/cea.70299",
-  "cit": 0
+  "cit": 2
  },
  {
   "id": 165,
@@ -16981,7 +16982,7 @@
   "jpView": "吸入抗菌薬(トブラマイシン等)は本邦では気管支拡張症への適応・エビデンスが限定的で国際標準と差がある。本メタ解析は国内での位置づけや適応外使用の判断材料として重要。",
   "pmid": "38309462",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251083/",
-  "cit": 60
+  "cit": 66
  },
  {
   "id": 15,
@@ -17458,7 +17459,7 @@
   "jpView": "日本には非CF気管支拡張症に特化した独立診療ガイドラインが存在しない(2026年時点)。高インパクト誌の総説は、ERS/BTS等と並ぶ実践的参照として国内臨床で活用しやすい。",
   "pmid": "40293759",
   "url": "https://pubmed.ncbi.nlm.nih.gov/40293759/",
-  "cit": 43
+  "cit": 52
  },
  {
   "id": 44,
