@@ -399,6 +399,11 @@
   footer strong { color: #fff; }
 
   /* ── EMPTY ── */
+  .ini-note { font-size: 11px; color: #92400e; margin: 0 0 4px; }
+  .load-error { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; border-radius: 8px; padding: 24px 16px; text-align: center; grid-column: 1 / -1; line-height: 1.7; }
+  .load-error.top { border-radius: 0; padding: 8px 12px; font-size: 12.5px; }
+  .load-error button { margin-left: 8px; padding: 6px 16px; border: 1px solid #991b1b; border-radius: 6px; background: #fff; color: #991b1b; font-weight: 600; cursor: pointer; }
+  .load-error button:disabled { opacity: 0.6; cursor: default; }
   .empty { text-align: center; padding: 40px; color: var(--text-muted); grid-column: 1 / -1; }
   .empty-icon { font-size: 48px; margin-bottom: 12px; }
 
@@ -551,7 +556,7 @@
       </div>
     </a>
     <div class="header-meta">
-      <div class="header-date" id="currentDate">2026年6月2日 更新</div>
+      <div class="header-date" id="currentDate" title="文献データを最後に更新できた日時"></div>
     </div>
   </div>
   <nav>
@@ -581,7 +586,7 @@
         🔥 本日のハイライト
         <span class="dashboard-badge">NEW 2件</span>
       </div>
-      <div class="dashboard-date">最終更新：2026-12-26 05:04 自動生成</div>
+      <div class="dashboard-date">最終更新：2026-12-26 05:16 自動生成</div>
     </div>
     <div class="dashboard-grid" id="dashboardGrid"></div>
   </div>
@@ -8713,6 +8718,7 @@
 // DATA
 // ============================================================
 let ARTICLES = [];  // ← データは articles.json から実行時に読み込む（loadArticles）
+let articlesError = false;  // 読み込みに失敗している間は true（「検索結果が0件」と区別する）
 
 // ============================================================
 // STATE
@@ -8742,9 +8748,9 @@ const PER_PAGE = 12;
 // STATS
 // ============================================================
 function buildStats() {
-  document.getElementById('totalArticles').textContent = ARTICLES.length;
+  document.getElementById('totalArticles').textContent = articlesError ? '—' : ARTICLES.length;
   document.getElementById('totalTrials').textContent = TRIALS_DATA.length;
-  document.getElementById('todayArticles').textContent = ARTICLES.filter(a => a.isNew).length;
+  document.getElementById('todayArticles').textContent = articlesError ? '—' : ARTICLES.filter(a => a.isNew).length;
   document.getElementById('totalReports').textContent = document.querySelectorAll('.report-item').length;
 }
 
@@ -8994,6 +9000,7 @@ function bnIndex(a) {
   for (let i = 0; i + 1 < ws.length; i++) names.add(ws[i] + ' ' + ws[i + 1]);
   v = {
     hay: bnNorm([a.titleJa, a.titleEn || a.title || '', a.journal, a.summary || '', a.authors || '', a.aui || ''].join(' \u0001 ')).replace(/-/g, ' '),   // long-term ＝ long term
+    text: bnNorm([a.titleJa, a.titleEn || a.title || '', a.journal, a.summary || ''].join(' | ')),   // 著者名を含まない
     au, names
   };
   _bnIdx.set(a, v);
@@ -9015,6 +9022,67 @@ function bnJpSurname(raw) {
     return { ja: k, base: dict[k], ro: [...new Set(dict[k].flatMap(bnRomajiVariants))] };
   }
   return null;
+}
+// ── 著者の頭文字の照合（2026-12-26）──
+// 「Morimoto K」で Morimoto C・T を拾わないようにする。文献によっては姓しか記録がない（aui は姓だけ、authors は先頭3名など）ため、
+//   'yes'＝頭文字も一致 / 'unknown'＝姓は一致するが頭文字の記録がない / 'no'＝別の頭文字と確認できた・姓がない
+// の3つに分け、外すのは 'no' だけにする（'unknown' は一覧に残し、カードに「頭文字は未確認」と出す）。
+function bnPlain(s) {   // bnNorm と同じだが、大文字・小文字は残す
+  return String(s || '').replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .normalize('NFKC').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[.．]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+// 検索語を「姓＋頭文字」に分ける。「Morimoto K」「Chalmers JD」「J.D. Chalmers」「De Soyza A」。分けられなければ null
+function bnSplitInitials(q) {
+  const t = bnPlain(q).split(' ').filter(Boolean);
+  if (t.length < 2 || !t.every(x => /^[A-Za-z'-]+$/.test(x))) return null;
+  // 小文字2字は、母音を含むと姓・名のこともある（wu・li・ho）ので、頭文字とみなさない（jd・mb などだけ）
+  const isIni = x => x.length === 1 || /^[A-Z](-?[A-Z]){1,2}$/.test(x) || /^[b-df-hj-np-tv-xz]{2}$/.test(x);
+  let ini = '';
+  const end = t.slice();
+  while (end.length > 1 && isIni(end[end.length - 1])) ini = end.pop() + ini;
+  let sur = end;
+  if (!ini) {
+    const st = t.slice();
+    while (st.length > 1 && isIni(st[0])) ini += st.shift();
+    sur = st;
+  }
+  if (!ini || sur.join('').length < 2) return null;
+  return { sur: sur.map(x => bnNorm(x)), ini: ini.replace(/-/g, '').toLowerCase() };
+}
+// words（小文字の語の並び）の中で、姓 sur が始まる位置をすべて返す。1語の姓は、ハイフンでつないだ姓の一部とも一致させる
+function bnFindSurname(words, sur) {
+  const out = [];
+  for (let i = 0; i + sur.length <= words.length; i++) {
+    if (sur.length === 1 ? (words[i] === sur[0] || words[i].split('-').includes(sur[0])) : sur.every((s, k) => words[i + k] === s)) out.push(i);
+  }
+  return out;
+}
+function bnAuthorStatus(a, I) {
+  const raw = bnPlain(a.authors), cut = /et al|ほか/.test(raw);
+  const chunks = raw.replace(/\bet al\b|ほか/g, ' ').split(raw.includes(';') ? /[;()]/ : /[,、・()]/);
+  let differs = 0;
+  for (const c of chunks) {
+    const w = c.trim().split(' ').filter(Boolean), lw = w.map(x => x.toLowerCase());
+    const at = bnFindSurname(lw, I.sur);
+    if (!at.length) continue;
+    const rest = w.filter((_, i) => i < at[0] || i >= at[0] + I.sur.length);
+    if (!rest.length) return 'unknown';
+    const cand = [rest.map(x => /^[A-Z]{1,3}$/.test(x) ? x : x.split('-').map(p => p[0] || '').join('')).join('')]
+      .concat(rest.filter(x => /^[A-Z](-?[A-Z]){0,2}$/.test(x)).map(x => x.replace(/-/g, '')));
+    if (cand.some(x => { x = x.toLowerCase(); return x && (x.startsWith(I.ini) || I.ini.startsWith(x)); })) return 'yes';
+    differs++;
+  }
+  const aui = bnNorm(a.aui).split(' ').filter(Boolean);
+  const n = bnFindSurname(aui, I.sur).length;
+  if (!differs) return n ? 'unknown' : 'no';
+  // 見えている著者は別の頭文字。省略された著者の中に同じ姓の人が残っているときだけ「不明」にする
+  // （aui が ABC順のデータは同じ姓をまとめてあり、人数がわからないので「不明」）
+  const merged = aui.length > 3 && aui.every((x, i) => !i || aui[i - 1] <= x);
+  return cut && (n > differs || (n && merged)) ? 'unknown' : 'no';
+}
+// 語の区切りで一致するか（「Long T」で long-term を拾わない）
+function bnHasWord(hay, w) {
+  return (' ' + hay.replace(/[^a-z0-9ぁ-鿿]+/g, ' ') + ' ').includes(' ' + w.replace(/[^a-z0-9ぁ-鿿]+/g, ' ').trim() + ' ');
 }
 // 検索語を一度だけ解析する（記事ごとに作り直さない）
 function bnParseQuery(raw) {
@@ -9045,28 +9113,48 @@ function bnParseQuery(raw) {
     const phraseHit = typeof ARTICLES !== 'undefined' && ARTICLES.some(a => bnIndex(a).hay.includes(qh));
     if (!phraseHit || /[^\x00-\x7f]/.test(qn)) words = toks.map(t => t.replace(/-/g, ' ').trim()).filter(Boolean);
   }
-  return { raw: q, qn, qh, authorOnly, jp, surnames, words };
+  // 「姓＋頭文字」の検索。「著者:」がないときは、題名・要約より著者名の欄に多く出る語だけを姓とみなす
+  // （「vitamin D」「COPD CT」「group A」は、これまでどおり普通の言葉として探す）
+  let ini = jp ? null : bnSplitInitials(q);
+  if (ini && !authorOnly) {
+    const sur = ini.sur.join(' '), all = typeof ARTICLES !== 'undefined' ? ARTICLES : [];
+    const asName = all.filter(a => bnIndex(a).names.has(sur)).length;
+    if (!asName || all.filter(a => bnHasWord(bnIndex(a).text, sur)).length >= asName) ini = null;
+  }
+  return { raw: q, qn, qh, authorOnly, jp, surnames, words, ini };
 }
 function bnMatch(a, P) {
   if (!P.qn) return true;
   const ix = bnIndex(a);
+  if (P.ini) {
+    if (bnAuthorStatus(a, P.ini) !== 'no') return true;
+    if (P.authorOnly) return false;
+    // 題名・要約の言葉としての一致は残す（著者名の欄は見ない）
+    return bnHasWord(ix.text, P.qn) || (P.words.length > 0 && P.words.every(w => bnHasWord(ix.text, w)));
+  }
   if (P.surnames.some(s => ix.names.has(s))) return true;
   if (P.jp && ix.au.includes(bnNorm(P.jp.ja))) return true;                // 日本語で書かれた著者名（学会抄録など）
   if (P.authorOnly) return ix.au.includes(P.qn);                            // 「著者:Morimoto K」
   if (P.words.length) return P.words.every(w => ix.hay.includes(w));
   return ix.hay.includes(P.qh);
 }
-function bnSearchHint(P, n) {
+function bnSearchHint(P, n, rows) {
   const el = document.getElementById('searchHint');
   if (!el) return;
   let t = '';
   if (P && P.jp) t = `著者名「${P.jp.ja}」は ${P.jp.base.map(r => r[0].toUpperCase() + r.slice(1)).join('／')} としても探しています（同じ姓の別の人も含まれます）`;
+  else if (P && P.ini) {
+    const st = (rows || []).map(a => bnAuthorStatus(a, P.ini));
+    const yes = st.filter(s => s === 'yes').length, unk = st.filter(s => s === 'unknown').length;
+    t = `著者の姓と頭文字で探しています：頭文字も一致 ${yes}件` + (unk ? `・姓だけ一致 ${unk}件（頭文字の記録がなく、別の人の可能性があります）` : '');
+  }
   else if (P && P.authorOnly && P.qn) t = '著者名だけを、姓の完全一致で探しています';
   else if (P && n === 0 && /^[\u3400-\u9fff々ヶ\s　]{1,10}$/.test(P.raw)) t = '日本語の名前は、よく使われる姓だけをローマ字に読み替えています。見つからないときは英字の姓（例：Nagase）で検索してください';
   if (!t && P && P.words.length && !P.surnames.length) t = `${P.words.length}つの言葉をすべて含む文献を探しています`;
   el.textContent = t;
   el.style.display = t ? '' : 'none';
 }
+let bnLastQuery = null;   // 直近の検索（カードに「頭文字は未確認」を出すため）
 function getFiltered() {
   const P = bnParseQuery(document.getElementById('searchInput').value);
   const sort = document.getElementById('sortSel').value;
@@ -9079,7 +9167,8 @@ function getFiltered() {
     const matchQ = bnMatch(a, P);
     return matchCat && matchEv && matchJp && matchCore && matchFav && matchQ;
   });
-  bnSearchHint(P, filtered.length);
+  bnLastQuery = P;
+  bnSearchHint(P, filtered.length, filtered);
   const dkey = a => /^\d{4}/.test(a.date) ? a.date : '';
   if (sort === 'newest') filtered.sort((a, b) => b.year - a.year || dkey(b).localeCompare(dkey(a)));
   else if (sort === 'oldest') filtered.sort((a, b) => a.year - b.year || dkey(a).localeCompare(dkey(b)));
@@ -9101,8 +9190,8 @@ function filterArticles() {
   let filtered = getFiltered();
   const showTrials = currentFilter === '臨床試験' && currentEv === 'all';
   const trialExtra = showTrials ? TRIALS_DATA.length : 0;
-  document.getElementById('filteredCount').textContent = filtered.length + trialExtra;
-  document.getElementById('totalCount').textContent = ARTICLES.length;
+  document.getElementById('filteredCount').textContent = articlesError ? '—' : filtered.length + trialExtra;
+  document.getElementById('totalCount').textContent = articlesError ? '—' : ARTICLES.length;
 
   // 絞り込みで件数が減ったとき、存在しないページを開いて「0件」に見えるのを防ぐ
   currentPage = Math.min(currentPage, Math.max(1, Math.ceil(filtered.length / PER_PAGE)));
@@ -9137,6 +9226,10 @@ function renderTrialCards() {
 function renderGrid(articles, showTrials = false) {
   const grid = document.getElementById('articleGrid');
   let html = showTrials ? renderTrialCards() : '';
+  if (articlesError) {
+    grid.innerHTML = html + `<div class="load-error" role="alert"><strong>文献データを読み込めませんでした。</strong><br>検索結果が0件という意味ではありません。通信の状態を確認して、もう一度お試しください。<br><button onclick="retryArticles()">再試行</button></div>`;
+    return;
+  }
   if (!articles.length && !showTrials) {
     grid.innerHTML = favOnly
       ? `<div class="empty"><div class="empty-icon">⭐</div>お気に入りはまだありません。各文献カード右上の ☆ をクリックすると登録できます。</div>`
@@ -9153,6 +9246,7 @@ function renderGrid(articles, showTrials = false) {
       <div class="card-title-ja">${a.titleJa}</div>
       <div class="card-title-en">${a.titleEn || a.title || ''}</div>
       ${a.authors ? `<div class="card-authors" title="${a.authors.replace(/"/g,'&quot;')}"><span class="au-ico">👥</span> ${fmtAuthors(a.authors)}</div>` : ''}
+      ${bnLastQuery && bnLastQuery.ini && bnAuthorStatus(a, bnLastQuery.ini) === 'unknown' ? '<div class="ini-note">著者の頭文字は未確認（姓だけ一致）</div>' : ''}
       <div class="card-summary">${a.summary}</div>
       ${a.jpView ? `<div class="jp-note"><span class="jp-flag">🇯🇵 日本の視点</span> ${a.jpView}</div>` : ''}
       <div class="card-footer">
@@ -9310,6 +9404,12 @@ function yearsSincePub(a) {
 
 async function buildRanking() {
   const el = document.getElementById('rankingList');
+  if (articlesError) {
+    const msg = '<div class="ranking-empty">文献データを読み込めなかったため、表示できません。</div>';
+    el.innerHTML = msg;
+    if (document.getElementById('rankingFullList')) document.getElementById('rankingFullList').innerHTML = msg;
+    return;
+  }
   el.innerHTML = '<div style="text-align:center;padding:16px;color:var(--text-muted);font-size:12px;">引用数を取得中…</div>';
 
   // 2026-11-27〜 被引用数は毎朝の自動更新（citation_counts.py）が articles.json の cit に入れる。
@@ -10075,10 +10175,12 @@ function buildTrialsPage() {
 // ============================================================
 // DATE
 // ============================================================
+// 2026-12-26〜 ページを開いた日ではなく、文献データの更新が最後に成功した日時を出す。
+// 日時は毎朝の反映（daily_apply.py）が「最終更新：YYYY-MM-DD HH:MM」に書き込む。ここではそれを写すだけ。
 function setDate() {
-  const now = new Date();
-  const jp = now.toLocaleDateString('ja-JP', { year: 'numeric', month: 'long', day: 'numeric' });
-  document.getElementById('currentDate').textContent = `${jp} 更新`;
+  const src = document.querySelector('.dashboard-date');
+  const m = src && src.textContent.match(/(\d{4})-(\d\d)-(\d\d)(?: (\d\d:\d\d))?/);
+  document.getElementById('currentDate').textContent = m ? `文献更新 ${m[1]}/${+m[2]}/${+m[3]}${m[4] ? ' ' + m[4] : ''}` : '更新日時 不明';
 }
 
 // ============================================================
@@ -10297,7 +10399,33 @@ async function loadArticles() {
   // articles.json を読み込む。毎朝の更新を即反映するため no-store。
   const res = await fetch('articles.json', { cache: 'no-store' });
   if (!res.ok) throw new Error('articles.json ' + res.status);
-  ARTICLES = await res.json();
+  const data = await res.json();
+  if (!Array.isArray(data) || !data.length) throw new Error('articles.json の中身が空か、形が違います');
+  ARTICLES = data;
+}
+// 読み込みの成否を articlesError に入れ、失敗中はどのページでも見えるよう最上部に帯を出す
+async function tryLoadArticles() {
+  try {
+    await loadArticles();
+    articlesError = false;
+  } catch (e) {
+    console.error('文献データの読み込みに失敗しました:', e);
+    articlesError = true;
+  }
+  const old = document.getElementById('loadErrorTop');
+  if (old) old.remove();
+  if (articlesError) {
+    const bar = document.createElement('div');
+    bar.id = 'loadErrorTop';
+    bar.className = 'load-error top';
+    bar.innerHTML = '文献データを読み込めていません（論文数・ランキング・トレンドの数字は正しく表示されません）<button onclick="retryArticles()">再試行</button>';
+    document.body.prepend(bar);
+  }
+}
+async function retryArticles() {
+  document.querySelectorAll('.load-error button').forEach(b => { b.disabled = true; b.textContent = '読み込み中…'; });
+  await tryLoadArticles();
+  renderAll();
 }
 function renderAll() {
   setDate();
@@ -10312,18 +10440,7 @@ function renderAll() {
   if (typeof buildConferences === 'function') buildConferences();
 }
 document.addEventListener('DOMContentLoaded', async () => {
-  try {
-    await loadArticles();
-  } catch (e) {
-    console.error('文献データの読み込みに失敗しました:', e);
-    var el = document.getElementById('articleList') || document.body;
-    if (el) {
-      var msg = document.createElement('div');
-      msg.style.cssText = 'padding:24px;text-align:center;color:#b91c1c;font-weight:600;';
-      msg.textContent = '文献データ(articles.json)の読み込みに失敗しました。ページを再読み込みしてください。';
-      el.prepend(msg);
-    }
-  }
+  await tryLoadArticles();
   renderAll();
 });
 
